@@ -9,10 +9,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: dbe4560cea79834a0d967cbaf6b98772d8ee09ce
+source-git-commit: 8b2069549b54c6d5fe4f985688df4574da80cb1e
 workflow-type: tm+mt
-source-wordcount: '2153'
-ht-degree: 6%
+source-wordcount: '2447'
+ht-degree: 5%
 ---
 # Moduli Adobe CX Enterprise Coworker
 
@@ -138,6 +138,10 @@ Questo modulo controlla l’operazione una sola volta. Non avvia una nuova attiv
    <td>[!UICONTROL ID attività]</td> 
    <td> <p>Mappa l'ID attività restituito da <b>[!UICONTROL Esegui un prompt]</b>. Mantenerlo come testo esattamente come restituito.</p> </td> 
   </tr> 
+  <tr> 
+   <td>[!UICONTROL istanza Workfront] <i>(Facoltativo, avanzato)</i></td> 
+   <td> <p>Selezionare la stessa istanza di Workfront utilizzata nell'esecuzione <b>[!UICONTROL Run a Prompt]</b> originale o mappare l'output <b>[!UICONTROL Workfront instance URL]</b> di tale esecuzione.</p><p>Per ulteriori informazioni, vedere <a href="#workfront-instance">Istanza di Workfront</a> in questo articolo.</p> </td> 
+  </tr> 
  </tbody> 
 </table>
 
@@ -158,6 +162,10 @@ Ogni esecuzione invia il prompt una volta e avvia una nuova conversazione. Non �
   <tr> 
    <td>[!UICONTROL User Prompt]</td> 
    <td> <p>Immetti l’istruzione. È possibile utilizzare più linee e mappare le informazioni dei moduli precedenti.</p> </td> 
+  </tr> 
+  <tr> 
+   <td>[!UICONTROL istanza Workfront] <i>(Facoltativo, avanzato)</i></td> 
+   <td> <p>Seleziona l’istanza di Workfront che desideri che sia utilizzata da Collaboratore. Lascia questo campo vuoto per usare il contesto predefinito di Collaboratore.</p><p>Per ulteriori informazioni, vedere <a href="#workfront-instance">Istanza di Workfront</a> in questo articolo.</p> </td> 
   </tr> 
   <tr> 
    <td>[!UICONTROL Attendi completamento] <i>(Facoltativo, avanzato)</i></td> 
@@ -204,6 +212,18 @@ Si applicano le seguenti condizioni:
 * Limiti, richieste ripetute, accesso, domande e altre approvazioni richiedono una revisione manuale.
 
 
+#### istanza Workfront
+
+Il campo **[!UICONTROL Istanza di Workfront]** consente di scegliere l&#39;ambiente Workfront utilizzato da Coworker, incluse le istanze di produzione o di anteprima disponibili per la connessione. Il campo è un&#39;impostazione avanzata facoltativa in **[!UICONTROL Esegui un prompt]** e **[!UICONTROL Ottieni stato esecuzione]**.
+
+* **Istanze disponibili:** l&#39;elenco è caricato dal profilo Adobe della connessione selezionata. Ogni etichetta mostra il nome dell’istanza e, se fornito, l’ambiente (Anteprima, Produzione o Hub).
+* **Campo vuoto:** Se si lascia vuoto il campo, viene utilizzato il contesto predefinito.
+* **Valori mappati:** Se mappi un valore, utilizza l&#39;origine HTTPS esatta dell&#39;istanza, senza un percorso, parametri di query o una barra finale.
+* **Istanze non disponibili:** Un&#39;istanza non valida o non più disponibile per la connessione causa un errore del modulo. Il modulo non passa automaticamente a un’istanza diversa.
+
+Quando controlli lo stato di un&#39;attività, utilizza la stessa connessione e la stessa istanza di Workfront dell&#39;esecuzione **[!UICONTROL Esegui una richiesta]** originale. Mappa l&#39;output **[!UICONTROL URL istanza Workfront]** di **[!UICONTROL Esegui un prompt]** in **[!UICONTROL Ottieni stato esecuzione]**, insieme all&#39;**[!UICONTROL ID attività]**.
+
+
 ## Uscita modulo
 
 Entrambi i moduli restituiscono le seguenti informazioni quando vengono completati senza errori.
@@ -219,6 +239,10 @@ Entrambi i moduli restituiscono le seguenti informazioni quando vengono completa
   <tr> 
    <td role="rowheader">[!UICONTROL ID contesto]</td> 
    <td> <p>Identifica la conversazione. Non è un input per continuare la conversazione.</p><p>Per ulteriori informazioni, vedere <a href="#use-previous-answers">Utilizzare le risposte precedenti</a> in questo articolo.</p> </td> 
+  </tr> 
+  <tr> 
+   <td role="rowheader">[!UICONTROL URL istanza Workfront]</td> 
+   <td> <p>URL dell’istanza Workfront utilizzata dal modulo. Mappare in <b>[!UICONTROL Ottieni stato esecuzione]</b> per controllare l'attività in base alla stessa istanza.</p><p>Per ulteriori informazioni, vedere <a href="#workfront-instance">Istanza di Workfront</a> in questo articolo.</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">[!UICONTROL Stato]</td> 
@@ -373,5 +397,3 @@ Non rieseguire il prompt originale solo per verificarne l&#39;avanzamento.
   </tr> 
  </tbody> 
 </table>
-
-<!-- BECKY CHECK ME: Confirm the exact module and field labels in the UI (Run a Prompt, Get Execution Status, User prompt, Wait for completion, Include raw result, Task ID, and the output item names). Also confirm that the module is listed under "Adobe CX Enterprise Coworker" in the app picker. -->
