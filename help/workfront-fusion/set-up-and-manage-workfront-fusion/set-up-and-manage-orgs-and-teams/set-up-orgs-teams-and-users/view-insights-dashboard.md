@@ -11,10 +11,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 628fb65a2bd3aa7ed434cde26a55077d176f67f6
+source-git-commit: e132d1a8d365295c887520dfd1243773dcf61263
 workflow-type: tm+mt
-source-wordcount: '1334'
-ht-degree: 3%
+source-wordcount: '1397'
+ht-degree: 2%
 ---
 # Visualizzare la dashboard Approfondimenti per un’organizzazione
 
@@ -71,6 +71,10 @@ In questa tabella vengono elencati tutti gli scenari di errore o di avviso esegu
 Questo grafico consente di visualizzare il numero di operazioni utilizzate nell’organizzazione. È possibile selezionare team o scenari specifici e visualizzare le operazioni dell&#39;ultima settimana, mese o anno.
 * **Scenari principali per operazioni**
 Questo grafico consente di visualizzare quali scenari utilizzano il maggior numero di operazioni. Puoi selezionare team specifici o visualizzare i dati dell’ultimo giorno, settimana o mese.
+* **Operazioni per connettore**
+Questo grafico ad anello mostra quali connettori eseguono la maggior parte delle operazioni dell’organizzazione nel periodo selezionato. I primi otto connettori sono elencati singolarmente e gli altri sono raggruppati come **Altri**.
+
+  Per visualizzare i dettagli di un connettore, passa il cursore del mouse sulla relativa sezione del grafico. Una finestra mostra il nome del connettore, il numero di operazioni e la relativa quota rispetto al totale delle operazioni.
 
 <!--
 
