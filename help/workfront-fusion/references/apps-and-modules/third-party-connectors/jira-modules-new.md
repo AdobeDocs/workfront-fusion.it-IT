@@ -14,9 +14,9 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 818b14eb26bab6d81f95daf1c8c7ee831402c879
+source-git-commit: d0ff8957e8fa6f1871debc7da17255f206918251
 workflow-type: tm+mt
-source-wordcount: '2675'
+source-wordcount: '2703'
 ht-degree: 22%
 ---
 # Moduli Jira
@@ -187,6 +187,7 @@ La creazione di una connessione di base a Jira varia a seconda che si crei una c
 >[!IMPORTANT]
 >
 > Per creare una connessione di base a Jira Cloud, è necessario disporre di un token API Jira.
+>Il token Jira **deve** avere almeno l&#39;ambito `read:jira-user` per creare una connessione.
 >Per istruzioni sull&#39;acquisizione di un token Jira API, consulta [Gestire i token API per il tuo account Atlassian](https://support.atlassian.com/atlassian-account/docs/manage-api-tokens-for-your-atlassian-account) nella documentazione di Atlassian.
 
 
@@ -302,6 +303,11 @@ Se il file non esiste, è necessario crearlo.
 ### Creare una connessione token API dell’account del servizio a Jira
 
 Utilizza questa opzione per un account del servizio Jira che si autentica con un token API. Nel campo **Tipo di connessione**, selezionare **Token API account di servizio**.
+
+>[!IMPORTANT]
+>
+>Il token Jira **deve** avere almeno l&#39;ambito `read:jira-user` per creare una connessione.
+
 
 1. In qualsiasi modulo Jira, fai clic su **Aggiungi** accanto al campo **Connessione**.
 1. Nel campo **Tipo di connessione**, selezionare **Token API account di servizio**.
