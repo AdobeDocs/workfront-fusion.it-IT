@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Metadata
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: e1f947788b59c7bc668bb5f751b8726ed2fd3177
 workflow-type: tm+mt
-source-wordcount: '2614'
-ht-degree: 19%
+source-wordcount: '3277'
+ht-degree: 16%
 ---
 # [!DNL Power BI] moduli
 
@@ -91,6 +91,122 @@ Il connettore Power BI di Microsoft utilizza quanto segue:
  </tbody> 
  </table>
 
+## Connettere [!DNL Power BI] a Workfront Fusion {#connect-power-bi-to-workfront-fusion}
+
+* [Connettere Power BI a Workfront Fusion utilizzando un account personale](#connect-power-bi-to-workfront-fusion-using-a-personal-account)
+* [Connettere Power BI a Workfront Fusion utilizzando un’entità servizio](#connect-power-bi-to-workfront-fusion-using-a-service-principal)
+
+### Connettere Power BI a Workfront Fusion utilizzando un account personale
+
+Per istruzioni sulla connessione dell&#39;account [!DNL Power BI] a Workfront Fusion con un account personale, vedere [Creare una connessione ad Adobe Workfront Fusion - Istruzioni di base](/help/workfront-fusion/create-scenarios/connect-to-apps/connect-to-fusion-general.md).
+
+### Connettere Power BI a Workfront Fusion utilizzando un’entità servizio
+
+È possibile creare una connessione che utilizza un&#39;entità servizio (una connessione API dell&#39;applicazione) invece di un account personale. Questa opzione è utile quando si desidera che la connessione venga eseguita come identità di un&#39;applicazione o di un servizio anziché come persona specifica. Questo può essere utile in modo che l’integrazione non si interrompa se, ad esempio, quella persona lascia l’azienda o modifica la propria password.
+
++++ Espandi per visualizzare le istruzioni per la connessione di Power BI ad Adobe Workfront Fusion utilizzando un’entità servizio.
+
+>[!IMPORTANT]
+>
+>Questo tipo di connessione è disponibile per tutti i moduli [!DNL Power BI] ad eccezione dei moduli della categoria [App](#apps). I moduli App non supportano l&#39;autenticazione dell&#39;entità servizio. Per utilizzarli, crea una connessione con un account personale.
+
+* [Prerequisiti per la connessione di Power BI a Workfront Fusion tramite un’entità servizio](#prerequisites-to-connecting-power-bi-to-workfront-fusion-using-a-service-principal)
+* [Creare la registrazione dell’app in Microsoft Entra ID](#create-the-app-registration-in-microsoft-entra-id-service-principal)
+* [Creare un segreto client](#create-a-client-secret-service-principal)
+* [Raccogliere i dettagli di connessione](#collect-your-connection-details-service-principal)
+* [Concedi all&#39;entità servizio l&#39;accesso a Power BI](#give-the-service-principal-access-to-power-bi)
+* [Creare la connessione](#create-the-connection-service-principal)
+
+#### Prerequisiti per la connessione di Power BI a Workfront Fusion tramite un’entità servizio
+
+Per creare questa connessione, è necessario disporre dei seguenti elementi:
+
+* Accesso **Amministratore globale** o **Amministratore applicazioni** in Microsoft Entra ID, per registrare l&#39;app. Se non disponi di questo accesso, chiedi a qualcuno del tuo team IT o di identità di completare quel passaggio al posto tuo.
+* Accesso amministratore a Power BI, per consentire all’entità principale del servizio di accedere al contenuto Power BI. Spesso si tratta di una persona diversa da quella che gestisce l’Entra ID di Microsoft.
+
+#### Creare la registrazione dell’app in Microsoft Entra ID (entità servizio) {#create-the-app-registration-in-microsoft-entra-id-service-principal}
+
+1. Accedere al centro di amministrazione [!DNL Microsoft Entra].
+1. Vai a **[!UICONTROL Registrazioni app]** > **[!UICONTROL Nuova registrazione]**.
+1. Assegna all’app un nome chiaro e riconoscibile. Ad esempio, `Workfront Fusion Power BI Integration`.
+1. Lascia vuoto **[!UICONTROL URI reindirizzamento]**. Questa connessione non richiede l&#39;accesso tramite un browser.
+1. Select **[!UICONTROL Registra]**.
+1. Continua con [Crea un segreto client](#create-a-client-secret-service-principal).
+
+#### Creare un segreto client {#create-a-client-secret-service-principal}
+
+1. Nella tua nuova registrazione all&#39;app, vai a **[!UICONTROL Certificati e segreti]**.
+1. Select **[!UICONTROL Nuovo segreto client]**, aggiungi una descrizione e scegli un periodo di scadenza.
+1. Select **[!UICONTROL Aggiungi]**.
+1. Copia immediatamente il **[!UICONTROL Valore]** del segreto. Viene visualizzato una sola volta. Se esci prima di copiarlo, devi crearne uno nuovo.
+1. Continua con [Raccogliere i dettagli della connessione](#collect-your-connection-details-service-principal).
+
+#### Raccogliere i dettagli di connessione (entità servizio) {#collect-your-connection-details-service-principal}
+
+1. Nella pagina **[!UICONTROL Panoramica]** della registrazione dell&#39;app, prendi nota dei seguenti valori. Immetti questi valori durante la creazione della connessione nel modulo.
+
+   <table style="table-layout:auto">
+    <col>
+    <col>
+    <tbody>
+     <tr>
+      <td role="rowheader">[!UICONTROL ID tenant]</td>
+      <td>Nella pagina Panoramica, con etichetta <b>ID directory (tenant)</b>.</td>
+     </tr>
+     <tr>
+      <td role="rowheader">[!UICONTROL ID client]</td>
+      <td>Nella pagina Panoramica, etichettato <b>ID applicazione (client)</b>.</td>
+     </tr>
+     <tr>
+      <td role="rowheader">[!UICONTROL Client Secret] (Segreto client)</td>
+      <td>Il valore copiato in <a href="#create-a-client-secret-service-principal" class="MCXref xref">Crea un segreto client</a>.</td>
+     </tr>
+    </tbody>
+   </table>
+
+1. Continua con [Assegna all&#39;entità servizio l&#39;accesso a Power BI](#give-the-service-principal-access-to-power-bi).
+
+#### Concedi all&#39;entità servizio l&#39;accesso a Power BI
+
+La registrazione dell’app in Microsoft Entra ID ne crea solo l’identità. L&#39;app non ha ancora accesso ai dati di [!DNL Power BI]. Concedi l&#39;accesso in [!DNL Power BI].
+
+Per istruzioni, consulta la documentazione di Power BI.
+
+#### Creare la connessione {#create-the-connection-service-principal}
+
+1. In un modulo [!DNL Power BI], fai clic su **[!UICONTROL Aggiungi]** accanto al campo [!UICONTROL Connessione] per aprire la casella **[!UICONTROL Crea connessione]**.
+1. Nel campo [!UICONTROL Tipo di connessione], selezionare **[!UICONTROL Microsoft Power BI (Application API)]**.
+1. Compila i campi seguenti:
+
+   <table style="table-layout:auto">
+    <col>
+    <col>
+    <tbody>
+     <tr>
+      <td role="rowheader">[!UICONTROL Connection name] (Nome della connessione)</td>
+      <td>Immettere un nome per la connessione che si sta creando.</td>
+     </tr>
+     <tr>
+      <td role="rowheader">[!UICONTROL ID tenant]</td>
+      <td>Immettere l'ID <b>Directory (tenant)</b> dalla pagina Panoramica della registrazione dell'app.</td>
+     </tr>
+     <tr>
+      <td role="rowheader">[!UICONTROL ID client]</td>
+      <td>Immettere l'<b>ID applicazione (client)</b> dalla pagina Panoramica della registrazione dell'app.</td>
+     </tr>
+     <tr>
+      <td role="rowheader">[!UICONTROL Client Secret] (Segreto client)</td>
+      <td>Immettere il valore segreto client copiato in <a href="#create-a-client-secret-service-principal" class="MCXref xref">Creare un segreto client</a>.</td>
+     </tr>
+    </tbody>
+   </table>
+
+1. Fai clic su **[!UICONTROL Continua]** per salvare la connessione e tornare al modulo.
+
+   Se tutto è configurato correttamente, la connessione viene convalidata correttamente.
+
++++
+
 ## Moduli [!DNL Power BI] e relativi campi
 
 Quando esegui la configurazione di [!DNL Power BI], Workfront Fusion mostra i campi elencati di seguito. Insieme a questi, potrebbero essere mostrati campi aggiuntivi, a seconda di fattori come il livello di accesso nell’app o nel servizio. Un titolo in grassetto in un modulo indica un campo obbligatorio.
@@ -131,7 +247,7 @@ Questo modulo di azione crea un nuovo dashboard.
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL ID gruppo]  </td>
-      <td>Seleziona o mappa l’ID del gruppo proprietario del nuovo dashboard.</td>
+      <td>Select o mappare l’ID del gruppo proprietario del nuovo dashboard.</td>
     </tr>
   </tbody>
 </table>
@@ -151,7 +267,7 @@ Questo modulo di azione recupera i metadati di un dashboard specificato.
     <tr>
       <td role="rowheader">[!UICONTROL Inserisci un ID dashboard]</td>
       <td>
-        <p>Seleziona o mappa l’opzione per scegliere il dashboard per il quale desideri recuperare i metadati.</p>
+        <p>Select o mappa l’opzione per scegliere il dashboard per il quale recuperare i metadati.</p>
       </td>
     </tr>
     <tr>
@@ -162,7 +278,7 @@ Questo modulo di azione recupera i metadati di un dashboard specificato.
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL ID gruppo]  </td>
-      <td>Seleziona o mappa l’ID del gruppo a cui appartengono le dashboard per le quali desideri recuperare i metadati.</td>
+      <td>Select o mappa l’ID del gruppo a cui appartengono le dashboard per le quali desideri recuperare i metadati.</td>
     </tr>
   </tbody>
 </table>
@@ -182,7 +298,7 @@ Questo modulo di azione recupera i metadati di una sezione del dashboard specifi
     <tr>
       <td role="rowheader">[!UICONTROL Inserisci un ID dashboard]</td>
       <td>
-        <p>Seleziona o mappa l’opzione per scegliere i dettagli del dashboard da recuperare.</p>
+        <p>Select o mappa l’opzione per scegliere i dettagli del dashboard da recuperare.</p>
       </td>
     </tr>
     <tr>
@@ -197,7 +313,7 @@ Questo modulo di azione recupera i metadati di una sezione del dashboard specifi
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL ID gruppo]  </td>
-      <td>Seleziona o mappa l’ID del gruppo a cui appartiene la sezione da recuperare.</td>
+      <td>Select o mappa l’ID del gruppo a cui appartiene la sezione da recuperare.</td>
     </tr>
   </tbody>
 </table>
@@ -217,7 +333,7 @@ Questo modulo di ricerca recupera un elenco di riquadri del dashboard.
   <tr>
     <td role="rowheader">[!UICONTROL Inserisci un ID dashboard]</td>
     <td>
-      <p>Seleziona o mappa l’opzione per scegliere il dashboard di cui desideri elencare le tessere.</p>
+      <p>Select o mappare l’opzione per scegliere il dashboard di cui desideri elencare le tessere.</p>
     </td>
   </tr>
   <tr>
@@ -228,7 +344,7 @@ Questo modulo di ricerca recupera un elenco di riquadri del dashboard.
   </tr>
   <tr>
     <td role="rowheader">[!UICONTROL ID gruppo]  </td>
-    <td>Seleziona o mappa l’ID del Gruppo a cui appartengono le dashboard contenenti le tessere che desideri elencare.</td>
+    <td>Select o mappa l’ID del gruppo a cui appartengono le dashboard contenenti le tessere che desideri elencare.</td>
   </tr>
   <tr>
     <td role="rowheader">[!UICONTROL Limite]  </td>
@@ -254,7 +370,7 @@ Questo modulo di ricerca recupera un elenco di dashboard.
     <tr>
       <td role="rowheader">[!UICONTROL ID gruppo]  </td>
       <td>
-        <p>Seleziona o mappa l’ID del gruppo a cui appartengono le dashboard che desideri elencare.</p>
+        <p>Select o mappa l’ID del gruppo a cui appartengono le dashboard che desideri elencare.</p>
       </td>
     </tr>
     <tr>
@@ -288,7 +404,7 @@ Questo modulo di azione copia un rapporto esistente.
     <tr>
       <td role="rowheader">[!UICONTROL Inserisci un ID report]</td>
       <td>
-        <p>Seleziona o mappa l’opzione per scegliere il rapporto da copiare.</p>
+        <p>Select o mappare l’opzione per scegliere il rapporto da copiare.</p>
       </td>
     </tr>
     <tr>
@@ -299,7 +415,7 @@ Questo modulo di azione copia un rapporto esistente.
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL ID gruppo]  </td>
-      <td>Seleziona o mappa l’ID del gruppo a cui appartiene il rapporto da copiare.</td>
+      <td>Select o mappare l’ID del gruppo a cui appartiene il rapporto da copiare.</td>
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL Nome nuovo report copiato]</td>
@@ -323,7 +439,7 @@ Questo modulo di azione elimina un rapporto.
     <tr>
       <td role="rowheader">[!UICONTROL Inserisci un ID report]</td>
       <td>
-        <p>Seleziona o mappa l’opzione per scegliere il rapporto da eliminare.</p>
+        <p>Select o mappare l’opzione per scegliere il rapporto da eliminare.</p>
       </td>
     </tr>
     <tr>
@@ -334,7 +450,7 @@ Questo modulo di azione elimina un rapporto.
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL ID gruppo]  </td>
-      <td>Seleziona o mappa l’ID del gruppo proprietario del rapporto che desideri eliminare.</td>
+      <td>Select o mappare l’ID del gruppo proprietario del rapporto che desideri eliminare.</td>
     </tr>
   </tbody>
 </table>
@@ -354,7 +470,7 @@ Questo modulo di azione recupera i metadati di un rapporto specificato.
     <tr>
       <td role="rowheader">[!UICONTROL Inserisci un ID report]</td>
       <td>
-        <p>Seleziona o mappa l’opzione per scegliere il rapporto per il quale desideri recuperare i metadati.</p>
+        <p>Select o mappa l’opzione per scegliere il rapporto per il quale desideri recuperare i metadati.</p>
       </td>
     </tr>
     <tr>
@@ -365,7 +481,7 @@ Questo modulo di azione recupera i metadati di un rapporto specificato.
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL ID gruppo]  </td>
-      <td>Seleziona o mappa l’ID del gruppo a cui appartiene il rapporto per il quale desideri recuperare i metadati.</td>
+      <td>Select o mappare l’ID del gruppo a cui appartiene il rapporto per il quale desideri recuperare i metadati.</td>
     </tr>
   </tbody>
 </table>
@@ -385,7 +501,7 @@ Questo modulo di ricerca recupera un elenco di rapporti.
     <tr>
       <td role="rowheader">[!UICONTROL ID gruppo]  </td>
       <td>
-        <p>Seleziona o mappa l’ID del gruppo a cui appartengono i rapporti che desideri elencare.</p>
+        <p>Select o mappare l’ID del gruppo a cui appartengono i rapporti che desideri elencare.</p>
       </td>
     </tr>
     <tr>
@@ -421,7 +537,7 @@ Questo modulo di azione aggiunge o elimina righe di una tabella di set di dati p
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL Immettere una tabella]</td>
-      <td>Seleziona o mappa l’opzione per selezionare il set di dati contenente la tabella da regolare.</td>
+      <td>Select o mappa l’opzione per selezionare il set di dati contenente la tabella da regolare.</td>
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL ID set di dati]</td>
@@ -438,9 +554,9 @@ Questo modulo di azione aggiunge o elimina righe di una tabella di set di dati p
       <td>Inserisci o mappa l’ID del gruppo proprietario del set di dati.</td>
     </tr>
     <tr>
-      <td role="rowheader">[!UICONTROL Seleziona azione]</td>
+      <td role="rowheader">[!UICONTROL Select l'azione]</td>
       <td>
-        <p>Seleziona o mappa l’azione da eseguire.</p>
+        <p>Select o mappare l’azione da eseguire.</p>
         <ul>
           <li>
             <p>[!UICONTROL Aggiungi righe]</p>
@@ -464,7 +580,7 @@ Questo modulo di azione aggiunge o elimina righe di una tabella di set di dati p
           <li>
             <p><b>[!UICONTROL Tipo di campo]</b>
             </p>
-            <p>Seleziona o mappa il tipo di campo:</p>
+            <p>Select o mappa il tipo di campo:</p>
             <ul>
               <li>
                 <p>Booleano</p>
@@ -508,12 +624,12 @@ Questo modulo di azione crea un nuovo set di dati.
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL ID gruppo]  </td>
-      <td>Seleziona o mappa l’ID del gruppo proprietario del nuovo set di dati.</td>
+      <td>Select o mappa l’ID del gruppo proprietario del nuovo set di dati.</td>
     </tr>
     <tr>
-      <td role="rowheader">Modalità predefinita </td>
+      <td role="rowheader">Modalità predefinita [!UICONTROL]</td>
       <td>
-        <p>Seleziona o mappa la modalità predefinita per il set di dati:</p>
+        <p>Select o mappa la modalità predefinita per il set di dati:</p>
         <ul>
           <li>
             <p><b>[!UICONTROL As Azure]</b>: un set di dati con una connessione live a [!DNL Azure Analysis Service]</p>
@@ -544,7 +660,7 @@ Questo modulo di azione crea un nuovo set di dati.
     <tr>
       <td role="rowheader">[!DNL Default Retention Policy]  </td>
       <td>
-        <p>Seleziona o mappa il criterio intenzionale per il set di dati:</p>
+        <p>Select o mappa il criterio intenzionale per il set di dati:</p>
         <ul>
           <li>
             <p>[!UICONTROL Nessuno]</p>
@@ -583,7 +699,7 @@ Questo modulo di azione crea un nuovo set di dati.
           <li>
             <p><b>[!UICONTROL Tipo di dati]</b>
             </p>
-            <p>Selezionare o mappare il tipo di dati:</p>
+            <p>Select o mappa il tipo di dati:</p>
             <ul>
               <li>
                 <p>[!UICONTROL Stringa]</p>
@@ -625,7 +741,7 @@ Questo modulo di azione crea un nuovo set di dati.
   <col/>
   <tbody>
     <tr>
-      <td role="rowheader">Database   </td>
+      <td role="rowheader">Database [!UICONTROL]  </td>
       <td>
         <p>Immettere o mappare il database che si desidera utilizzare.</p>
       </td>
@@ -649,9 +765,9 @@ Questo modulo di azione crea un nuovo set di dati.
       </td>
     </tr>
     <tr>
-      <td role="rowheader">Tipo di origine dati   </td>
+      <td role="rowheader">Tipo di origine dati [!UICONTROL]  </td>
       <td>
-        <p>Selezionare o mappare il tipo di origine dati. Esempio: SQL.</p>
+        <p>Select o mappare il tipo di origine dati. Esempio: SQL.</p>
       </td>
     </tr>
     <tr>
@@ -676,7 +792,7 @@ Questo modulo di azione elimina un set di dati.
     <tr>
       <td role="rowheader">[!UICONTROL Inserisci un ID report]</td>
       <td>
-        <p>Seleziona o mappa l’opzione per scegliere il set di dati da eliminare.</p>
+        <p>Select o mappa l’opzione per scegliere il set di dati da eliminare.</p>
       </td>
     </tr>
     <tr>
@@ -687,7 +803,7 @@ Questo modulo di azione elimina un set di dati.
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL ID gruppo]  </td>
-      <td>Seleziona o mappa l’ID del gruppo proprietario del set di dati da eliminare.</td>
+      <td>Select o mappare l’ID del gruppo proprietario del set di dati da eliminare.</td>
     </tr>
   </tbody>
 </table>
@@ -707,7 +823,7 @@ Questo modulo di azione recupera i metadati di un set di dati specificato.
     <tr>
       <td role="rowheader">[!UICONTROL Inserisci un ID report]</td>
       <td>
-        <p>Seleziona o mappa l’opzione per scegliere il rapporto per il quale desideri recuperare i metadati.</p>
+        <p>Select o mappa l’opzione per scegliere il rapporto per il quale desideri recuperare i metadati.</p>
       </td>
     </tr>
     <tr>
@@ -718,7 +834,7 @@ Questo modulo di azione recupera i metadati di un set di dati specificato.
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL ID gruppo]  </td>
-      <td>Seleziona o mappa l’ID del gruppo a cui appartiene il set di dati per il quale desideri recuperare i metadati.</td>
+      <td>Select o mappa l’ID del gruppo a cui appartiene il set di dati per il quale desideri recuperare i metadati.</td>
     </tr>
   </tbody>
 </table>
@@ -737,7 +853,7 @@ Questo modulo di ricerca recupera un elenco di set di dati.
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL ID gruppo]  </td>
-      <td>Seleziona o mappa l’ID del gruppo a cui appartiene il rapporto per il quale desideri recuperare i metadati.</td>
+      <td>Select o mappare l’ID del gruppo a cui appartiene il rapporto per il quale desideri recuperare i metadati.</td>
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL Limite]</td>
@@ -762,7 +878,7 @@ Questo modulo di azione aggiorna un set di dati specificato.
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL Immettere un set di dati]</td>
-      <td>Seleziona o mappa l’opzione per selezionare il set di dati da aggiornare.</td>
+      <td>Select o mappa l’opzione per selezionare il set di dati da aggiornare.</td>
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL ID set di dati]</td>
@@ -781,7 +897,7 @@ Questo modulo di azione aggiorna un set di dati specificato.
     <tr>
       <td role="rowheader">[!UICONTROL Opzione Notify]  </td>
       <td>
-        <p>Seleziona o mappa l’opzione per la notifica:</p>
+        <p>Select o mappa l’opzione per notificare:</p>
         <ul>
           <li>
             <p>[!UICONTROL Mail al completamento]</p>
@@ -799,6 +915,10 @@ Questo modulo di azione aggiorna un set di dati specificato.
 </table>
 
 ### App
+
+>[!NOTE]
+>
+>I moduli App non supportano il tipo di connessione dell&#39;entità servizio. Per ulteriori informazioni, vedere [Connettere Power BI a Workfront Fusion utilizzando un&#39;entità servizio](#connect-power-bi-to-workfront-fusion-using-a-service-principal).
 
 * [Ottieni un’app](#get-an-app)
 * [Ottieni dashboard di un’app](#get-an-apps-dashboard)
@@ -823,7 +943,7 @@ Questo modulo di azione recupera i metadati di un’app specificata.
     <tr>
       <td role="rowheader">[!UICONTROL ID app]  </td>
       <td>
-        <p>Seleziona o mappa l’ID dell’app da recuperare.</p>
+        <p>Select o mappa l’ID dell’app che desideri recuperare.</p>
       </td>
     </tr>
   </tbody>
@@ -844,13 +964,13 @@ Questo modulo di azione recupera i metadati del dashboard di un’app specificat
     <tr>
       <td role="rowheader">[!UICONTROL ID app]  </td>
       <td>
-        <p>Seleziona o mappa l’ID dell’app che contiene il dashboard da recuperare.</p>
+        <p>Select o mappa l’ID dell’app che contiene il dashboard da recuperare.</p>
       </td>
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL ID report]</td>
       <td>
-        <p>  Seleziona o mappa l’ID del dashboard che desideri recuperare.</p>
+        <p>  Select o mappa l’ID del dashboard che desideri recuperare.</p>
       </td>
     </tr>
   </tbody>
@@ -871,13 +991,13 @@ Questo modulo di azione recupera i metadati del rapporto di un’app specificata
     <tr>
       <td role="rowheader">[!UICONTROL ID app]  </td>
       <td>
-        <p>Seleziona o mappa l’ID dell’app che contiene il rapporto da recuperare.</p>
+        <p>Select o mappa l’ID dell’app che contiene il rapporto da recuperare.</p>
       </td>
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL ID report]</td>
       <td>
-        <p>  Seleziona o mappa l’ID del rapporto che desideri recuperare.</p>
+        <p>  Select o mappa l’ID del rapporto che desideri recuperare.</p>
       </td>
     </tr>
   </tbody>
@@ -918,7 +1038,7 @@ Questo modulo di ricerca recupera un elenco di dashboard da un’app specificata
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL ID app]</td>
-      <td>Seleziona o mappa l’ID dell’app da cui desideri elencare le dashboard.</td>
+      <td>Select o mappa l’ID dell’app da cui desideri elencare le dashboard.</td>
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL Limite]  </td>
@@ -943,7 +1063,7 @@ Questo modulo di ricerca recupera un elenco di tutti i rapporti dall’app speci
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL ID app]</td>
-      <td>Seleziona o mappa l’ID dell’app da cui desideri elencare i rapporti.</td>
+      <td>Select o mappa l’ID dell’app da cui desideri elencare i rapporti.</td>
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL Limite]  </td>
@@ -1002,7 +1122,7 @@ Questo modulo di azione esegue una chiamata API all&#39;API [!DNL Power BI].
         <p>[!UICONTROL Metodo]</p>
       </td>
       <td>
-        <p>Seleziona il metodo di richiesta [!UICONTROL HTTP] necessario per configurare la chiamata API. Per ulteriori informazioni, vedere Metodi di richiesta [!UICONTROL HTTP].</p>
+        <p>Select il metodo di richiesta [!UICONTROL HTTP] necessario per configurare la chiamata API. Per ulteriori informazioni, vedere Metodi di richiesta [!UICONTROL HTTP].</p>
       </td>
     </tr>
     <tr>
