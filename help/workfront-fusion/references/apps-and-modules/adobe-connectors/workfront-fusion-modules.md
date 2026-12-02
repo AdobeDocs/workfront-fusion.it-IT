@@ -9,10 +9,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 06b6c3b3a37d2b66eae61951ffc0aaf558d1b180
+source-git-commit: 402f620bfda24f5fbda4d53a4e00e9d3cc3d2d70
 workflow-type: tm+mt
-source-wordcount: '1806'
-ht-degree: 17%
+source-wordcount: '1843'
+ht-degree: 16%
 ---
 # Moduli Workfront Fusion
 
@@ -62,7 +62,7 @@ Per ulteriori dettagli sulle informazioni contenute in questa tabella, consulta 
     <tbody> 
      <tr> 
       <td role="rowheader">[!UICONTROL Connection type] (Tipo di connessione)</td> 
-      <td>Selezionare il tipo di connessione da creare.</td> 
+      <td>Select il tipo di connessione da creare.</td> 
      </tr> 
      <tr> 
       <td role="rowheader">[!UICONTROL Connection name] (Nome della connessione)</td> 
@@ -82,7 +82,7 @@ Per ulteriori dettagli sulle informazioni contenute in questa tabella, consulta 
      </tr> 
      <tr> 
       <td role="rowheader">[!UICONTROL Region]</td> 
-      <td>Selezionare l'area Fusion per la connessione.</td> 
+      <td>Select l'area Fusion per questa connessione.</td> 
      </tr> 
     </tbody> 
    </table>
@@ -120,11 +120,11 @@ Questo modulo di attivazione avvia uno scenario quando vengono creati, aggiornat
   </tr> 
   <tr> 
    <td role="rowheader">Osserva</td> 
-   <td>Seleziona il tipo di modifica per cui desideri che il modulo controlli.</td> 
+   <td><p>Select il tipo di modifica per cui desideri che il modulo controlli:</p><ul><li><b>Solo nuovi record</b>: avvia lo scenario quando viene creato un record.</li><li><b>Solo record aggiornati</b>: avvia lo scenario quando viene aggiornato un record esistente.</li><li><b>Record nuovi e aggiornati</b>: avviare lo scenario quando viene creato o aggiornato un record.</li></ul></td> 
   </tr> 
   <tr> 
    <td role="rowheader">Tipo di record</td> 
-   <td>Selezionare il tipo di record da controllare: <b>Scenario</b> o <b>Esecuzione</b>.</td> 
+   <td>Select il tipo di record che si desidera controllare: <b>Scenario</b> o <b>Esecuzione</b>.</td> 
   </tr> 
   <tr> 
    <td role="rowheader">ID scenario</td> 
@@ -168,7 +168,7 @@ Questo modulo crea una copia del record specificato.
   </tr> 
   <tr> 
    <td role="rowheader">Tipo di record</td> 
-   <td> Selezionare il tipo di record da clonare. </td> 
+   <td> Select il tipo di record da clonare. </td> 
   </tr> 
   <tr> 
    <td role="rowheader">ID scenario / ID hook / ID struttura dati</td> 
@@ -222,7 +222,7 @@ Questo modulo elimina un record specificato.
   </tr> 
   <tr> 
    <td role="rowheader">Tipo di record</td> 
-   <td> Selezionare il tipo di record che si desidera eliminare. </td> 
+   <td> Select il tipo di record che si desidera eliminare. </td> 
   </tr> 
   <tr> 
    <td role="rowheader">Altri campi</td> 
@@ -245,11 +245,11 @@ Questo modulo restituisce un elenco di record impaginato utilizzando il paging b
   </tr> 
   <tr> 
    <td role="rowheader">Tipo di record</td> 
-   <td>Selezionare il tipo di record di cui si desidera restituire un elenco.</td> 
+   <td>Select il tipo di record di cui si desidera restituire un elenco.</td> 
   </tr> 
   <tr> 
    <td role="rowheader">Campi</td> 
-   <td>Selezionare i campi da includere nei risultati.</td> 
+   <td>Select qualsiasi campo che si desidera includere nei risultati.</td> 
   </tr> 
   <tr> 
    <td role="rowheader">Proprietà</td> 
@@ -265,11 +265,11 @@ Questo modulo restituisce un elenco di record impaginato utilizzando il paging b
   </tr> 
   <tr> 
    <td role="rowheader">Ordina per</td> 
-   <td>Selezionare il campo in base al quale ordinare i risultati.</td> 
+   <td>Select il campo in base al quale ordinare i risultati.</td> 
   </tr> 
   <tr> 
    <td role="rowheader">Direzione</td> 
-   <td>Seleziona se desideri ordinare i risultati in ordine crescente o decrescente.</td> 
+   <td>Select per ordinare i risultati in modo crescente o decrescente.</td> 
   </tr> 
  </tbody> 
 </table>
@@ -288,7 +288,7 @@ Questo modulo recupera il record specificato
   </tr> 
   <tr> 
    <td role="rowheader">Tipo di record</td> 
-   <td> Selezionare il tipo di record che si desidera eliminare. </td> 
+   <td> Select il tipo di record che si desidera eliminare. </td> 
   </tr> 
   <tr> 
    <td role="rowheader">Altri campi</td> 
@@ -311,7 +311,7 @@ Aggiorna un record specificato.
   </tr> 
   <tr> 
    <td role="rowheader">Tipo di record</td> 
-   <td> Selezionare il tipo di record da aggiornare. </td> 
+   <td> Select il tipo di record da aggiornare. </td> 
   </tr> 
   <tr> 
    <td role="rowheader">Nome</td> 
@@ -343,7 +343,7 @@ Questo modulo esporta i registri attività.
   </tr> 
   <tr> 
    <td role="rowheader">Tipo di file</td> 
-   <td>Selezionare il formato di file in cui si desidera esportare i registri.</td> 
+   <td>Select il formato di file in cui desideri esportare i registri.</td> 
   </tr> 
   <tr> 
    <td role="rowheader">Proprietà</td> 
@@ -359,11 +359,11 @@ Questo modulo esporta i registri attività.
   </tr> 
   <tr> 
    <td role="rowheader">Ordina per</td> 
-   <td>Selezionare il campo in base al quale ordinare i risultati.</td> 
+   <td>Select il campo in base al quale ordinare i risultati.</td> 
   </tr> 
   <tr> 
    <td role="rowheader">Direzione</td> 
-   <td>Seleziona se desideri ordinare i risultati in ordine crescente o decrescente.</td> 
+   <td>Select per ordinare i risultati in modo crescente o decrescente.</td> 
   </tr> 
  </tbody> 
 </table>
@@ -425,7 +425,7 @@ Questo modulo ottiene le dipendenze del record.
    <td> <p>Per istruzioni sulla connessione di Workfront Fusion a Workfront Fusion, vedere <a href="#connect-workfront-fusion-to-workfront-fusion" class="MCXref xref">Connessione di Workfront Fusion a Workfront Fusion</a> in questo articolo.</p> </td> 
   <tr> 
    <td role="rowheader">Tipo di record</td> 
-   <td> Selezionare il tipo di record per il quale si desidera recuperare le dipendenze. </td> 
+   <td> Select il tipo di record per il quale si desidera recuperare le dipendenze. </td> 
   </tr> 
   <tr> 
    <td role="rowheader">ID scenario/ID hook</td> 
@@ -449,11 +449,11 @@ Questo modulo identifica ciò che dipende da una determinata risorsa. Utilizza q
   </tr> 
   <tr> 
    <td role="rowheader">Tipo di record</td> 
-   <td>Selezionare il tipo di record che si desidera verificare per gli elementi dipendenti.</td> 
+   <td>Select il tipo di record che si desidera verificare per gli elementi dipendenti.</td> 
   </tr> 
   <tr> 
    <td role="rowheader">Tipo</td> 
-   <td>Selezionare il tipo di dipendenti che si desidera verificare.</td> 
+   <td>Select il tipo di dipendenti che si desidera verificare.</td> 
   </tr> 
   <tr> 
    <td role="rowheader">ID</td> 
@@ -492,11 +492,11 @@ Questo modulo restituisce un elenco impaginato di scenari che fanno riferimento 
   </tr> 
   <tr> 
    <td role="rowheader">Ordina per</td> 
-   <td>Selezionare il campo in base al quale ordinare i risultati.</td> 
+   <td>Select il campo in base al quale ordinare i risultati.</td> 
   </tr> 
   <tr> 
    <td role="rowheader">Direzione</td> 
-   <td>Seleziona se desideri ordinare i risultati in ordine crescente o decrescente.</td> 
+   <td>Select per ordinare i risultati in modo crescente o decrescente.</td> 
   </tr> 
  </tbody> 
 </table>
