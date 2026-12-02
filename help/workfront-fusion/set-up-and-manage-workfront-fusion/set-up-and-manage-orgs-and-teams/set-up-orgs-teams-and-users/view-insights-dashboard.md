@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: e132d1a8d365295c887520dfd1243773dcf61263
+source-git-commit: ddba13c9b0e8ad8eafd2bb4a44efcbd741f99a00
 workflow-type: tm+mt
-source-wordcount: '1397'
+source-wordcount: '1505'
 ht-degree: 2%
 ---
 # Visualizzare la dashboard Approfondimenti per un’organizzazione
@@ -69,12 +69,18 @@ Nel dashboard Fusion Insights puoi visualizzare le metriche seguenti.
 In questa tabella vengono elencati tutti gli scenari di errore o di avviso eseguiti nell’organizzazione, in modo da poter individuare e risolvere i problemi senza uscire dal dashboard.
 * **Operazioni organizzazione**
 Questo grafico consente di visualizzare il numero di operazioni utilizzate nell’organizzazione. È possibile selezionare team o scenari specifici e visualizzare le operazioni dell&#39;ultima settimana, mese o anno.
-* **Scenari principali per operazioni**
-Questo grafico consente di visualizzare quali scenari utilizzano il maggior numero di operazioni. Puoi selezionare team specifici o visualizzare i dati dell’ultimo giorno, settimana o mese.
 * **Operazioni per connettore**
-Questo grafico ad anello mostra quali connettori eseguono la maggior parte delle operazioni dell’organizzazione nel periodo selezionato. I primi otto connettori sono elencati singolarmente e gli altri sono raggruppati come **Altri**.
+Questo grafico ad anello mostra quali connettori eseguono la maggior parte delle operazioni dell’organizzazione nell’ultima settimana, mese o anno. I primi otto connettori sono elencati singolarmente e gli altri sono raggruppati come **Altri**.
 
   Per visualizzare i dettagli di un connettore, passa il cursore del mouse sulla relativa sezione del grafico. Una finestra mostra il nome del connettore, il numero di operazioni e la relativa quota rispetto al totale delle operazioni.
+* **Operazioni per team**
+Questa lista classifica mostra i team che hanno eseguito il maggior numero di operazioni nell&#39;ultima settimana, mese o anno, con la quota di ogni team sul totale. Per filtrare gli altri widget in base a un team, fare clic sul team.
+* **Scenari principali per operazioni**
+Questo grafico consente di visualizzare quali scenari utilizzano il maggior numero di operazioni. Puoi selezionare team specifici o visualizzare i dati dell’ultimo giorno, settimana o mese.
+
+>[!NOTE]
+>
+>L’intervallo temporale selezionato nella parte superiore delle sezioni Operazioni si applica a tutte le metriche in tale sezione.
 
 <!--
 
@@ -99,6 +105,10 @@ Questo grafico ad anello mostra quali connettori eseguono la maggior parte delle
 
 ## Visualizzare il dashboard di Fusion Insights
 
+Puoi aprire il dashboard di Fusion Insights dal menu di navigazione a sinistra per visualizzare le metriche di esecuzione per l&#39;intera organizzazione oppure puoi aprirlo da uno scenario per visualizzare il widget **[!UICONTROL Operazioni organizzazione]** già filtrato per quello scenario e il relativo team.
+
+### Visualizzare il dashboard Fusion Insights per l’intera organizzazione
+
 1. In Fusion, fai clic su **Approfondimenti** nell&#39;area di navigazione a sinistra.
 
    Viene visualizzata la dashboard.
@@ -112,6 +122,24 @@ Questo grafico ad anello mostra quali connettori eseguono la maggior parte delle
 1. Per modificare l&#39;intervallo di tempo del dashboard, selezionare il campo Intervallo di tempo nell&#39;angolo superiore destro del dashboard, quindi selezionare un nuovo intervallo di tempo. L’intervallo di tempo disponibile più lungo è di 24 ore e il più breve è di 15 minuti.
 1. Per aggiornare i grafici, fare clic sull&#39;icona Aggiorna nell&#39;angolo superiore destro del dashboard.
 1. Per visualizzare un pool di lavoro diverso, fare clic sul campo Pool nell&#39;angolo superiore sinistro del dashboard, quindi selezionare il pool da visualizzare.
+
+### Apri la dashboard Approfondimenti da uno scenario
+
+Puoi aprire il dashboard Approfondimenti con il widget **[!UICONTROL Operazioni organizzazione]** filtrato per uno scenario e un team specifici.
+
+Per passare alla pagina Approfondimenti da uno scenario:
+
+1. Apri la pagina dei dettagli dello scenario:
+
+   1. Fai clic sulla scheda **[!UICONTROL Scenario]** nel pannello a sinistra, quindi fai clic su uno scenario su cui desideri visualizzare i dettagli.
+
+      Oppure
+
+      Se si sta lavorando sullo scenario nell&#39;editor scenario, fare clic sulla freccia sinistra ![Esci dalla modifica](assets/exit-editing-arrow.png) nell&#39;angolo superiore sinistro della finestra.
+1. Fai clic sulla scheda **Rapporti** nella parte superiore della pagina.
+
+   Il widget **[!UICONTROL Operazioni organizzazione]** viene aperto filtrato in base allo scenario e al team e la pagina scorre fino al widget.
+   Se hai rimosso il widget dalla pagina, viene invece visualizzato un avviso con un pulsante **[!UICONTROL Aggiungi widget]**.
 
 ## Personalizzare la dashboard Approfondimenti
 
@@ -164,24 +192,6 @@ Nei widget **[!UICONTROL Operazioni organizzazione]** e **[!UICONTROL Scenari pr
 >[!NOTE]
 >
 >Il filtro dello scenario nel registro esecuzioni non corrisponde per l’ID.
-
-## Apri la dashboard Approfondimenti da uno scenario
-
-Puoi aprire il dashboard Approfondimenti con il widget **[!UICONTROL Operazioni organizzazione]** filtrato per uno scenario e un team specifici.
-
-Per passare alla pagina Approfondimenti da uno scenario:
-
-1. Apri la pagina dei dettagli dello scenario:
-
-   1. Fai clic sulla scheda **[!UICONTROL Scenario]** nel pannello a sinistra, quindi fai clic su uno scenario su cui desideri visualizzare i dettagli.
-
-      Oppure
-
-      Se si sta lavorando sullo scenario nell&#39;editor scenario, fare clic sulla freccia sinistra ![Esci dalla modifica](assets/exit-editing-arrow.png) nell&#39;angolo superiore sinistro della finestra.
-      1. Fai clic sulla scheda **Rapporti** nella parte superiore della pagina.
-
-* Il widget **[!UICONTROL Operazioni organizzazione]** viene aperto filtrato in base allo scenario e al team e la pagina scorre fino al widget.
-* Se hai rimosso il widget dalla pagina, viene invece visualizzato un avviso con un pulsante **[!UICONTROL Aggiungi widget]**.
 
 ## Usa modalità scura
 
