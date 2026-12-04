@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 850372a59529141a31a1a55035c55a3e506e69fb
+source-git-commit: 725330f56308ddaff6f7f7587b318f72a9ae1a20
 workflow-type: tm+mt
-source-wordcount: '516'
+source-wordcount: '517'
 ht-degree: 20%
 ---
 # Risolvere errori gestiti dalla direttiva Interrompi
@@ -58,7 +58,7 @@ Puoi risolvere l’errore manualmente aggiornando lo scenario (se necessario) ed
 Puoi anche configurare lo scenario in modo da elaborare automaticamente un’esecuzione incompleta rieseguendo lo scenario. Per configurare il modulo in modo da elaborare le esecuzioni incomplete:
 
 1. Fai clic sulla scheda **[!UICONTROL Scenari]** nel pannello a sinistra.
-1. Selezionare lo scenario in cui si desidera aggiungere la soluzione alternativa.
+1. Select lo scenario in cui desideri aggiungere la soluzione alternativa.
 1. Fai clic in un punto qualsiasi dello scenario per accedere all’editor scenario.
 1. Fare clic sull&#39;icona **Controllo flusso** ![Controllo flusso](assets/flow-control-icon.png) e selezionare **Interruzione**.
 1. All&#39;interno del modulo Break, abilita l&#39;opzione [!UICONTROL **Esecuzione automatica**].
@@ -82,4 +82,4 @@ Esistono alcune eccezioni alle esecuzioni memorizzate in Esecuzioni incomplete e
 
 ## Risorse
 
-Per ulteriori informazioni, vedere [Consentire l&#39;archiviazione di esecuzioni incomplete](/help/workfront-fusion/create-scenarios/config-scenarios-settings/configure-scenario-settings.md#allow-storing-incomplete-executions) nell&#39;articolo Configurare le impostazioni dello scenario.
+Per ulteriori informazioni, vedere [Consenti la memorizzazione di esecuzioni incomplete](/help/workfront-fusion/create-scenarios/config-scenarios-settings/configure-scenario-settings.md#allow-storing-of-incomplete-executions) nell&#39;articolo Configurare le impostazioni dello scenario.
