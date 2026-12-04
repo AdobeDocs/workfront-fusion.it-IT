@@ -12,10 +12,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: cc160f0e8c2465b4f102b6d1755088335b2a9fe5
+source-git-commit: 725330f56308ddaff6f7f7587b318f72a9ae1a20
 workflow-type: tm+mt
-source-wordcount: '1757'
-ht-degree: 5%
+source-wordcount: '1950'
+ht-degree: 4%
 ---
 # Configurare le impostazioni di uno scenario
 
@@ -146,7 +146,25 @@ Per ulteriori informazioni sugli avvisi, vedere [Tipi di errore](/help/workfront
 
 ### [!UICONTROL Commit automatico]
 
-Le impostazioni di [!UICONTROL Auto commit] si applicano alle transazioni e definiscono la modalità di elaborazione di uno scenario. Se l&#39;opzione Auto commit è attiva, la fase di commit su ciascun modulo inizia immediatamente dopo il completamento della fase operativa. Se l&#39;opzione Auto commit è disattivata, non viene eseguito alcun commit finché non vengono eseguite operazioni per tutti i moduli (questa è la modalità predefinita).
+L&#39;impostazione [!UICONTROL Auto commit] si applica alle transazioni e definisce la modalità di elaborazione di uno scenario. Questa impostazione è attivata per impostazione predefinita per i nuovi scenari.
+
+* **Attivato:** La fase di commit per ciascun modulo inizia immediatamente dopo il completamento della fase operativa del modulo. I dati vengono salvati immediatamente e non possono essere ripristinati in caso di errore.
+* **Disattivato:** non viene eseguito alcun commit finché la fase dell&#39;operazione non viene completata per tutti i moduli dello scenario.
+
+Non tutti i moduli supportano la transazionale. Le transazioni sono supportate solo dai moduli contrassegnati con il tag &quot;ACID&quot;.
+
+Disattivare [!UICONTROL Commit automatico] quando è necessario eseguire tutti i moduli prima di eseguire il commit delle modifiche. Ad esempio, disattivarla quando un errore in un modulo successivo dovrebbe riportare indietro le modifiche apportate dai moduli precedenti.
+
+Per informazioni su come le impostazioni di commit influiscono sulle esecuzioni non riuscite, vedere [[!UICONTROL Commit trigger last]](#commit-trigger-last) e [[!UICONTROL Allow storage of complete execution]](#allow-storing-of-incomplete-executions).
+
+### [!UICONTROL Ultimo trigger commit]
+
+L&#39;impostazione [!UICONTROL Commit trigger last] controlla quando viene eseguito il commit del modulo trigger. Questa impostazione è attivata per impostazione predefinita per i nuovi scenari.
+
+* **Il:** il trigger esegue il commit solo dopo che il resto dell&#39;esecuzione dello scenario ha avuto esito positivo. Se un modulo non riesce, il trigger non esegue il commit, quindi l’elemento non riuscito viene raccolto nuovamente alla successiva esecuzione.
+* **Disattivato:** il trigger esegue il commit prima nell&#39;esecuzione. Un elemento che non riesce in un secondo momento nell’esecuzione potrebbe essere ignorato senza preavviso.
+
+Lascia attivato [!UICONTROL Commit trigger last] a meno che non si disponga di un motivo specifico per disattivarlo. Ad esempio, disattivarla quando si rielabora un elemento non riuscito causerebbe effetti collaterali duplicati.
 
 ### Numero massimo di cicli
 
