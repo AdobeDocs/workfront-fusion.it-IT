@@ -1,16 +1,15 @@
 ---
 source-git-commit: 67301a4e3c16eaed28f92a1be7556c5574308429
 workflow-type: tm+mt
-source-wordcount: '360'
-ht-degree: 0%
-
+source-wordcount: '369'
+ht-degree: 2%
 ---
 # Esempi di riferimento delle note sulla versione di Fusion
 
 Esempi funzionanti per l&#39;abilità `fusion-release-notes`, in base alle pagine recenti effettive in
 `help/workfront-fusion/fusion-product-releases/fusion-releases-2026/`.
 
-&#x200B;---
+---
 
 ## Esempio 1: settimana multifunzionale diretta
 
@@ -31,7 +30,7 @@ This page describes all enhancements made in Adobe Workfront Fusion the week of 
 
 For a list of all recent changes, see [Adobe Workfront Fusion release activity](/help/workfront-fusion/fusion-product-releases/fusion-release-activity.md).
 
-For a list of recent bug fixes in Workfront Fusion, see the [Workfront Maintenance Updates](https://experienceleague.adobe.com/it/docs/workfront-known-issues/releases/current-updates) page and check for any updates labeled Workfront Fusion Maintenance Update.
+For a list of recent bug fixes in Workfront Fusion, see the [Workfront Maintenance Updates](https://experienceleague.adobe.com/en/docs/workfront-known-issues/releases/current-updates) page and check for any updates labeled Workfront Fusion Maintenance Update.
 
 ## Create custom JavaScript packages to use in scenarios
 
@@ -50,7 +49,7 @@ To make it easier to understand changes between scenario versions, we've added t
 For more information, see [View and manage scenario versions](/help/workfront-fusion/manage-scenarios/restore-a-scenario-version.md).
 ```
 
-&#x200B;---
+---
 
 ## Esempio 2: settimana con un callout obbligatorio/obsoleto
 
@@ -71,7 +70,7 @@ This page describes all enhancements made in Adobe Workfront Fusion the week of 
 
 For a list of all recent changes, see [Adobe Workfront Fusion release activity](/help/workfront-fusion/fusion-product-releases/fusion-release-activity.md).
 
-For a list of recent bug fixes in Workfront Fusion, see the [Workfront Maintenance Updates](https://experienceleague.adobe.com/it/docs/workfront-known-issues/releases/current-updates) page and check for any updates labeled Workfront Fusion Maintenance Update.
+For a list of recent bug fixes in Workfront Fusion, see the [Workfront Maintenance Updates](https://experienceleague.adobe.com/en/docs/workfront-known-issues/releases/current-updates) page and check for any updates labeled Workfront Fusion Maintenance Update.
 
 ## Log in to Fusion through Adobe IMS
 
@@ -96,7 +95,7 @@ To make it easier to identify routes, we've added labels. Now, routes are labele
 For more information on routes, see [Add a Router module and configure routes](/help/workfront-fusion/create-scenarios/add-modules/router-module.md).
 ```
 
-&#x200B;---
+---
 
 ## Esempio 3: avvio di un nuovo connettore
 
@@ -118,7 +117,7 @@ For more information, see [Adobe Content Tagger modules](/help/workfront-fusion/
 
 Per un lancio del connettore come questo, chiedi sempre (per il Passaggio 1 dell’abilità) se l’utente desidera una configurazione di reindirizzamento per esso.
 
-&#x200B;---
+---
 
 ## Schema di aggiornamento della pagina Panoramica (`fusion-release-activity.md`)
 
@@ -151,7 +150,7 @@ A partire dal nuovo anno del brand (solo ad esempio, eseguire questa operazione 
 +++
 ```
 
-&#x200B;---
+---
 
 ## Schema di aggiornamento TOC.md
 
@@ -166,7 +165,7 @@ Aggiunta della settimana del 20 luglio 2026 come voce più recente:
         ...
 ```
 
-&#x200B;---
+---
 
 ## Reindirizza il riferimento all’archivio (per il passaggio 7)
 
@@ -181,7 +180,7 @@ Regole di riga (dal file README dell’archivio):
 
 Dopo l&#39;aggiunta di una riga, è ancora necessario generare una PR nell&#39;archivio `redirects` e unirla prima che diventi attiva (~5 minuti dopo l&#39;unione per i reindirizzamenti 1:1). Questa abilità aggiunge la riga solo dopo che l’utente la conferma e non solleva la PR.
 
-&#x200B;---
+---
 
 ## Incongruenze note nelle pagine esistenti (solo come riferimento, non copiarle in nuove pagine)
 
