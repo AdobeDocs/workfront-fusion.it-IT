@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: ddba13c9b0e8ad8eafd2bb4a44efcbd741f99a00
+source-git-commit: 063bff9a3ad5c48880372903d6cb6ec52d20b8e6
 workflow-type: tm+mt
-source-wordcount: '1505'
+source-wordcount: '1724'
 ht-degree: 2%
 ---
 # Visualizzare la dashboard Approfondimenti per un’organizzazione
@@ -63,10 +63,15 @@ Per ulteriori dettagli sulle informazioni contenute in questa tabella, consulta 
 
 -->
 
-Nel dashboard Fusion Insights puoi visualizzare le metriche seguenti.
+Nel dashboard Fusion Insights puoi visualizzare le metriche nelle seguenti aree.
+
+### Registri di esecuzioni non riuscite
 
 * **Registri esecuzioni non riuscite**
 In questa tabella vengono elencati tutti gli scenari di errore o di avviso eseguiti nell’organizzazione, in modo da poter individuare e risolvere i problemi senza uscire dal dashboard.
+
+### Operazioni
+
 * **Operazioni organizzazione**
 Questo grafico consente di visualizzare il numero di operazioni utilizzate nell’organizzazione. È possibile selezionare team o scenari specifici e visualizzare le operazioni dell&#39;ultima settimana, mese o anno.
 * **Operazioni per connettore**
@@ -74,13 +79,32 @@ Questo grafico ad anello mostra quali connettori eseguono la maggior parte delle
 
   Per visualizzare i dettagli di un connettore, passa il cursore del mouse sulla relativa sezione del grafico. Una finestra mostra il nome del connettore, il numero di operazioni e la relativa quota rispetto al totale delle operazioni.
 * **Operazioni per team**
-Questa lista classifica mostra i team che hanno eseguito il maggior numero di operazioni nell&#39;ultima settimana, mese o anno, con la quota di ogni team sul totale. Per filtrare gli altri widget in base a un team, fare clic sul team.
+Questa lista classifica mostra i team che hanno eseguito il maggior numero di operazioni nell&#39;ultima settimana, mese o anno, con la quota di ogni team sul totale. Per filtrare gli altri widget in base a un team, incluso il widget **Code webhook**, fare clic sul team.
 * **Scenari principali per operazioni**
 Questo grafico consente di visualizzare quali scenari utilizzano il maggior numero di operazioni. Puoi selezionare team specifici o visualizzare i dati dell’ultimo giorno, settimana o mese.
 
 >[!NOTE]
 >
 >L’intervallo temporale selezionato nella parte superiore delle sezioni Operazioni si applica a tutte le metriche in tale sezione.
+
+### Risorse
+
+>[!NOTE]
+>
+>Il widget mostra i webhook per un team alla volta. Per scegliere il team, utilizza il selettore team nell’intestazione Risorse. Quando fai clic su un team nel widget **Operazioni per team**, anche tale team viene selezionato in questo widget.
+
+* **Code webhook**
+Questo widget mostra quali dei tuoi webhook hanno eventi in attesa di elaborazione, in modo da poter individuare un backlog prima che gli eventi vengano ritardati o persi.
+
+  * Il widget elenca solo i webhook con una coda, a partire da quelli più grandi. Ogni riga mostra il nome dello scenario, con il nome del webhook sottostante. Per aprire lo scenario o il webhook, fai clic sul nome.
+  * Ogni barra mostra la quota della coda del limite dell&#39;organizzazione, etichettato `queued / limit – percent`. Il colore della barra indica il livello di riempimento della coda:
+
+    * Blu: la coda è a un livello normale.
+    * Arancione, con un distintivo **[!UICONTROL Alto]**: la coda è al 50% o più del limite.
+    * Rosso, con un badge **[!UICONTROL Vicino al limite]**: la coda è all&#39;80% o più del limite.
+
+  * Un badge **[!UICONTROL Disabilitato]** indica che gli eventi sono in attesa, ma non viene elaborato nulla.
+  * L’elenco carica più webhook durante lo scorrimento. Se non ci sono eventi in attesa, il widget mostra &quot;Nessun evento in coda&quot;. Se il widget non può essere caricato, viene visualizzato &quot;Impossibile caricare le code del webhook&quot;.
 
 <!--
 
@@ -165,7 +189,7 @@ Se rimuovi tutti i widget, nella pagina viene visualizzato il messaggio &quot;Ne
 
 ## Aggiorna la dashboard Approfondimenti
 
-Per ricaricare i dati di ogni widget, fai clic su **[!UICONTROL Aggiorna]** accanto a **[!UICONTROL Personalizza]**.
+Per ricaricare i dati di ogni widget, fai clic sull&#39;icona **[!UICONTROL Aggiorna]** ![Aggiorna](assets/refresh-icon.png) accanto a **[!UICONTROL Personalizza]**.
 
 * Ogni widget mantiene i propri filtri.
 * Il pulsante **[!UICONTROL Aggiorna]** mostra uno stato in sospeso fino al completamento del caricamento di tutti i widget.
