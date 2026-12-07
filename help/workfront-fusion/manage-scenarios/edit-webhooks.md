@@ -10,10 +10,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '302'
-ht-degree: 4%
+source-wordcount: '379'
+ht-degree: 3%
 ---
 # Modifica webhook
 
@@ -56,3 +56,11 @@ Puoi modificare i webhook da uno scenario o dall’elenco Webhook.
 1. Nel banner blu nella parte inferiore della schermata, fai clic su **Modifica**.
 1. Apporta le modifiche desiderate al webhook.
 1. Fai clic su **Salva** per salvare il webhook e tornare all&#39;elenco dei webhook.
+
+## Impostare la priorità di un webhook
+
+Tutti gli scenari di un pool di lavoro condividono una coda. Quando molti scenari competono per i lavoratori, i messaggi provenienti da un webhook con una priorità più elevata vengono elaborati per primi. Un’esecuzione già in corso non viene interrotta.
+
+Hai impostato la priorità di un webhook nella colonna **Priorità** della pagina **Webhook**. Gli amministratori di team, gli amministratori di organizzazione e i proprietari dell’organizzazione possono modificare la priorità di un webhook.
+
+Per ulteriori informazioni, vedere [Priorità webhook](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#webhook-priority) nell&#39;articolo Scenari di accelerazione.

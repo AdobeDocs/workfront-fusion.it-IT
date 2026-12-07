@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '2290'
+source-wordcount: '2317'
 ht-degree: 4%
 ---
 # [!UICONTROL Strumenti]
@@ -138,7 +138,7 @@ Questo modulo restituisce un valore incrementato di 1 dopo ogni ciclo o esecuzio
  <tbody> 
   <tr> 
    <td role="rowheader">[!UICONTROL Reimposta un valore]</td> 
-   <td> <p>Seleziona quando vuoi che il modulo reimposti il valore. Questo si verifica quando desideri che il valore ricominci dal primo valore.</p> 
+   <td> <p>Select quando vuoi che il modulo ripristini il valore. Questo si verifica quando desideri che il valore ricominci dal primo valore.</p> 
     <ul> 
      <li>[!UICONTROL Dopo un ciclo]</li> 
      <li>[!UICONTROL Dopo l'esecuzione di uno scenario]</li> 
@@ -187,7 +187,7 @@ Questo modulo crea variabili che possono essere mappate da altri moduli nel perc
   </tr> 
   <tr> 
    <td>[!UICONTROL Durata variabile] </td> 
-   <td> <p>Seleziona per quanto tempo le variabili devono rimanere valide (mantieni lo stesso valore).</p> 
+   <td> <p>Select per quanto tempo desideri che le variabili rimangano valide (mantieni lo stesso valore).</p> 
     <ul> 
      <li><strong>[!UICONTROL Un ciclo]</strong>: la variabile è valida per un ciclo. Questo è utile quando vengono ricevuti più webhook in un’esecuzione dello scenario, perché più webhook creano più cicli. </li> 
      <li><strong>[!UICONTROL One execution]</strong>: la variabile è valida per l'esecuzione di uno scenario. Un’esecuzione può contenere uno o più cicli.</li> 
@@ -210,7 +210,7 @@ Questo modulo crea una variabile che può essere mappata da altri moduli nel per
   </tr> 
   <tr> 
    <td>[!UICONTROL Durata variabile] </td> 
-   <td> <p>Seleziona per quanto tempo le variabili devono rimanere valide (mantieni lo stesso valore).</p> 
+   <td> <p>Select per quanto tempo desideri che le variabili rimangano valide (mantieni lo stesso valore).</p> 
     <ul> 
      <li><strong>[!UICONTROL Un ciclo]</strong>: la variabile è valida per un ciclo. Utile quando vengono ricevuti più webhook in un’esecuzione dello scenario (più webhook = più cicli). </li> 
      <li><strong>[!UICONTROL One execution]</strong>: la variabile è valida per l'esecuzione di uno scenario. Un’esecuzione può contenere uno o più cicli.</li> 
@@ -228,6 +228,8 @@ Questo modulo crea una variabile che può essere mappata da altri moduli nel per
 Questo modulo ti consente di ritardare il flusso dello scenario fino a 300 secondi (5 minuti).
 
 Questa funzione può essere utile, ad esempio, se si desidera ridurre il carico del server del servizio [!DNL target] o imitare il comportamento umano durante l&#39;invio di SMS o e-mail in blocco.
+
+Uno scenario di sospensione contiene un lavoratore non disponibile ad altri scenari nel pool di lavoratori. Per ulteriori informazioni, vedere [Sospendi](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#sleeps) nell&#39;articolo Scenari di accelerazione.
 
 <table style="table-layout:auto"> 
  <col> 
@@ -269,11 +271,11 @@ Questo modulo consente di recuperare i valori numerici, applicare una delle funz
  <tbody> 
   <tr> 
    <td> <p>[!UICONTROL Modulo Source]</p> </td> 
-   <td> <p>Seleziona il modulo da cui desideri aggregare i campi.</p> </td> 
+   <td> <p>Select il modulo da cui desideri aggregare i campi.</p> </td> 
   </tr> 
   <tr> 
-   <td> <p>Funzione di aggregazione </p> </td> 
-   <td> <p>Selezionare la funzione da utilizzare per aggregare i valori.</p> </td> 
+   <td> <p>Funzione di aggregazione [!UICONTROL]</p> </td> 
+   <td> <p>Select la funzione che desideri utilizzare per aggregare i valori.</p> </td> 
   </tr> 
   <tr> 
    <td> <p>[!UICONTROL Raggruppa per]</p> </td> 
@@ -300,19 +302,19 @@ Questo modulo unisce i valori dei campi selezionati dei bundle ricevuti in un si
  <tbody> 
   <tr> 
    <td> <p>[!UICONTROL Modulo Source]</p> </td> 
-   <td> <p>Seleziona il modulo da cui desideri aggregare i campi.</p> </td> 
+   <td> <p>Select il modulo da cui desideri aggregare i campi.</p> </td> 
   </tr> 
   <tr> 
    <td>[!UICONTROL Campi aggregati]</td> 
-   <td> <p> Seleziona dal modulo selezionato qui sopra i campi che contengono i valori da aggregare nel bundle uno.</p> </td> 
+   <td> <p> Select i campi del modulo selezionato in precedenza che contengono i valori da aggregare nel bundle uno.</p> </td> 
   </tr> 
   <tr> 
    <td> <p>[!UICONTROL Separatore colonne]</p> </td> 
-   <td> <p>Seleziona o immetti il tipo di separatore che separerà le colonne del valore del campo nel bundle risultante. Se si seleziona [!UICONTROL Altro], immettere il carattere che si desidera utilizzare per separare i valori nel campo separatore.</p> </td> 
+   <td> <p>Select o inserisci il tipo di separatore che separerà le colonne del valore del campo nel bundle risultante. Se si seleziona [!UICONTROL Altro], immettere il carattere che si desidera utilizzare per separare i valori nel campo separatore.</p> </td> 
   </tr> 
   <tr> 
    <td> <p>[!UICONTROL Separatore di righe]</p> </td> 
-   <td> <p>Seleziona o immetti il tipo di separatore che separerà le righe del valore del campo nel bundle risultante. Se si seleziona [!UICONTROL Altro], immettere il carattere che si desidera utilizzare per separare i valori nel campo separatore.</p> </td> 
+   <td> <p>Select o inserisci il tipo di separatore che separerà le righe del valore del campo nel bundle risultante. Se si seleziona [!UICONTROL Altro], immettere il carattere che si desidera utilizzare per separare i valori nel campo separatore.</p> </td> 
   </tr> 
   <tr> 
    <td> <p>[!UICONTROL Raggruppa per]</p> </td> 
@@ -320,7 +322,7 @@ Questo modulo unisce i valori dei campi selezionati dei bundle ricevuti in un si
   </tr> 
   <tr> 
    <td>[!UICONTROL Interrompi elaborazione dopo un'aggregazione vuota]</td> 
-   <td>Selezionare questa opzione per interrompere lo scenario quando non sono presenti risultati.</td> 
+   <td>Select questa opzione consente di interrompere lo scenario quando non sono presenti risultati.</td> 
   </tr> 
  </tbody> 
 </table>
@@ -335,11 +337,11 @@ Questo modulo unisce in un singolo bundle i valori dei campi selezionati dei bun
  <tbody> 
   <tr> 
    <td> <p>[!UICONTROL Modulo Source]</p> </td> 
-   <td> <p>Seleziona il modulo da cui desideri aggregare i campi.</p> </td> 
+   <td> <p>Select il modulo da cui desideri aggregare i campi.</p> </td> 
   </tr> 
   <tr> 
    <td> <p>[!UICONTROL Separatore di righe]</p> </td> 
-   <td> <p>Seleziona o immetti il tipo di separatore che separerà le righe del valore del campo nel bundle risultante. Se si seleziona [!UICONTROL Altro], immettere il carattere che si desidera utilizzare per separare i valori nel campo separatore.</p> </td> 
+   <td> <p>Select o inserisci il tipo di separatore che separerà le righe del valore del campo nel bundle risultante. Se si seleziona [!UICONTROL Altro], immettere il carattere che si desidera utilizzare per separare i valori nel campo separatore.</p> </td> 
   </tr> 
   <tr> 
    <td> <p>[!UICONTROL Raggruppa per]</p> </td> 
@@ -347,7 +349,7 @@ Questo modulo unisce in un singolo bundle i valori dei campi selezionati dei bun
   </tr> 
   <tr> 
    <td>[!UICONTROL Interrompi elaborazione dopo un'aggregazione vuota]</td> 
-   <td>Selezionare questa opzione per interrompere lo scenario quando non sono presenti risultati.</td> 
+   <td>Select questa opzione consente di interrompere lo scenario quando non sono presenti risultati.</td> 
   </tr> 
   <tr> 
    <td>[!UICONTROL Testo]</td> 
@@ -397,11 +399,11 @@ Converte il testo immesso (o i dati binari) nella codifica selezionata.
   </tr> 
   <tr> 
    <td>[!UICONTROL Input data codepage]</td> 
-   <td> <p>Selezionare il tipo di codifica dei dati di input. </p> </td> 
+   <td> <p>Select il tipo di codifica dei dati di input. </p> </td> 
   </tr> 
   <tr> 
    <td> <p>[!UICONTROL Output data codepage]</p> </td> 
-   <td> <p>Seleziona il tipo di codifica dei dati di destinazione (output).</p> </td> 
+   <td> <p>Select il tipo di codifica dei dati di destinazione (output).</p> </td> 
   </tr> 
  </tbody> 
 </table>
@@ -427,7 +429,7 @@ Verifica se il valore immesso corrisponde all’elenco di valori fornito. Restit
      <ul> 
       <li>Per l'elenco completo dei metacaratteri, vedere <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions">Espressioni regolari</a> nei documenti Web MDN.</li> 
       <li>Per un'esercitazione sulla creazione di espressioni regolari, consigliamo <a href="https://regexone.com/">RegexOne</a>.</li> 
-      <li>Per la sperimentazione con espressioni regolari, consigliamo il sito Web <a href="https://regex101.com/">Espressioni regolari 101</a>. Selezionare ECMAScript (JavaScript) FLAVOR nel pannello sinistro.</li> 
+      <li>Per la sperimentazione con espressioni regolari, consigliamo il sito Web <a href="https://regex101.com/">Espressioni regolari 101</a>. Select the ECMAScript (JavaScript) FLAVOR nel pannello a sinistra.</li> 
      </ul> 
     </div> </td> 
   </tr> 

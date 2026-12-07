@@ -14,10 +14,10 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '810'
-ht-degree: 11%
+source-wordcount: '834'
+ht-degree: 10%
 ---
 # Modulo [!UICONTROL Aggregator]
 
@@ -75,7 +75,7 @@ Nell&#39;immagine seguente viene illustrata una configurazione tipica del modulo
   </tr> 
   <tr> 
    <td> <p>[!UICONTROL Tipo di struttura di destinazione]</p><p>(Applicabile solo per il modulo [!UICONTROL Array aggregator].)</p> </td> 
-   <td> <p> Struttura di destinazione in cui vengono aggregati i dati. L'opzione predefinita, [!UICONTROL Custom], consente di scegliere gli elementi da aggregare nell'elemento <code>Array </code> del bundle di output dell'aggregatore di array :</p> <p> <img src="assets/output-bundle-array-item.png"> </p> <p>Dopo aver connesso altri moduli dopo il modulo [!UICONTROL Array aggregator] e essere tornato alla configurazione del modulo aggregatore, il menu a discesa del tipo di struttura [!UICONTROL Target] contiene tutti i moduli seguenti e i relativi campi che sono di tipo "Array of Collections". <p>In questo esempio, il campo [!UICONTROL Attachments] del modulo [!DNL Slack] &gt;[!UICONTROL Create a Message] viene visualizzato nel campo Array aggregator &gt; Target structure type. </p> <p> <img src="assets/array-aggregator-slack.png"> </p> </td> 
+   <td> <p> Struttura di destinazione in cui vengono aggregati i dati. L'opzione predefinita, [!UICONTROL Custom], consente di scegliere gli elementi da aggregare nell'elemento <code>Array </code> del bundle di output dell'aggregatore di array [!UICONTROL]:</p> <p> <img src="assets/output-bundle-array-item.png"> </p> <p>Dopo aver connesso altri moduli dopo il modulo [!UICONTROL Array aggregator] e essere tornato alla configurazione del modulo aggregatore, il menu a discesa del tipo di struttura [!UICONTROL Target] contiene tutti i moduli seguenti e i relativi campi che sono di tipo "Array of Collections". <p>In questo esempio, il campo [!UICONTROL Attachments] del modulo [!DNL Slack] &gt;[!UICONTROL Create a Message] viene visualizzato nel campo Array aggregator &gt; Target structure type. </p> <p> <img src="assets/array-aggregator-slack.png"> </p> </td> 
   </tr> 
   <tr> 
    <td>[!UICONTROL Campi aggregati]</td> 
@@ -101,6 +101,8 @@ Nell&#39;immagine seguente viene illustrata una configurazione tipica del modulo
 >
 >I bundle generati dai moduli tra il modulo di origine e il modulo [!UICONTROL Aggregator] non vengono generati dal modulo [!UICONTROL Aggregator]. Questi bundle non sono accessibili dai moduli nel flusso dopo [!UICONTROL Aggregator]. Se hai bisogno di dati da un bundle generato da un modulo tra il modulo di origine e il modulo [!UICONTROL Aggregator], assicurati di includere l&#39;elemento specificato nella configurazione del modulo [!UICONTROL Aggregator] (ad esempio nel campo [!UICONTROL Aggregated fields] nella configurazione del modulo [!UICONTROL Array aggregator]).
 
+
+Per informazioni su come gli aggregatori possono ridurre il numero di chiamate effettuate da uno scenario, vedere [Iteratore e aggregatore](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#iterator-and-aggregator) nell&#39;articolo Scenari di accelerazione.
 
 ## Scenario di esempio del funzionamento degli aggregatori
 

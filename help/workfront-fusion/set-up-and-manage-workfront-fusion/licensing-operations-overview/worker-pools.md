@@ -10,10 +10,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: b800142d824927e5765eed50a831731e6b5d9925
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '483'
-ht-degree: 19%
+source-wordcount: '506'
+ht-degree: 18%
 ---
 # Pool di lavoro
 
@@ -58,6 +58,8 @@ Un pool di lavoro è un modo per elaborare le esecuzioni degli scenari in parall
 * Una coda di esecuzione.
 
 Quando viene eseguito uno scenario, questo passa nella coda di esecuzione del pool di lavoro. I processi di lavoro nel pool estraggono continuamente le attività dal pool di esecuzione ed elaborarle in parallelo.
+
+Per ulteriori informazioni sulla condivisione dei lavoratori tra gli scenari e sui modi per velocizzare o controllare l&#39;esecuzione degli scenari, vedere [Accelera scenari](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md).
 
 Se la profondità della coda di esecuzione aumenta e tutti i processi di lavoro esistenti vengono utilizzati, Workfront Fusion ridimensiona automaticamente il pool aggiungendo altri processi di lavoro. Questa scalabilità è dinamica e guidata dagli eventi, il che significa che la capacità esatta o si contrae in base al carico in tempo reale senza l’azione dell’azienda.
 
