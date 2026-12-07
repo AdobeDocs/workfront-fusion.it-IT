@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 063bff9a3ad5c48880372903d6cb6ec52d20b8e6
+source-git-commit: 1ad20e8fdb8f3c368426f57edb5bce7562e2ae8f
 workflow-type: tm+mt
-source-wordcount: '1724'
+source-wordcount: '1977'
 ht-degree: 2%
 ---
 # Visualizzare la dashboard Approfondimenti per un’organizzazione
@@ -82,6 +82,21 @@ Questo grafico ad anello mostra quali connettori eseguono la maggior parte delle
 Questa lista classifica mostra i team che hanno eseguito il maggior numero di operazioni nell&#39;ultima settimana, mese o anno, con la quota di ogni team sul totale. Per filtrare gli altri widget in base a un team, incluso il widget **Code webhook**, fare clic sul team.
 * **Scenari principali per operazioni**
 Questo grafico consente di visualizzare quali scenari utilizzano il maggior numero di operazioni. Puoi selezionare team specifici o visualizzare i dati dell’ultimo giorno, settimana o mese.
+* **Archiviazione archivio dati**
+Questo widget mostra quanto sono pieni gli archivi dati del team, in modo da individuare un archivio che sta per esaurire lo spazio.
+
+  * Il widget elenca gli archivi dati del team selezionato, primi più grandi, con ultimi quelli vuoti. Ogni riga mostra il nome dell’archivio. Per aprire l&#39;archivio, fare clic sul nome.
+  * Ogni barra mostra la capacità utilizzata dall&#39;archivio, denominata `size / max size`. Il colore della barra indica il livello di riempimento del punto vendita:
+
+    * Blu: il negozio è a un livello normale.
+    * Arancione, con un distintivo **[!UICONTROL Alto]**: lo store ha una capacità pari o superiore al 50%.
+    * Rosso, con un badge **[!UICONTROL Limite vicino]**: l&#39;archivio ha una capacità pari o superiore all&#39;80%.
+
+  * L’angolo in alto a destra del widget mostra la quantità di storage che il team ha allocato in tutti i suoi archivi dati, rispetto al limite di archiviazione del team. Ad esempio, &quot;70 MB di 500 MB assegnati&quot;. Se il team non ha alcun limite, il widget mostra solo la quantità allocata, ad esempio &quot;70 MB assegnati&quot;.
+  * Il widget mostra gli archivi di dati per un team alla volta. Per scegliere il team, utilizza il selettore team nell’intestazione Risorse. Quando fai clic su un team nel widget **Operazioni per team**, anche tale team viene selezionato in questo widget.
+  * L’elenco carica più archivi dati durante lo scorrimento. Se il team non ha archivi di dati, il widget mostra &quot;Ancora nessun archivio dati&quot;. Se il widget non può essere caricato, viene visualizzato il messaggio &quot;Impossibile caricare l&#39;archivio dell&#39;archivio dati&quot;. Per aggiornare il widget, fare clic su **[!UICONTROL Aggiorna]**.
+
+  <!-- BECKY CHECK ME: The request refers to "the team picker in the Resources header", but this article does not describe a Resources section or header. Confirm the exact name and location of that header and picker in the live UI. Also confirm whether the Refresh button in the request is the widget's own Refresh button or the page-level Refresh button described under "Refresh the Insights dashboard", and whether "the top-right corner" is the top-right corner of the widget. -->
 
 >[!NOTE]
 >
