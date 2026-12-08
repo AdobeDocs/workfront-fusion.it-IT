@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '1366'
-ht-degree: 8%
+source-wordcount: '1394'
+ht-degree: 7%
 ---
 # Creare e gestire archivi dati
 
@@ -40,6 +40,8 @@ Per informazioni sull&#39;utilizzo dei moduli di archivio dati, vedere [[!UICONT
 Per un video introduttivo sugli archivi dati in Workfront Fusion, vedi:
 
 * [Archivi dati](https://video.tv.adobe.com/v/3427029/){target=_blank}
+
+Per un esempio di utilizzo di un archivio dati per elaborare i record in un ordine corretto, vedere [Coda corretta in un archivio dati](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#fair-queue-in-a-data-store) nell&#39;articolo Scenari di accelerazione.
 
 ## Requisiti di accesso
 
@@ -81,9 +83,9 @@ Le istanze di Fusion sul pacchetto Ultimate ricevono:
 * 100 MB di spazio
 * 50 archivi dati
 
-### Seleziona piani e Prime
+### Piani Select e Prime
 
-Le istanze di Fusion nei pacchetti Select o Prime ricevono:—>
+Le istanze di Fusion sui pacchetti Select o Prime ricevono:—>
 
 * 100 MB per le prime operazioni 500K.
 
@@ -127,7 +129,7 @@ Prima di poter utilizzare un archivio dati in un modulo, è necessario creare l&
       <td> <p>[!UICONTROL Data Structure]</p> </td> 
       <td> <p>Una struttura di dati è un elenco delle colonne di una tabella. Questo elenco indica il nome della colonna e il tipo di dati.</p> <p>Esegui una delle operazioni seguenti:</p> 
        <ul> 
-        <li><b>Seleziona una struttura dati già creata</b></li> 
+        <li><b>Select una struttura di dati già creata</b></li> 
         <li><b>Aggiungi una nuova struttura dati</b> <p>Fare clic su <strong>[!UICONTROL Add]</strong> per creare una nuova struttura dati.</p> <p>Per ulteriori informazioni, vedere la sezione <a href="#set-up-the-data-structure" class="MCXref xref">Configurare la struttura dati</a> in questo articolo.</p> </li> 
         <li style="font-weight: bold;"> <p>Lascia vuoto il campo</p> <p style="font-weight: normal;">Se non si seleziona o non si aggiunge una struttura dati, il database conterrà solo la chiave primaria. Questo tipo di database è utile se desideri salvare solo le chiavi e vuoi sapere solo se nel database esiste o meno una chiave specifica.</p> </li> 
        </ul> </td> 

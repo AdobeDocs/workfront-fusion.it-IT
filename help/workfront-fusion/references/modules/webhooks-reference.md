@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '1322'
+source-wordcount: '1355'
 ht-degree: 9%
 ---
 # Trigger istantanei (webhook)
@@ -108,7 +108,7 @@ Quando configuri un trigger istantaneo, ti viene richiesto di selezionare quando
 
 ![Impostazione pianificazione](assets/schedule-setting.png)
 
-Selezionare `Immediately` per eseguire immediatamente lo scenario quando Workfront Fusion riceve nuovi eventi dal servizio. Questi eventi vengono immediatamente inviati in una coda e quindi elaborati nello scenario uno alla volta, nello stesso ordine in cui vengono ricevuti i dati.
+Select `Immediately` per eseguire immediatamente lo scenario quando Workfront Fusion riceve nuovi eventi dal servizio. Questi eventi vengono immediatamente inviati in una coda e quindi elaborati nello scenario uno alla volta, nello stesso ordine in cui vengono ricevuti i dati.
 
 Quando lo scenario viene eseguito, viene conteggiata la quantità totale di eventi in sospeso in attesa nella coda e lo scenario esegue il numero di cicli corrispondente agli eventi in sospeso, elaborando un evento per ciclo.
 
@@ -177,6 +177,8 @@ I webhook disattivati vengono eliminati e annullati automaticamente se non sono 
 ## Webhook personalizzati
 
 Puoi creare webhook personalizzati. Per ulteriori informazioni, vedere [Webhook](/help/workfront-fusion/references/apps-and-modules/universal-connectors/webhooks-updated.md).
+
+Per informazioni sulla chiamata di un webhook personalizzato in uno scenario figlio e sull&#39;attesa di una risposta da parte dello scenario padre, vedere [Chiamare uno scenario figlio con HTTP](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#call-a-child-scenario-with-http) nell&#39;articolo Scenari di accelerazione.
 
 ## Risorse
 

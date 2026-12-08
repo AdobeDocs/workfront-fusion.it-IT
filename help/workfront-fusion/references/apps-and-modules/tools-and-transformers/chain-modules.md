@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '913'
+source-wordcount: '930'
 ht-degree: 10%
 ---
 # Moduli di concatenamento
@@ -98,7 +98,7 @@ Questo modulo si trova nello scenario principale. I campi riflettono la struttur
 >
 > Prima di configurare questo modulo in uno scenario di produzione, verifica quanto segue:
 >
-> * **Non abilitare Commit Trigger Last (CTL)** in questo scenario quando Fire and Forget è disabilitato. CTL ritenterà lo scenario quando sospende l&#39;attesa di una risposta figlio, creando un ciclo di nuovi tentativi non limitato.
+> * **Non abilitare l&#39;ultimo trigger** in questo scenario quando Fire e Forget è disabilitato. Commit trigger last tenterà di nuovo lo scenario quando sospende l’attesa di una risposta figlio, creando un ciclo di nuovi tentativi non limitato.
 > * **Prestare attenzione quando si inserisce questo modulo all&#39;interno di un iteratore.** L’invio di uno scenario figlio per ogni elemento in un iteratore di grandi dimensioni crea un carico di piattaforma significativo. Valuta di allineare la logica dello scenario secondario o di pre-calcolare le ricerche condivise al di fuori dell’iteratore.
 > * **Attivato e dimenticato** significa che l&#39;elemento padre non ha alcuna visibilità sull&#39;esecuzione o sul completamento dell&#39;elemento figlio. Da utilizzare solo quando gli errori figlio vengono monitorati in modo indipendente.
 >
@@ -122,6 +122,8 @@ Per configurare il modulo di scenario Call a child
 
 1. Immetti o mappa le informazioni da passare allo scenario figlio nel modulo di scenario Call a child.
 1. (Condizionale) Se desideri che lo scenario principale continui la sua esecuzione senza attendere una risposta dallo scenario secondario, abilita l&#39;opzione **Attiva e dimentica**.
+
+   Per ulteriori informazioni, vedere [Catena: attendi o attiva e dimentica](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#chain-wait-or-fire-and-forget) nell&#39;articolo Scenari di accelerazione.
 1. Fare clic su **OK** per salvare il modulo.
 
 >[!NOTE]

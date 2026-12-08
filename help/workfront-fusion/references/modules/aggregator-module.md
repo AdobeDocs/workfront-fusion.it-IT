@@ -14,10 +14,10 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '810'
-ht-degree: 11%
+source-wordcount: '834'
+ht-degree: 10%
 ---
 # Modulo [!UICONTROL Aggregator]
 
@@ -101,6 +101,8 @@ Nell&#39;immagine seguente viene illustrata una configurazione tipica del modulo
 >
 >I bundle generati dai moduli tra il modulo di origine e il modulo [!UICONTROL Aggregator] non vengono generati dal modulo [!UICONTROL Aggregator]. Questi bundle non sono accessibili dai moduli nel flusso dopo [!UICONTROL Aggregator]. Se hai bisogno di dati da un bundle generato da un modulo tra il modulo di origine e il modulo [!UICONTROL Aggregator], assicurati di includere l&#39;elemento specificato nella configurazione del modulo [!UICONTROL Aggregator] (ad esempio nel campo [!UICONTROL Aggregated fields] nella configurazione del modulo [!UICONTROL Array aggregator]).
 
+
+Per informazioni su come gli aggregatori possono ridurre il numero di chiamate effettuate da uno scenario, vedere [Iteratore e aggregatore](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#iterator-and-aggregator) nell&#39;articolo Scenari di accelerazione.
 
 ## Scenario di esempio del funzionamento degli aggregatori
 

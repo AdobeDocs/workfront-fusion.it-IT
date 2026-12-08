@@ -14,10 +14,10 @@ feature_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '616'
-ht-degree: 15%
+source-wordcount: '636'
+ht-degree: 14%
 ---
 # Modulo [!UICONTROL Iterator]
 
@@ -57,6 +57,8 @@ Per ulteriori dettagli sulle informazioni contenute in questa tabella, consulta 
 Il modulo Iterator generale ha un solo campo, il campo [!UICONTROL Array]. Questo campo contiene l’array da convertire o dividere in bundle separati.
 
 ![Configura iteratore](assets/set-up-iterator.jpg)
+
+Per informazioni sul modo in cui iteratori e aggregatori influiscono sulla velocità dello scenario, vedere [Iteratore e aggregatore](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#iterator-and-aggregator) nell&#39;articolo Scenari di accelerazione.
 
 Altri connettori possono includere moduli iteratori specifici per tale iteratore. Questi contengono un campo modulo Source, che consente di selezionare il modulo che restituisce l’array da iterare.
 

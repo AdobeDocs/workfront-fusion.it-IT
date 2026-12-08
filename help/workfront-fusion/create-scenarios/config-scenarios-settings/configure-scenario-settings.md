@@ -12,9 +12,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 725330f56308ddaff6f7f7587b318f72a9ae1a20
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '1950'
+source-wordcount: '2005'
 ht-degree: 4%
 ---
 # Configurare le impostazioni di uno scenario
@@ -102,6 +102,8 @@ Quando l’elaborazione sequenziale è abilitata, le esecuzioni parallele dello 
 >[!NOTE]
 >
 >Si verificheranno ritardi di elaborazione automatici quando ogni payload viene elaborato prima dell’avvio del successivo.
+
+L’elaborazione sequenziale limita uno scenario a un lavoratore alla volta, il che può rallentarlo. Per ulteriori informazioni, vedere [Elaborazione sequenziale](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#sequential-processing) nell&#39;articolo Scenari di accelerazione.
 
 **Esecuzioni incomplete**: se è abilitata anche l&#39;opzione &quot;Esecuzioni incomplete&quot;, se si verifica un errore durante l&#39;esecuzione di uno scenario, lo scenario viene sospeso. Si verifica quindi una delle seguenti situazioni:
 
@@ -213,6 +215,8 @@ Tutti i file vengono elaborati entro 1 esecuzione dello scenario.
 Per ulteriori informazioni su questa pagina, vedere [Dettagli scenario](/help/workfront-fusion/get-started-with-fusion/navigate-fusion/scenario-details.md).
 
 >[!ENDSHADEBOX]
+
+Per informazioni sull&#39;utilizzo del numero massimo di cicli con elaborazione sequenziale per controllare la velocità di esecuzione di uno scenario, vedere [Creazione in batch sequenziale](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#sequential-batching) nell&#39;articolo Scenari di accelerazione.
 
 ### Numero di errori consecutivi
 
