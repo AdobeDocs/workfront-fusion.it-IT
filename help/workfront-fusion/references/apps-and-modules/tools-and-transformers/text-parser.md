@@ -106,7 +106,7 @@ Recupera gli elementi desiderati dal codice HTML.
   </tr> 
   <tr> 
    <td>[!UICONTROL Tipo di elemento]</td> 
-   <td> <p> Seleziona il tipo di elemento da recuperare dal codice HTML. </p> 
+   <td> <p> Select il tipo di elemento che desideri recuperare dal codice HTML. </p> 
     <ul> 
      <li>[!UICONTROL Image]</li> 
      <li>[!UICONTROL Link]</li> 
@@ -134,7 +134,7 @@ Analizza gli elementi dal testo in base al pattern specificato.
   </tr> 
   <tr> 
    <td>[!UICONTROL Pattern]</td> 
-   <td> <p>Selezionate il motivo che riflette gli elementi da analizzare dal testo.</p> <p>Per immettere un'espressione regolare personalizzata, selezionare Personalizzato dall'elenco, quindi immettere l'espressione personalizzata nel campo Regex personalizzato.</td> 
+   <td> <p>Select il motivo che riflette gli elementi che si desidera analizzare dal testo.</p> <p>Per immettere un'espressione regolare personalizzata, selezionare Personalizzato dall'elenco, quindi immettere l'espressione personalizzata nel campo Regex personalizzato.</td> 
   </tr> 
   <tr> 
    <td>[!UICONTROL Ignora occorrenze duplicate]</td> 
@@ -155,7 +155,7 @@ Analizza gli elementi dal testo in base al pattern specificato.
   </tr> 
   <tr> 
    <td>[!UICONTROL Interruzione di riga] </td> 
-   <td> <p>Seleziona il tipo di nuova riga (interruzione di riga).</p> </td> 
+   <td> <p>Select il tipo di nuova riga (interruzione di riga).</p> </td> 
   </tr> 
   <tr> 
    <td> <p>[!UICONTROL Intestazioni in maiuscolo]</p> </td> 
@@ -174,7 +174,7 @@ Una discussione sulle espressioni regolari va oltre lo scopo di questo articolo.
 
 * Per l&#39;elenco completo dei metacaratteri, vedere [Espressioni regolari](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions) nei documenti Web MDN.
 * Per un&#39;esercitazione sulla creazione di espressioni regolari, consigliamo [RegexOne](https://regexone.com/).
-* Per la sperimentazione con espressioni regolari, consigliamo il sito Web [Espressioni regolari 101](https://regex101.com/). Selezionare ECMAScript (JavaScript) FLAVOR nel pannello sinistro.
+* Per la sperimentazione con espressioni regolari, consigliamo il sito Web [Espressioni regolari 101](https://regex101.com/). Select the ECMAScript (JavaScript) FLAVOR nel pannello a sinistra.
 
 <table style="table-layout:auto"> 
  <col> 

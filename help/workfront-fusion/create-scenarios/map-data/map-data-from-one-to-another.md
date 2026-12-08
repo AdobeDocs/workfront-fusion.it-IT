@@ -63,7 +63,7 @@ Dopo aver creato una sequenza di moduli collegandone due o più, ogni modulo pu�
 Per assegnare elementi di output ai campi di input di un modulo:
 
 1. Fai clic sulla scheda **[!UICONTROL Scenari]** nel pannello a sinistra.
-1. Seleziona lo scenario in cui desideri mappare i dati.
+1. Select lo scenario in cui si desidera mappare i dati.
 1. Fai clic in un punto qualsiasi dello scenario per accedere all’editor scenario.
 1. Fai clic sul modulo che deve elaborare l’output del modulo o dei moduli precedenti.
 1. Nel pannello Impostazioni modulo visualizzato, fai clic su un campo in cui desideri utilizzare il valore di un elemento prodotto da un modulo precedente.

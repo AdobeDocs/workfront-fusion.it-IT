@@ -66,7 +66,7 @@ Per ulteriori dettagli sulle informazioni contenute in questa tabella, consulta 
 ## Mappare un intero array
 
 1. Fai clic sulla scheda **[!UICONTROL Scenari]** nel pannello a sinistra.
-1. Selezionare lo scenario in cui si desidera mappare un array.
+1. Select lo scenario in cui si desidera mappare un array.
 1. Fai clic in un punto qualsiasi dello scenario per accedere all’editor scenario.
 1. Nel modulo a cui si desidera mappare l’array, fare clic sul campo in cui si desidera mappare l’array. Questo è il campo a cui è mappato l’array.
 
