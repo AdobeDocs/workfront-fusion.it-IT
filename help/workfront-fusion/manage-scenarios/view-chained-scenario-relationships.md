@@ -10,20 +10,12 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: cc160f0e8c2465b4f102b6d1755088335b2a9fe5
+source-git-commit: c2d18c84c10ee46bc67e41cd11bb04f0d58acd75
 workflow-type: tm+mt
-source-wordcount: '554'
-ht-degree: 16%
+source-wordcount: '482'
+ht-degree: 18%
 ---
 # Visualizzare e gestire le relazioni tra scenari concatenati
-
->[!IMPORTANT]
->
->Questa funzione è disponibile in Beta e non è consigliata per flussi di lavoro di produzione mission-critical. In quanto funzione di Beta, il comportamento può cambiare e i casi limite potrebbero non essere gestiti completamente.
->
->Per integrazioni stabili, puoi attivare un secondo scenario tramite webhook utilizzando un modulo di richiesta HTTP: questo modello utilizza primitive completamente supportate e fornisce a ogni scenario un controllo di esecuzione indipendente.
->
->Se scegli di utilizzare scenari concatenati, consulta [Creare più scenari insieme](/help/workfront-fusion/create-scenarios/plan-a-scenario/chain-scenarios.md) per indicazioni sulla progettazione.
 
 È possibile creare una mappa delle relazioni tra gli scenari padre e figlio. Puoi anche utilizzare la mappa per passare a diversi scenari della catena.
 

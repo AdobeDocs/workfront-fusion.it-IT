@@ -11,10 +11,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: c2d18c84c10ee46bc67e41cd11bb04f0d58acd75
 workflow-type: tm+mt
-source-wordcount: '1445'
-ht-degree: 72%
+source-wordcount: '1366'
+ht-degree: 76%
 ---
 # Guardrail delle prestazioni di Fusion
 
@@ -44,14 +44,6 @@ Poiché l’automazione del lavoro richiede un’elaborazione rapida, Workfront 
 
 * Anche se non esiste un limite per il numero di moduli in uno scenario, gli scenari con più di 150 moduli limitano le prestazioni del sistema Workfront Fusion. Per questo motivo non è consigliato creare scenari con più di 150 moduli.
 * I nomi degli scenari non possono contenere più di 120 caratteri.
-
-## Scenari concatenati
-
-* La funzionalità di concatenamento degli scenari è disponibile in Beta e non è consigliata per i flussi di lavoro mission-critical. In quanto funzione di Beta, il comportamento può cambiare e i casi limite potrebbero non essere gestiti completamente.
-
-  Per integrazioni stabili, puoi attivare un secondo scenario tramite webhook utilizzando un modulo di richiesta HTTP. Questo modello utilizza primitive completamente supportate e fornisce a ogni scenario un controllo di esecuzione indipendente.
-
-  Se scegli di utilizzare scenari concatenati, controlla le linee guida di progettazione e i vincoli nell&#39;articolo [Catena più scenari](/help/workfront-fusion/create-scenarios/plan-a-scenario/chain-scenarios.md).
 
 ## Operazioni
 
