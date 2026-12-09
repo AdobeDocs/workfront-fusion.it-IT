@@ -11,20 +11,12 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
+source-git-commit: c2d18c84c10ee46bc67e41cd11bb04f0d58acd75
 workflow-type: tm+mt
-source-wordcount: '930'
-ht-degree: 10%
+source-wordcount: '858'
+ht-degree: 11%
 ---
 # Moduli di concatenamento
-
->[!IMPORTANT]
->
->Questa funzione è disponibile in Beta e non è consigliata per flussi di lavoro di produzione mission-critical. In quanto funzione di Beta, il comportamento può cambiare e i casi limite potrebbero non essere gestiti completamente.
->
->Per integrazioni stabili, puoi attivare un secondo scenario tramite webhook utilizzando un modulo di richiesta HTTP: questo modello utilizza primitive completamente supportate e fornisce a ogni scenario un controllo di esecuzione indipendente.
->
->Se scegli di utilizzare scenari concatenati, consulta [Creare più scenari insieme](/help/workfront-fusion/create-scenarios/plan-a-scenario/chain-scenarios.md) per indicazioni sulla progettazione.
 
 Utilizzando i moduli Catena, potete collegare uno scenario a un altro.
 
@@ -102,7 +94,7 @@ Questo modulo si trova nello scenario principale. I campi riflettono la struttur
 > * **Prestare attenzione quando si inserisce questo modulo all&#39;interno di un iteratore.** L’invio di uno scenario figlio per ogni elemento in un iteratore di grandi dimensioni crea un carico di piattaforma significativo. Valuta di allineare la logica dello scenario secondario o di pre-calcolare le ricerche condivise al di fuori dell’iteratore.
 > * **Attivato e dimenticato** significa che l&#39;elemento padre non ha alcuna visibilità sull&#39;esecuzione o sul completamento dell&#39;elemento figlio. Da utilizzare solo quando gli errori figlio vengono monitorati in modo indipendente.
 >
-> Per istruzioni complete sulla progettazione, consulta [Incatenare più scenari](https://experienceleague.adobe.com/it/docs/workfront-fusion/using/create-scenarios/plan-a-scenario/chain-scenarios).
+> Per istruzioni complete sulla progettazione, consulta [Incatenare più scenari](https://experienceleague.adobe.com/en/docs/workfront-fusion/using/create-scenarios/plan-a-scenario/chain-scenarios).
 
 >[!NOTE]
 >
