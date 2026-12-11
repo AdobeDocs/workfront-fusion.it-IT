@@ -78,7 +78,7 @@ Questo modulo genera un JWT basato sull’algoritmo selezionato.
  <tbody> 
   <tr> 
    <td role="rowheader">[!UICONTROL Algorithm]</td> 
-   <td> <p>Seleziona l’algoritmo con cui desideri generare il JWT.</p> <ul>
+   <td> <p>Algoritmo Select con cui desideri generare il codice JWT.</p> <ul>
    <li><b>HS256</b>: HMAC con algoritmo hash SHA-256</li>
    <li><b>HS384</b>: HMAC con algoritmo hash SHA-384</li>
    <li><b>HS512</b>: HMAC con algoritmo hash SHA-512</li>
@@ -94,7 +94,7 @@ Questo modulo genera un JWT basato sull’algoritmo selezionato.
    </ul></td> 
   </tr> 
   <tr> 
-   <td role="rowheader">Payload  </td> 
+   <td role="rowheader">Payload [!UICONTROL] </td> 
    <td> <p>Per ogni elemento del payload che si desidera aggiungere, fare clic su <b>Aggiungi elemento</b> e immettere la chiave e il valore dell'elemento.</p> </td> 
   </tr> 
   <tr> 
