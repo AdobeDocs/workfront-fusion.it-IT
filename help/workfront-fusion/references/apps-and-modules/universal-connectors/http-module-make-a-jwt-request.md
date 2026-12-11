@@ -94,7 +94,7 @@ Il modulo richiede una connessione JWT. La connessione memorizza il materiale pe
      <tr>
       <td role="rowheader"><p>Algoritmo</p></td>
       <td>
-       <p>Seleziona l’algoritmo di firma per la connessione.</p>
+       <p>Select algoritmo di firma per la connessione.</p>
        <ul>
         <li><code>HS256</code></li>
         <li><code>HS384</code></li>
@@ -140,7 +140,7 @@ Quando configuri il modulo [!UICONTROL HTTP] > [!UICONTROL Crea una richiesta JW
  <tbody>
   <tr>
    <td role="rowheader"><p>[!UICONTROL Connessione]</p></td>
-   <td><p>Seleziona una connessione JWT esistente o creane una nuova.</p></td>
+   <td><p>Select una connessione JWT esistente o crearne una nuova.</p></td>
   </tr>
   <tr>
    <td role="rowheader"><p>[!UICONTROL URL]</p></td>
