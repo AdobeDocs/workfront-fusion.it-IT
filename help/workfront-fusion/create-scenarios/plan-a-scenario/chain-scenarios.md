@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: c2d18c84c10ee46bc67e41cd11bb04f0d58acd75
+source-git-commit: d42b8322e18353d4e0e8313b112880e36e29ab1b
 workflow-type: tm+mt
-source-wordcount: '1701'
+source-wordcount: '1652'
 ht-degree: 9%
 ---
 # Concatenare più scenari insieme
@@ -115,10 +115,6 @@ Quando si concatenano scenari, seguire queste procedure per evitare ricorsioni:
 ### Utilizza la gestione degli errori per garantire una risposta
 
 Poiché lo scenario padre è in attesa di una risposta dallo scenario figlio prima di continuare, è necessario assicurarsi che lo scenario figlio sia generato in modo che fornisca una risposta anche se viene rilevato un errore.
-
-### Non utilizzare l&#39;impostazione &quot;Conferma ultimo trigger (CTL)&quot;
-
-Si sconsiglia di utilizzare l’impostazione dello scenario &quot;Commit Trigger Last (CTL)&quot; (Conferma ultimo trigger (CTL)) con scenari concatenati. Se è necessario eseguire un nuovo tentativo in uno scenario che utilizza il concatenamento, implementarlo esplicitamente utilizzando un percorso di gestione degli errori con un conteggio massimo di tentativi definito.
 
 ### Limita annidamento profondità
 
