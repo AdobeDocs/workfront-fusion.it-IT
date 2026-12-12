@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: c2d18c84c10ee46bc67e41cd11bb04f0d58acd75
+source-git-commit: d42b8322e18353d4e0e8313b112880e36e29ab1b
 workflow-type: tm+mt
-source-wordcount: '858'
+source-wordcount: '823'
 ht-degree: 11%
 ---
 # Moduli di concatenamento
@@ -89,8 +89,6 @@ Questo modulo si trova nello scenario principale. I campi riflettono la struttur
 >[!IMPORTANT]
 >
 > Prima di configurare questo modulo in uno scenario di produzione, verifica quanto segue:
->
-> * **Non abilitare l&#39;ultimo trigger** in questo scenario quando Fire e Forget è disabilitato. Commit trigger last tenterà di nuovo lo scenario quando sospende l’attesa di una risposta figlio, creando un ciclo di nuovi tentativi non limitato.
 > * **Prestare attenzione quando si inserisce questo modulo all&#39;interno di un iteratore.** L’invio di uno scenario figlio per ogni elemento in un iteratore di grandi dimensioni crea un carico di piattaforma significativo. Valuta di allineare la logica dello scenario secondario o di pre-calcolare le ricerche condivise al di fuori dell’iteratore.
 > * **Attivato e dimenticato** significa che l&#39;elemento padre non ha alcuna visibilità sull&#39;esecuzione o sul completamento dell&#39;elemento figlio. Da utilizzare solo quando gli errori figlio vengono monitorati in modo indipendente.
 >
