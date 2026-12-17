@@ -159,7 +159,7 @@ Questo modulo invia una richiesta a [!DNL GitHub Copilot]. A seconda della modal
  <col>
  <tbody>
   <tr>
-   <td role="rowheader">Autenticazione [!UICONTROL]</td>
+   <td role="rowheader">Autenticazione </td>
    <td>Select il tipo di connessione che si desidera utilizzare: <b>[!UICONTROL GitHub OAuth]</b> (impostazione predefinita) o <b>[!UICONTROL GitHub token a grana fine]</b>.</td>
   </tr>
   <tr>
@@ -311,7 +311,7 @@ Il modulo legge il catalogo delle sessioni remote di [!DNL GitHub]. Non riprende
  <col>
  <tbody>
   <tr>
-   <td role="rowheader">Autenticazione [!UICONTROL]</td>
+   <td role="rowheader">Autenticazione </td>
    <td>Select il tipo di connessione che si desidera utilizzare: <b>[!UICONTROL GitHub OAuth]</b> o <b>[!UICONTROL GitHub token a grana fine]</b>.</td>
   </tr>
   <tr>
