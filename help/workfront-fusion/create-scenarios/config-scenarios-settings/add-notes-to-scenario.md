@@ -12,10 +12,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: 4b14a6cb125a94f7ba571202caf3004cd28b32f0
 workflow-type: tm+mt
-source-wordcount: '256'
-ht-degree: 39%
+source-wordcount: '485'
+ht-degree: 21%
 ---
 # Aggiungere note a uno scenario
 
@@ -52,6 +52,11 @@ Per ulteriori dettagli sulle informazioni contenute in questa tabella, consulta 
 
 ## Aggiungere note
 
+* [Aggiungere una nota a un modulo](#add-a-note-to-a-module)
+* [Aggiungi una nota in qualsiasi punto dell’area di lavoro nella nuova esperienza](#add-a-note-anywhere-on-the-canvas-in-the-new-experience)
+
+### Aggiungere una nota a un modulo
+
 1. Fare clic con il pulsante destro del mouse su un modulo di Workfront, quindi scegliere **[!UICONTROL Aggiungi nota]**.
 1. Nella nota visualizzata fare clic sull&#39;icona Modifica ![icona Modifica](assets/edit-note.png).
 1. Immettere il testo della nota.
@@ -65,3 +70,23 @@ Per ulteriori dettagli sulle informazioni contenute in questa tabella, consulta 
    Quando le note sono aperte, viene visualizzato un cerchio attorno all&#39;icona Note.
 
    ![Icona note con cerchio](assets/notes-icon-with-circle.png)
+
+### Aggiungi una nota in qualsiasi punto dell’area di lavoro nella nuova esperienza
+
+Nel nuovo Scenario Designer, puoi anche aggiungere una nota a un punto vuoto nell’area di lavoro.
+
+Per ulteriori informazioni sul nuovo Scenario Designer, vedere [Utilizzare l&#39;editor dello scenario nella nuova esperienza](/help/workfront-fusion/get-started-with-fusion/navigate-fusion/scenario-editor.md#use-the-scenario-editor-in-the-new-experience-recommended) nell&#39;articolo Editor dello scenario.
+
+1. Fai clic su **[!UICONTROL Scenari]** nel pannello a sinistra.
+1. Individua lo scenario desiderato, quindi fai clic sul nome.
+1. Fai clic in un punto qualsiasi dello scenario per accedere all’editor dello scenario.
+1. Fare clic con il pulsante destro del mouse su un punto vuoto nell&#39;area di lavoro, quindi scegliere **[!UICONTROL Aggiungi nota]**.
+1. Nella nota visualizzata, fare clic sull&#39;icona Modifica.
+1. Immetti il testo della nota, quindi fai clic lontano dalla nota. La nota viene salvata automaticamente.
+1. (Facoltativo) Per spostare la nota, trascinatela in una nuova posizione.
+1. (Facoltativo) Per modificare la nota, fate clic sull&#39;icona Modifica, quindi modificate il testo.
+1. (Facoltativo) Per rimuovere la nota, fate clic sulla X sulla nota.
+
+Le note fanno parte dello scenario, quindi tutti coloro che lo aprono le visualizzano. Per mostrare o nascondere tutte le note, fai clic sul pulsante **[!UICONTROL Note]** nella barra degli strumenti. È comunque possibile aggiungere una nota a un modulo facendo clic con il pulsante destro del mouse sul modulo.
+
+L’esperienza classica mantiene le note aggiunte all’area di lavoro, ma non le visualizza.

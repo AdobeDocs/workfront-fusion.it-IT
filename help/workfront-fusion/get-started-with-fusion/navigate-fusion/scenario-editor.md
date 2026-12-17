@@ -11,10 +11,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 78612057a0bfc76a7c9bf9d0efd6fc632a152369
+source-git-commit: 4b14a6cb125a94f7ba571202caf3004cd28b32f0
 workflow-type: tm+mt
-source-wordcount: '2755'
-ht-degree: 5%
+source-wordcount: '3658'
+ht-degree: 3%
 ---
 # Editor scenario
 
@@ -68,6 +68,10 @@ La nuova esperienza include:
 * Un pulsante Chiedi AI.
 * Selettore di connettori aggiornato con navigazione per categorie e la possibilità di contrassegnare i preferiti in linea.
 * Una modalità scura che segue l&#39;impostazione dell&#39;aspetto.
+* Impostazioni di Designer, che consentono di personalizzare lo sfondo dell’area di lavoro, lo stile del collegamento, la dimensione del testo e altro ancora.
+* Il layout personalizzato di uno scenario, che puoi disporre senza modificarlo per altri utenti.
+* Preferiti che è possibile avviare nel browser dei moduli.
+* Note che è possibile aggiungere in qualsiasi punto dell’area di lavoro.
 * Possibilità di piegare un router per nasconderne le route.
 * [Live Trail](/help/workfront-fusion/manage-scenarios/live-trail.md), un pannello che mostra uno scenario eseguito mentre si verifica.
 * Diversi Strumenti per sviluppatori ora incorporati nell’editor di scenari.
@@ -93,7 +97,7 @@ Se l’interruttore non è visibile, la nuova esperienza potrebbe non essere anc
 
 1. Fai clic su **[!UICONTROL Scenari]** ![Icona Scenari](assets/scenarios-icon.png) nel pannello a sinistra.
 1. Fai clic sul modulo segnaposto per aprire l’elenco delle app e dei servizi.
-1. Seleziona l’app o il servizio da avviare:
+1. Select l’app o il servizio che desideri iniziare con:
 
    * Sfoglia per categoria utilizzando il pannello a sinistra ([!UICONTROL Preferiti], [!UICONTROL Tutte le app], [!UICONTROL Adobe Workfront], [!UICONTROL Adobe Firefly Services], [!UICONTROL Adobe Creative &amp; Content], [!UICONTROL Adobe Cloud Services], [!UICONTROL Generative AI] o [!UICONTROL Incorporato]).
    * Immettere un termine nella casella di ricerca per filtrare l&#39;elenco.
@@ -111,6 +115,8 @@ Se l’interruttore non è visibile, la nuova esperienza potrebbe non essere anc
 * [Chiedi AI](#ask-ai)
 * [Navigazione area di lavoro](#canvas-navigation)
 * [Visualizzazione area di lavoro](#canvas-display)
+* [Impostazioni Designer](#designer-settings)
+* [Layout personalizzato di uno scenario](#your-own-layout-of-a-scenario)
 * [Scelte rapide da tastiera](#keyboard-shortcuts)
 
 #### Modifica delle azioni
@@ -122,7 +128,8 @@ Queste azioni sono disponibili nella parte superiore dello schermo, anziché nel
 | Azione | Dettagli |
 | ---------- | ---------- |
 | Nome scenario | Il nome dello scenario viene visualizzato in alto a sinistra sullo schermo. Per rinominare lo scenario, fai clic sul nome e immettine uno nuovo. |
-| Vista compatta | Consente di attivare o disattivare una visualizzazione in cui i moduli nell&#39;area di lavoro si riducono a sezioni di piccole dimensioni, la griglia si stringe e i nomi di moduli lunghi vengono racchiusi anziché tagliati. Il passaggio tra le viste non ricarica lo scenario. |
+| Vista compatta | Consente di attivare o disattivare una visualizzazione in cui i moduli nell&#39;area di lavoro si riducono a sezioni di piccole dimensioni, la griglia si stringe e i nomi di moduli lunghi vengono racchiusi anziché tagliati. Il passaggio tra le viste non ricarica lo scenario. La scelta della vista Compatta viene salvata solo per voi. Per ulteriori informazioni, consulta [Il tuo layout di uno scenario](#your-own-layout-of-a-scenario). |
+| Impostazioni Designer | Apri il pannello delle impostazioni di Designer per personalizzare l’aspetto dell’area di lavoro e il layout degli scenari. Per ulteriori informazioni, vedere [Impostazioni di Designer](#designer-settings). L&#39;icona ingranaggio è accanto all&#39;interruttore **[!UICONTROL Vista compatta]**. |
 | Feedback | Invia un feedback sulla nuova esperienza. Questo pulsante si trova nell’angolo superiore destro dell’editor di scenari, accanto all’interruttore di visualizzazione Compatta. |
 | Annulla </br>![Icona Annulla](assets/undo-icon.png) | Annulla le azioni più recenti, prima quelle più recenti. È possibile annullare le azioni solo dalla sessione corrente. |
 | Ripeti </br>![icona Ripristina](assets/redo-icon.png) | Ripristina le azioni recenti. È possibile ripristinare le azioni solo dalla sessione corrente. |
@@ -148,10 +155,10 @@ Per visualizzare alcuni di questi controlli, potrebbe essere necessario fare cli
 | ---------- | ---------- |
 | Salva <p>![Icona Salva](assets/save-icon-new.png)</p> | <p>Dopo aver salvato lo scenario, sarà disponibile una nuova versione nel menu con tre punti, qualora tu debba accedervi in futuro. Le versioni dello scenario salvate in precedenza sono disponibili per 60 giorni dopo la creazione della versione dello scenario successiva. </p><p>Per mantenere la cronologia delle versioni dello scenario oltre i 60 giorni a scopo di audit, si consiglia di salvare e archiviare una blueprint dello scenario in un’altra posizione.</p> |
 | Impostazioni scenario <p>![Icona impostazioni scenario](assets/scenario-settings-icon-new.png)</p> | Il pannello delle impostazioni dello scenario contiene le impostazioni avanzate per lo scenario. Per ulteriori informazioni sulle impostazioni disponibili, vedere [Configurare le impostazioni dello scenario](/help/workfront-fusion/create-scenarios/config-scenarios-settings/configure-scenario-settings.md). I dettagli di richiesta e risposta non vengono conservati per ogni esecuzione. Per raccoglierli per le esecuzioni regolari dello scenario, attiva i registri di debug temporanei. Per ulteriori informazioni, vedere [Log di debug temporanei](/help/workfront-fusion/create-scenarios/config-scenarios-settings/configure-scenario-settings.md#temporary-debug-logs). |
-| Note <p>![Icona note](assets/notes-icon-new.png)</p> | Prendi nota dello scenario. Altri utenti possono visualizzare queste note quando si trovano nello scenario. Per ulteriori informazioni, vedere [Aggiungere note a uno scenario](/help/workfront-fusion/create-scenarios/config-scenarios-settings/add-notes-to-scenario.md). |
-| Allineamento automatico <p>![Icona Allineamento automatico](assets/auto-align-icon-new.png)</p> | Allinea automaticamente i moduli nello scenario. |
+| Note <p>![Icona note](assets/notes-icon-new.png)</p> | Prendi nota dello scenario. Altri utenti possono visualizzare queste note quando si trovano nello scenario. Nella nuova esperienza, puoi inserire una nota in qualsiasi punto dell’area di lavoro e utilizzare questo pulsante per mostrare o nascondere tutte le note. Per ulteriori informazioni, vedere [Aggiungere note a uno scenario](/help/workfront-fusion/create-scenarios/config-scenarios-settings/add-notes-to-scenario.md). |
+| Allineamento automatico <p>![Icona Allineamento automatico](assets/auto-align-icon-new.png)</p> | Allinea automaticamente i moduli nello scenario. La spaziatura è impostata dall&#39;impostazione **[!UICONTROL Spaziatura per l&#39;allineamento automatico]** in [Impostazioni Designer](#designer-settings). L’allineamento automatico modifica solo il layout personale, non quello visualizzato dagli altri utenti. Per ulteriori informazioni, consulta [Il tuo layout di uno scenario](#your-own-layout-of-a-scenario). |
 | Cerca <p>![Icona ricerca](assets/search-modules-icon-new.png)</p> | Aprire la ricerca (premere **Ctrl + K** su Windows o **⌘K** su Mac). La ricerca trova i moduli per nome o ID. Inoltre, trova ogni valore mappato, ogni impostazione del modulo e ogni condizione del filtro nello scenario. Ogni risultato mostra dove è stata trovata la corrispondenza, ad esempio _Mapper · ID approvazione_, con il testo corrispondente evidenziato. I filtri sono elencati nella rispettiva sezione. Per trovare tutti i luoghi che utilizzano un valore, incollare un riferimento come `{{1.name}}`. La ricerca trova esattamente tale riferimento, ma non `{{21.name}}` o `{{1.names}}`. Fai clic su un risultato per aprire il modulo o il filtro. Il campo corrispondente viene brevemente evidenziato e scorruto nella visualizzazione. Quando ci si sposta tra i risultati del filtro con i tasti freccia, l’area di lavoro mostra il filtro e i due moduli che connette. <!-- BECKY CHECK ME: Search row rewritten from the 11/2/26 release note (fusion-2026-11-2.md) (renamed from 'Search modules' to 'Search'). The old text also said you can search by module type or application; the release note does not mention that, so I removed it. Confirm, and confirm the icon and the tool tip label. --> |
-| Trova e sostituisci <p>![Icona Trova e sostituisci](assets/find-and-replace-icon-new.png)</p> | <p>Cerca e sostituisci variabili, origini di valori mappate o connessioni tra i moduli dello scenario. Utilizza le schede per:</p><ul><li>Sostituisci una variabile mappata in tutto lo scenario o in un modulo.</li><li>Rimappatura dei riferimenti da un modulo di origine a un altro.</li><li>Copia una connessione a uno o a tutti i moduli compatibili dalla stessa app.</li></ul><p>Il pannello visualizza in anteprima i moduli che saranno interessati prima di apportare la modifica. Seleziona una riga nell’anteprima per passare al modulo nell’area di lavoro.</p> <p>Per ulteriori informazioni, vedere [Trovare e sostituire variabili, origini e connessioni in uno scenario](/help/workfront-fusion/manage-scenarios/find-and-replace.md).</p> |
+| Trova e sostituisci <p>![Icona Trova e sostituisci](assets/find-and-replace-icon-new.png)</p> | <p>Cerca e sostituisci variabili, origini di valori mappate o connessioni tra i moduli dello scenario. Utilizza le schede per:</p><ul><li>Sostituisci una variabile mappata in tutto lo scenario o in un modulo.</li><li>Rimappatura dei riferimenti da un modulo di origine a un altro.</li><li>Copia una connessione a uno o a tutti i moduli compatibili dalla stessa app.</li></ul><p>Il pannello visualizza in anteprima i moduli che saranno interessati prima di apportare la modifica. Select una riga nell’anteprima per passare a quel modulo nell’area di lavoro.</p> <p>Per ulteriori informazioni, vedere [Trovare e sostituire variabili, origini e connessioni in uno scenario](/help/workfront-fusion/manage-scenarios/find-and-replace.md).</p> |
 | Frammenti <p>![Icona snippet](assets/snippets-icon-new.png)</p> | <p>I frammenti sono sezioni di scenario salvate come un&#39;unità. Per crearne uno, seleziona i moduli e salvali come snippet. Nel pannello Snippet potete cercare, assegnare tag, visualizzare in anteprima, fissare, ordinare e trascinare e rilasciare snippet, nonché importarli ed esportarli. È possibile condividere snippet con team o organizzazioni o inviarne una copia direttamente a un altro utente. Gli snippet condivisi vengono visualizzati nella relativa scheda.</p> <p>Per ulteriori informazioni, vedere [Salvare e riutilizzare le sezioni dello scenario con snippet](/help/workfront-fusion/create-scenarios/add-modules/use-snippets.md).</p> |
 | Spiega flusso <p>![Icona Spiega flusso](assets/explain-flow-icon-new.png)</p> | Visualizza un’animazione in cui i punti in movimento mostrano il modo in cui i dati scorrono nello scenario. |
 | Esporta blueprint <p>![Icona Esporta blueprint](assets/export-blueprint-icon-new.png)</p> | Esporta una blueprint dello scenario corrente. Per ulteriori informazioni, vedere [Copiare moduli o scenari](/help/workfront-fusion/create-scenarios/add-modules/copy-modules-or-scenarios.md). |
@@ -174,13 +181,29 @@ Per visualizzare alcuni di questi controlli, potrebbe essere necessario fare cli
 
 ![Pannello Preferiti](assets/favorites-new.png)
 
-È possibile utilizzare l&#39;icona Preferiti per aggiungere i moduli utilizzati spesso.
+I Preferiti consentono di accedere rapidamente alle app utilizzate più di frequente.
+
+Per avviare un’app:
+
+1. Fare clic con il pulsante destro del mouse su un punto vuoto nell&#39;area di lavoro e selezionare **[!UICONTROL Aggiungi modulo]** per aprire il browser moduli.
+1. Select la stella accanto al nome dell’app.
+
+   Le app contrassegnate da un asterisco vengono visualizzate nell&#39;elenco **[!UICONTROL Preferiti]** nella parte superiore del browser dei moduli e nella sezione **[!UICONTROL Preferiti]** della barra degli strumenti inferiore.
+
+Per rimuovere un’app dai preferiti, selezionane di nuovo la stella.
 
 | Azione | Dettagli |
 | ---------- | ---------- |
-| I tuoi connettori preferiti | I connettori contrassegnati come preferiti sono visualizzati qui. |
-| Icona Aggiungi preferiti | Fai clic su questa icona per selezionare un altro connettore da aggiungere alla sezione dei preferiti. |
+| App preferite | Le app che hai visto sono mostrate qui. |
+| Icona Aggiungi preferiti | Fai clic su questa icona per selezionare un&#39;altra app da aggiungere alla sezione dei preferiti. |
 | Icona Overflow | Se il numero di preferiti è superiore a quello consentito nella barra degli strumenti, viene visualizzata un&#39;icona di overflow (tre punti) che consente di accedere al resto. |
+
+Considera quanto segue:
+
+* Disponi di un elenco di preferiti per tutte le organizzazioni. Ti segue su browser e dispositivi diversi.
+* Puoi avviare gli strumenti incorporati, ad esempio Controllo flusso e Strumenti. Vengono visualizzati nell&#39;elenco **[!UICONTROL Preferiti]** del browser dei moduli. La barra degli strumenti contiene già dei pulsanti.
+* Un’app personalizzata presente in una sola organizzazione viene visualizzata nei Preferiti solo in tale organizzazione.
+* I tuoi preferiti iniziano con vuoto. I preferiti contrassegnati prima di questa modifica non sono stati riportati.
 
 #### Chiedi AI
 
@@ -212,6 +235,73 @@ La nuova area di lavoro cambia anche l’aspetto degli scenari mentre si lavora.
 | Modalità scura | L’area di lavoro segue l’impostazione dell’aspetto scuro nelle preferenze di Adobe, tra cui schede di moduli, collegamenti, pannelli, controlli e informazioni sullo stato. |
 | Apri modulo o filtro | Quando apri un modulo, l’area di lavoro non si sposta più. Al modulo viene invece applicato un profilo tratteggiato in movimento. Quando apri un filtro, la relativa etichetta sulla connessione ottiene la stessa struttura. Il colore del contorno corrisponde al colore del modulo e viene regolato automaticamente in modo da rimanere visibile in modalità chiara e scura. |
 | Pannello a destra | La configurazione del modulo, l&#39;ispezione del modulo, il browser del modulo, Trova e sostituisci, Snippet, [Live Trail](/help/workfront-fusion/manage-scenarios/live-trail.md) e i dettagli di richiesta e risposta si aprono nello stesso pannello sul lato destro dell&#39;area di lavoro. </br>Per ridimensionare il pannello, trascinarne il bordo sinistro per ingrandirlo o ridurlo oppure fare doppio clic sul bordo per tornare alla larghezza predefinita. La tua larghezza viene memorizzata, anche quando accedi da un altro browser. Su uno schermo più piccolo, il pannello si adatta automaticamente alla finestra. Quando un pannello è ingrandito, non è possibile modificarne la larghezza. |
+
+#### Impostazioni Designer
+
+Le impostazioni di Designer cambiano l’aspetto e il comportamento del nuovo editor di scenari. Le impostazioni vengono salvate per l’utente e applicate a ogni scenario. Ti seguono su browser e dispositivi diversi. Non cambiano mai uno scenario o ciò che vedono i tuoi compagni di squadra. Le impostazioni sono disponibili anche quando si visualizza un’esecuzione in Cronologia e in Esecuzioni incomplete.
+
+Per aprire le impostazioni di Designer, fare clic sul pulsante con ingranaggio accanto a **[!UICONTROL Visualizzazione compatta]**.
+
+![Icona impostazioni Designer](assets/designer-settings-icon-new.png)
+
+>[!NOTE]
+>
+>Se non trovi questo pulsante, significa che la tua organizzazione non ha attivato questa funzione.
+
+Impostazioni area di lavoro:
+
+| Impostazione | Dettagli |
+| ---------- | ---------- |
+| [!UICONTROL Pattern di sfondo] | Punti Select, una griglia o nessun pattern. |
+| [!UICONTROL Colore di sfondo] | Select il grigio predefinito, uno dei sette colori visualizzati come cerchi o **[!UICONTROL Colore personalizzato]**. Workfront Fusion utilizza una tonalità chiara o scura del colore per migliorarne la leggibilità. |
+| [!UICONTROL Tinta sfondo] | Select **[!UICONTROL Sottile]**, **[!UICONTROL Normale]** o **[!UICONTROL Forte]**. |
+| [!UICONTROL Contrasto elevato] | Attiva per aumentare il contrasto dell’area di lavoro. |
+| [!UICONTROL Minimap] | Mostrare o nascondere la mappa minima nell&#39;angolo inferiore destro dell&#39;area di lavoro. |
+| [!UICONTROL Allinea alla griglia durante il trascinamento] | Allinea i moduli alla griglia quando li trascini. Questo richiede un motivo di sfondo a punti o a griglia. |
+| [!UICONTROL Mostra ID modulo] | Mostra l’ID di ciascun modulo nell’area di lavoro. |
+
+Impostazioni layout:
+
+| Impostazione | Dettagli |
+| ---------- | ---------- |
+| [!UICONTROL Spaziatura per l&#39;allineamento automatico] | Select **[!UICONTROL Ravvicinato]**, **[!UICONTROL Normale]** o **[!UICONTROL Libero]**. Durante la modifica, l’area di lavoro viene ridisposta immediatamente. In caso contrario, la spaziatura viene applicata al successivo allineamento automatico. |
+| [!UICONTROL Stile collegamento] | <p>Select **[!UICONTROL Curvo]** o **[!UICONTROL Diritto]**. I collegamenti retti hanno angoli arrotondati.</p><p>Questa impostazione non viene visualizzata nell’esperienza con marchio EMS, in cui i collegamenti sono visualizzati come una riga di punti.</p> |
+| [!UICONTROL Dimensione testo] | Select **[!UICONTROL Small]**, **[!UICONTROL Regular]** o **[!UICONTROL Large]**. |
+
+Per ripristinare i valori originali di tutte le impostazioni, fare clic su **[!UICONTROL Ripristina impostazioni predefinite]** nella parte inferiore delle impostazioni di Designer.
+
+#### Layout personalizzato di uno scenario
+
+Nella nuova esperienza, il modo in cui disponi uno scenario viene salvato solo per te. Le azioni seguenti modificano solo il layout personale:
+
+* Spostamento dei moduli
+* Allineamento automatico
+* Attivazione o disattivazione della visualizzazione compatta
+* Router pieghevoli o pieghevoli
+
+Queste modifiche vengono salvate automaticamente. Non vengono conteggiati come modifiche allo scenario, non viene visualizzato un avviso di modifiche non salvate e non viene creata una nuova versione dello scenario. L’aggiunta, la rimozione e la configurazione di moduli modificano comunque lo scenario per tutti.
+
+Considera quanto segue:
+
+* Le opzioni Annulla e Ripristina sono applicabili alle modifiche apportate allo scenario e non ai moduli in movimento.
+* Se si dispone dell&#39;accesso in sola visualizzazione a uno scenario, è comunque possibile attivare o disattivare la visualizzazione compatta e piegare i router in modo autonomo. Per spostare i moduli è necessario disporre dell’accesso di modifica.
+* La cronologia e le esecuzioni incomplete mostrano la disposizione dello scenario.
+* Lo scenario viene riaperto al livello di zoom e nella posizione in cui lo hai lasciato, nello stesso browser.
+
+##### Condividere il layout
+
+Nella sezione **[!UICONTROL Layout personale]** delle impostazioni di Designer sono disponibili le opzioni seguenti:
+
+| Opzione | Dettagli |
+| ---------- | ---------- |
+| [!UICONTROL Imposta come layout predefinito] | Salva la disposizione come layout predefinito dello scenario, che gli utenti visualizzano finché non dispongono lo scenario stesso. In questo modo viene salvato anche lo scenario. È necessario poter accedere alle modifiche dello scenario. |
+| [!UICONTROL Ripristina il layout condiviso] | Elimina la disposizione e visualizza il layout predefinito dello scenario. Questa opzione viene visualizzata solo dopo aver organizzato personalmente lo scenario. |
+
+##### Proprietario del layout predefinito
+
+L&#39;utente che ha selezionato più di recente **[!UICONTROL Imposta questo layout come predefinito]** è il proprietario del layout predefinito. In genere è l’utente che ha creato lo scenario. Quando il proprietario sposta i moduli, il layout predefinito cambia per tutti. La sezione **[!UICONTROL Layout personale]** comunica al proprietario: &quot;Hai impostato il layout predefinito di questo scenario, in modo che le modifiche lo aggiornino per tutti.&quot;
+
+L’esperienza classica mostra sempre il layout predefinito.
 
 #### Scelte rapide da tastiera
 
