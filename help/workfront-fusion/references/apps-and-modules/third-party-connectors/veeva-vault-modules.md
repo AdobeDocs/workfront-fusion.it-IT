@@ -16,9 +16,9 @@ topic_v2:
     internal-label: Metadata
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: cb90aa39325068566e17bbb102969a537e527dc2
+source-git-commit: 76135cf3f4591ad9462c59ba780abd5fd492f8cf
 workflow-type: tm+mt
-source-wordcount: '4322'
+source-wordcount: '4415'
 ht-degree: 13%
 ---
 # Moduli Veeva Vault
@@ -75,7 +75,7 @@ Per utilizzare i moduli Veeva Vault, è necessario disporre di un account Veeva 
 
 È possibile creare una connessione all&#39;account Veeva Vault direttamente dall&#39;interno di un modulo Veeva Vault.
 
-Quando crei una connessione, puoi scegliere se utilizzare una password o l’autenticazione OAuth2.
+Quando crei una connessione, puoi scegliere se utilizzare una password o l’autenticazione OAuth2. Esistono due tipi di connessione OAuth2. Uno utilizza il tipo di concessione Credenziali client e l&#39;altro il tipo di concessione Codice di autorizzazione.
 
 ### Connessione a Veeva Vault tramite nome utente e password
 
@@ -114,8 +114,15 @@ Quando crei una connessione, puoi scegliere se utilizzare una password o l’aut
 
 ### Connessione a Veeva Vault con autenticazione OAuth2
 
+Esistono due tipi di connessione OAuth2 per Veeva Vault. Select il tipo di connessione che soddisfa i requisiti di autenticazione:
+
+* `Veeva Oauth 2`: utilizza il tipo di concessione Credenziali client.
+* `Veeva Oauth 2 (authorization code)`: utilizza il tipo di concessione Codice di autorizzazione.
+
+I campi sono gli stessi per entrambi i tipi di connessione.
+
 1. In qualsiasi modulo Veeva Vault, fai clic su **Aggiungi** accanto al campo Connessione.
-1. Nel campo **Tipo di connessione**, selezionare `Veeva Oauth 2`.
+1. Nel campo **Tipo di connessione**, selezionare `Veeva Oauth 2` o `Veeva Oauth 2 (authorization code)`.
 1. Compila i campi seguenti.
 
    <table style="table-layout:auto"> 
@@ -128,7 +135,7 @@ Quando crei una connessione, puoi scegliere se utilizzare una password o l’aut
       </tr> 
       <tr> 
        <td role="rowheader">Provider server autorizzazioni</td> 
-       <td> <p>Selezionare il provider che si desidera utilizzare per l'autenticazione.</p> 
+       <td> <p>Select il provider che si desidera utilizzare per questa autenticazione.</p> 
        <p><b>NOTA:</b> Veeva Vault utilizza le credenziali client di Azure AD quando Azure è selezionato come provider del server di autorizzazione.</p>
        </td> 
       </tr> 
@@ -234,11 +241,11 @@ Questo modulo crea un singolo documento, raccoglitore o modello.
   </tr> 
   <tr> 
    <td role="rowheader"> <p>Tipo</p> </td> 
-   <td> <p>Specificare se si desidera creare un documento, un raccoglitore o un modello.</p> </td> 
+   <td> <p>Select per la creazione di un documento, un raccoglitore o un modello.</p> </td> 
   </tr> 
   <tr> 
-   <td role="rowheader">  <p>Seleziona campi</p> </td> 
-   <td> <p>Selezionare i campi per i quali si desidera immettere i dati, quindi immettere i dati in tali campi.</td> 
+   <td role="rowheader">  <p>Campi Select</p> </td> 
+   <td> <p>Select i campi per i quali si desidera immettere i dati, quindi immettere i dati in tali campi.</td> 
   </tr> 
  </tbody> 
 </table>
@@ -261,7 +268,7 @@ Questo modulo di azione crea una relazione tra due documenti
   </tr> 
   <tr> 
    <td role="rowheader"><p>Versione</p> </td> 
-   <td> <p>Seleziona o mappa l’ID della versione per cui desideri creare una relazione.</td> 
+   <td> <p>Select o mappare l’ID della versione per la quale desideri creare una relazione.</td> 
   </tr> 
   <tr> 
    <td role="rowheader"> <p>ID documento di destinazione</p> </td> 
@@ -309,7 +316,7 @@ Questo modulo consente di creare fino a 500 annotazioni.
  <tbody> 
   <tr> 
    <td role="rowheader">Tipo di annotazione </td> 
-   <td> <p>Seleziona il tipo di annotazione da creare.</p> </td> 
+   <td> <p>Select il tipo di annotazione che si desidera creare.</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader"> <p>Tipo</p> </td> 
@@ -344,8 +351,8 @@ Questo modulo consente di creare fino a 500 annotazioni.
    <td> <p>Un riferimento consente all’annotazione di fare riferimento a un’origine esterna. Per ogni riferimento che si desidera aggiungere all'annotazione, fare clic su <b>Aggiungi elemento</b> e immettere il tipo di riferimento, l'ID versione del documento e un'annotazione.</p> </td> 
   </tr> 
   <tr> 
-   <td role="rowheader"> <p>Seleziona campi</p> </td> 
-   <td> <p>Selezionare i campi per i quali si desidera fornire valori, quindi immettere i valori in ciascun campo. I campi disponibili dipendono dal tipo di annotazione.</p> </td> 
+   <td role="rowheader"> <p>Campi Select</p> </td> 
+   <td> <p>Select i campi per i quali si desidera fornire valori, quindi immettere i valori in ciascun campo. I campi disponibili dipendono dal tipo di annotazione.</p> </td> 
   </tr> 
  </tbody> 
 </table>
@@ -365,7 +372,7 @@ Questo modulo crea più documenti o modelli utilizzando un file CSV.
   </tr> 
   <tr> 
    <td role="rowheader"> <p>Tipo</p> </td> 
-   <td> <p>Specificare se si desidera creare modelli o documenti.</p> </td> 
+   <td> <p>Select per la creazione di modelli o documenti.</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">  <p>Dati dei file</p> </td> 
@@ -388,7 +395,7 @@ Questo modulo di azione configura più relazioni tra documenti.
   </tr> 
   <tr> 
    <td role="rowheader"> <p>Tipo di input</p> </td> 
-   <td> <p>Seleziona il tipo di input fornito per creare queste relazioni.</p> <ul><li>CSV</li><li>JSON</li></ul></td> 
+   <td> <p>Select il tipo di input fornito per creare queste relazioni.</p> <ul><li>CSV</li><li>JSON</li></ul></td> 
   </tr> 
   <tr> 
    <td role="rowheader"> <p>Dati dei file</p> </td> 
@@ -452,11 +459,11 @@ Questo modulo elimina un singolo documento, raccoglitore o modello.
   </tr> 
   <tr> 
    <td role="rowheader"> <p>Tipo</p> </td> 
-   <td> <p>Specificare se si desidera eliminare un documento, un raccoglitore o un modello.</p> </td> 
+   <td> <p>Select indica se si desidera eliminare un documento, un raccoglitore o un modello.</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader"><p>ID documento / ID raccoglitore / Nome modello</p> </td> 
-   <td> <p>Selezionare l'elemento da eliminare.</td> 
+   <td> <p>Select l'elemento da eliminare.</td> 
   </tr> 
  </tbody> 
 </table>
@@ -479,7 +486,7 @@ Questo modulo di azione elimina una relazione da un documento
   </tr> 
   <tr> 
    <td role="rowheader"><p>Versione</p> </td> 
-   <td> <p>Seleziona o mappa l’ID della versione per la quale desideri eliminare una relazione.</td> 
+   <td> <p>Select o mappare l’ID della versione per la quale desideri eliminare una relazione.</td> 
   </tr> 
   <tr> 
    <td role="rowheader"><p>ID relazione</p> </td> 
@@ -529,7 +536,7 @@ Questo modulo di azione elimina relazioni da più documenti
   </tr> 
   <tr> 
    <td role="rowheader"> <p>Tipo di input</p> </td> 
-   <td> <p>Seleziona il tipo di input fornito per eliminare queste relazioni.</p> <ul><li>CSV</li><li>JSON</li></ul></td> 
+   <td> <p>Select il tipo di input fornito per eliminare queste relazioni.</p> <ul><li>CSV</li><li>JSON</li></ul></td> 
   </tr> 
   <tr> 
    <td role="rowheader"> <p>Dati dei file</p> </td> 
@@ -556,11 +563,11 @@ Questo modulo scarica un documento, una versione del documento o un modello da V
   </tr> 
   <tr> 
    <td role="rowheader"> <p>Tipo</p> </td> 
-   <td> <p>Specificare se si desidera scaricare un documento o un modello.</p> </td> 
+   <td> <p>Select indica se si desidera scaricare un documento o un modello.</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader"> <p>Tipo di download</p> </td> 
-   <td> <p>Specificare se si desidera scaricare un documento o una versione del documento.</p> </td> 
+   <td> <p>Select indica se si desidera scaricare un documento o una versione del documento.</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader"><p>ID documento / Nome modello</p> </td> 
@@ -591,7 +598,7 @@ Questo modulo esporta i documenti specificati, incluse le origini, le rappresent
   </tr> 
   <tr> 
    <td role="rowheader"> <p>Tipo</p> </td> 
-   <td> <p>Specificare se si desidera eliminare un documento, un raccoglitore o un modello.</p> </td> 
+   <td> <p>Select indica se si desidera eliminare un documento, un raccoglitore o un modello.</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader"><p>Origine</p> </td> 
@@ -626,11 +633,11 @@ Questo modulo recupera i metadati per un singolo documento, raccoglitore o model
   </tr> 
   <tr> 
    <td role="rowheader"> <p>Tipo</p> </td> 
-   <td> <p>Specificare se si desidera recuperare i dati per un documento, un raccoglitore o un modello.</p> </td> 
+   <td> <p>Select indica se si desidera recuperare i dati per un documento, un raccoglitore o un modello.</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader"><p>ID documento / ID raccoglitore / Nome modello</p> </td> 
-   <td> <p>Selezionare i campi per i quali si desidera recuperare i dati.</td> 
+   <td> <p>Select i campi per i quali desideri recuperare i dati.</td> 
   </tr> 
  </tbody> 
 </table>
@@ -649,11 +656,11 @@ Questo modulo recupera le annotazioni da una versione specifica del documento. P
   </tr> 
   <tr> 
    <td role="rowheader"> <p>ID Documento</p> </td> 
-   <td> <p>Selezionare o mappare il documento per il quale si desidera recuperare le annotazioni. </p> </td> 
+   <td> <p>Select o mappare il documento per il quale si desidera recuperare le annotazioni. </p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader"><p>Versione</p> </td> 
-   <td> <p>Seleziona o mappa l’ID della versione per cui desideri recuperare le annotazioni.</td> 
+   <td> <p>Select o mappare l’ID della versione per cui desideri recuperare le annotazioni.</td> 
   </tr> 
   <tr> 
    <td role="rowheader">Numero massimo di annotazioni restituite</td> 
@@ -676,11 +683,11 @@ Questo modulo recupera tutte le relazioni per un documento.
   </tr> 
   <tr> 
    <td role="rowheader"> <p>ID Documento</p> </td> 
-   <td> <p>Selezionare o mappare il documento per il quale si desidera recuperare le relazioni. </p> </td> 
+   <td> <p>Select o mappare il documento per il quale si desidera recuperare le relazioni. </p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader"><p>Versione</p> </td> 
-   <td> <p>Seleziona o mappa l’ID della versione per cui desideri recuperare le relazioni.</td> 
+   <td> <p>Select o mappare l’ID della versione per cui desideri recuperare le relazioni.</td> 
   </tr> 
   <tr> 
    <td role="rowheader">Numero massimo di relazioni restituite</td> 
@@ -703,19 +710,19 @@ Questo modulo avvia azioni su documenti e raccoglitori, ad esempio l&#39;invio d
   </tr> 
   <tr> 
    <td role="rowheader"> <p>Tipo</p> </td> 
-   <td> <p>Selezionare se si desidera eseguire un'azione su un documento o un raccoglitore.</p> </td> 
+   <td> <p>Select indica se si desidera eseguire un'azione su un documento o un raccoglitore.</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader"><p>Documento/Raccoglitore</p> </td> 
-   <td> <p>Selezionare il documento o il raccoglitore su cui si desidera eseguire l'azione.</td> 
+   <td> <p>Select il documento o il raccoglitore su cui si desidera eseguire l'azione.</td> 
   </tr> 
   <tr> 
    <td role="rowheader"><p>Versione documento/versione del Raccoglitore</p> </td> 
-   <td> <p>Selezionare il documento o il raccoglitore su cui si desidera eseguire l'azione.</td> 
+   <td> <p>Select il documento o il raccoglitore su cui si desidera eseguire l'azione.</td> 
   </tr> 
   <tr> 
    <td role="rowheader"><p>Azione</p> </td> 
-   <td> <p>Selezionare l'azione da eseguire sul documento o sul raccoglitore.</td> 
+   <td> <p>Select l'azione da eseguire sul documento o sul raccoglitore.</td> 
   </tr> 
  </tbody> 
 </table>
@@ -734,7 +741,7 @@ Questo modulo elenca tutti i documenti del tipo selezionato.
   </tr> 
   <tr> 
    <td role="rowheader"> <p>Tipo</p> </td> 
-   <td> <p>Specificare se si desidera elencare documenti, raccoglitori o modelli.</p> </td> 
+   <td> <p>Select indica se si desidera elencare documenti, raccoglitori o modelli.</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">Numero massimo di risultati restituiti</td> 
@@ -795,7 +802,7 @@ Questo modulo aggiorna più documenti o modelli utilizzando un file CSV.
   </tr> 
   <tr> 
    <td role="rowheader"> <p>Tipo</p> </td> 
-   <td> <p>Specificare se si desidera creare modelli o documenti</p> </td> 
+   <td> <p>Select per la creazione di modelli o documenti</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">  <p>Dati dei file</p> </td> 
@@ -818,7 +825,7 @@ Questo modulo aggiorna un singolo documento, raccoglitore o modello.
   </tr> 
   <tr> 
    <td role="rowheader"> <p>Tipo</p> </td> 
-   <td> <p>Specificare se si desidera creare un documento, una versione del documento, un raccoglitore o un modello.</p> </td> 
+   <td> <p>Select indica se si desidera creare un documento, una versione del documento, un raccoglitore o un modello.</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader"> <p>ID/Nome</p> </td> 
@@ -829,8 +836,8 @@ Questo modulo aggiorna un singolo documento, raccoglitore o modello.
    <td> <p>Immettere o mappare l'ID o il nome dell'oggetto da aggiornare.</p> </td> 
   </tr> 
    <tr> 
-   <td role="rowheader">  <p>Seleziona campi</p> </td> 
-   <td> <p>Selezionare i campi per i quali si desidera immettere i dati, quindi immettere i dati in tali campi.</td> 
+   <td role="rowheader">  <p>Campi Select</p> </td> 
+   <td> <p>Select i campi per i quali si desidera immettere i dati, quindi immettere i dati in tali campi.</td> 
   </tr> 
  </tbody> 
 </table>
@@ -857,7 +864,7 @@ Questo modulo crea, copia o copia in profondità un singolo record oggetto.
   </tr> 
   <tr> 
    <td role="rowheader"> <p>Tipo</p> </td> 
-   <td> <p>Specificare se si desidera creare o copiare un record o se si desidera copiare un record in modo approfondito.</p> </td> 
+   <td> <p>Select indica se creare o copiare un record o se copiare in modo approfondito un record.</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">Modalità di migrazione</td> 
@@ -896,15 +903,15 @@ Questo modulo elimina o sovrappone un singolo record oggetto. L&#39;eliminazione
   </tr> 
   <tr> 
    <td role="rowheader"> <p>Tipo</p> </td> 
-   <td> <p>Scegliere se eliminare un record o se eliminare un record in serie.</p> </td> 
+   <td> <p>Select indica se eliminare un record o se eliminare un record in serie.</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">Nome oggetto</td> 
-   <td>Selezionare l'oggetto che si desidera eliminare.</td> 
+   <td>Select l'oggetto da eliminare.</td> 
   </tr> 
   <tr> 
    <td role="rowheader">ID record</td> 
-   <td>Selezionare l'ID del record che si desidera eliminare.</td> 
+   <td>Select l’ID del record da eliminare.</td> 
   </tr> 
   <tr> 
    <td role="rowheader">ID esterno</td> 
@@ -927,11 +934,11 @@ Questo modulo recupera i metadati configurati su un record oggetto specifico nel
   </tr> 
   <tr> 
    <td role="rowheader">Nome oggetto</td> 
-   <td>Selezionare l'oggetto per il quale si desidera recuperare i metadati.</td> 
+   <td>Select l’oggetto per il quale desideri recuperare i metadati.</td> 
   </tr> 
   <tr> 
    <td role="rowheader">ID record</td> 
-   <td>Selezionare l'ID del record per il quale si desidera recuperare i metadati.</td> 
+   <td>Select l’ID del record per il quale desideri recuperare i metadati.</td> 
   </tr> 
  </tbody> 
 </table>
@@ -950,7 +957,7 @@ Questo modulo recupera tutti gli oggetti Vault nel Vault autenticato.
   </tr> 
   <tr> 
    <td role="rowheader"> <p>Recupera etichette localizzate</p> </td> 
-   <td> <p>Selezionate Sì (Yes) per recuperare le stringhe localizzate (tradotte) per i campi dell'oggetto label e label_plural.</p> </td> 
+   <td> <p>Select Sì per recuperare stringhe localizzate (tradotte) per i campi dell'oggetto label e label_plural.</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">Numero massimo di risultati restituiti</td> 
@@ -975,7 +982,7 @@ Questo modulo crea, copia o copia in profondità un singolo record oggetto.
   </tr> 
   <tr> 
    <td role="rowheader"> <p>Tipo</p> </td> 
-   <td> <p>Specificare se si desidera creare o copiare un record o se si desidera copiare un record in modo approfondito.</p> </td> 
+   <td> <p>Select indica se creare o copiare un record o se copiare in modo approfondito un record.</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">Modalità di migrazione</td> 
@@ -991,7 +998,7 @@ Questo modulo crea, copia o copia in profondità un singolo record oggetto.
   </tr> 
   <tr> 
    <td role="rowheader">ID record</td> 
-   <td>Seleziona l’ID del record da aggiornare.</td> 
+   <td>Select l’ID del record da aggiornare.</td> 
   </tr> 
   <tr> 
    <td role="rowheader">Stato</td> 
@@ -1089,7 +1096,7 @@ Questo modulo crea un processo di caricamento e carica un set di file di dati.
   </tr> 
   <tr> 
    <td role="rowheader">Nessun trigger</td> 
-   <td>Selezionare Sì per ignorare i trigger di record o documenti.</td> 
+   <td>Select Sì per ignorare i trigger di record o documenti.</td> 
   </tr> 
  </tbody> 
 </table>
@@ -1116,7 +1123,7 @@ Questo modulo di azione recupera un registro dei risultati del processo di caric
   </tr> 
   <tr> 
    <td role="rowheader">Tipo</td> 
-   <td> <p>Specificare se si desidera recuperare i processi riusciti o non riusciti.</p> </td> 
+   <td> <p>Select indica se desideri recuperare i processi riusciti o non riusciti.</p> </td> 
   </tr> 
  </tbody> 
 </table>
@@ -1137,7 +1144,7 @@ Questo modulo restituisce un elenco di file e cartelle per il percorso specifica
   </tr> 
   <tr> 
    <td role="rowheader">Scegli la home directory</td> 
-   <td>Selezionare la home directory da cui si desidera elencare gli elementi.</td> 
+   <td>Select la home directory da cui si desidera elencare gli elementi.</td> 
   </tr> 
   <tr> 
    <td role="rowheader">Ordine</td> 
@@ -1145,7 +1152,7 @@ Questo modulo restituisce un elenco di file e cartelle per il percorso specifica
   </tr> 
   <tr> 
    <td role="rowheader">Nessun trigger</td> 
-   <td>Selezionare Sì per ignorare i trigger di record o documenti.</td> 
+   <td>Select Sì per ignorare i trigger di record o documenti.</td> 
   </tr> 
  </tbody> 
 </table>
@@ -1187,7 +1194,7 @@ Questo modulo di azione effettua una chiamata personalizzata all’API Veeva Vau
   </tr> 
   <tr> 
    <td role="rowheader">Tipo di corpo</td> 
-   <td> <p>Seleziona il tipo di corpo da inviare con la richiesta:</p>
+   <td> <p>Select il tipo di corpo che desideri inviare con la richiesta:</p>
      <ul>
        <li><code>urlencoded</code></li>
        <li><code>multipart_form_data</code></li>
@@ -1260,7 +1267,7 @@ Questo modulo effettua una query utilizzando Vault Query Language (VQL).
   </tr> 
   <tr> 
    <td role="rowheader"> <p>Tipo</p> </td> 
-   <td> <p>Specificare se si desidera creare modelli o documenti</p> </td> 
+   <td> <p>Select per la creazione di modelli o documenti</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">  <p>Dati dei file</p> </td> 
@@ -1283,7 +1290,7 @@ Questo modulo restituisce i dati dagli audit trail.
   </tr> 
   <tr> 
    <td role="rowheader"> <p>Tipo di controllo</p> </td> 
-   <td> <p>Seleziona il tipo di controllo per il quale desideri recuperare i dati.</p> </td> 
+   <td> <p>Select il tipo di controllo per il quale desideri recuperare i dati.</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader"> <p>Data di inizio</p> </td> 
@@ -1295,7 +1302,7 @@ Questo modulo restituisce i dati dagli audit trail.
   </tr> 
   <tr> 
    <td role="rowheader"> <p>URL risultato </p> </td> 
-   <td> <p>Seleziona CSV se desideri ottenere l’URL per scaricare un CSV del risultato.</p> </td> 
+   <td> <p>File CSV di Select se desideri ottenere l’URL per scaricare un file CSV del risultato.</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">Numero massimo di risultati restituiti</td> 

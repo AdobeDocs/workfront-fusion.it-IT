@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: cc160f0e8c2465b4f102b6d1755088335b2a9fe5
+source-git-commit: 4b14a6cb125a94f7ba571202caf3004cd28b32f0
 workflow-type: tm+mt
-source-wordcount: '1869'
+source-wordcount: '1882'
 ht-degree: 6%
 ---
 # Aggiungere un modulo router e configurare i percorsi
@@ -65,7 +65,7 @@ Per ulteriori dettagli sulle informazioni contenute in questa tabella, consulta 
 ### Aggiungere un modulo router a uno scenario nella nuova esperienza (scelta consigliata)
 
 1. Fai clic sulla scheda **[!UICONTROL Scenari]** nel pannello a sinistra.
-1. Selezionare lo scenario in cui aggiungere un router.
+1. Select lo scenario in cui aggiungere un router.
 1. Fai clic in un punto qualsiasi dello scenario per accedere all’editor scenario.
 1. Passa il puntatore del mouse sul bordo destro del modulo dopo il quale desideri aggiungere il router, quindi fai clic su **[!UICONTROL Aggiungi un altro modulo]** quando viene visualizzato. Nell&#39;elenco visualizzato selezionare la categoria **[!UICONTROL Incorporata]**, quindi selezionare **[!UICONTROL Controllo flusso]** > **[!UICONTROL Router]**.
 
@@ -99,7 +99,7 @@ Per ulteriori dettagli sulle informazioni contenute in questa tabella, consulta 
 ### Aggiungere un modulo router a uno scenario nell’esperienza classica
 
 1. Fai clic sulla scheda **[!UICONTROL Scenari]** nel pannello a sinistra.
-1. Selezionare lo scenario in cui aggiungere un router.
+1. Select lo scenario in cui aggiungere un router.
 1. Fai clic in un punto qualsiasi dello scenario per accedere all’editor scenario.
 1. Nell&#39;editor scenario fare clic sull&#39;handle destro del modulo dopo il quale si desidera aggiungere il router, quindi selezionare **[!UICONTROL Controllo flusso]** > **Router** nell&#39;elenco dei moduli visualizzati.
 
@@ -148,7 +148,7 @@ I router con filtri visualizzano l&#39;icona del filtro ![Icona del filtro](asse
 ### Aggiungere un filtro a un percorso nella nuova esperienza (scelta consigliata)
 
 1. Fai clic sulla scheda **[!UICONTROL Scenari]** nel pannello a sinistra.
-1. Seleziona lo scenario in cui desideri aggiungere un filtro.
+1. Select lo scenario in cui desideri aggiungere un filtro.
 1. Fai clic in un punto qualsiasi dello scenario per accedere all’editor scenario.
 1. Fare clic con il pulsante sinistro del mouse sul percorso in cui si desidera impostare un filtro. Percorso tra il modulo router e il primo modulo della route.
 
@@ -169,10 +169,10 @@ I router con filtri visualizzano l&#39;icona del filtro ![Icona del filtro](asse
 ### Aggiungere un filtro a un percorso nell’esperienza classica
 
 1. Fai clic sulla scheda **[!UICONTROL Scenari]** nel pannello a sinistra.
-1. Seleziona lo scenario in cui desideri aggiungere un filtro.
+1. Select lo scenario in cui desideri aggiungere un filtro.
 1. Fai clic in un punto qualsiasi dello scenario per accedere all’editor scenario.
 1. Fare clic sull&#39;icona chiave inglese ![Chiave inglese](assets/wrench-icon.png) nel percorso in cui si desidera impostare un filtro. Percorso tra il modulo router e il primo modulo della route.
-1. Seleziona **Configura un filtro.**
+1. Select **Configura un filtro.**
 1. Nel campo etichetta del pannello visualizzato, aggiungi un’etichetta. Questa etichetta viene visualizzata nello scenario.
 1. Configurare le condizioni del filtro.
 
@@ -197,7 +197,7 @@ Puoi abilitare una route di fallback nel pannello dei filtri.
 ### Configurare una route di fallback nella nuova esperienza (scelta consigliata)
 
 1. Fai clic sulla scheda **[!UICONTROL Scenari]** nel pannello a sinistra.
-1. Selezionare lo scenario in cui si desidera aggiungere una route di fallback.
+1. Select lo scenario in cui si desidera aggiungere una route di fallback.
 1. Fai clic in un punto qualsiasi dello scenario per accedere all’editor scenario.
 1. Fare clic con il pulsante sinistro del mouse sul percorso in cui si desidera impostare un filtro. Percorso tra il modulo router e il primo modulo della route.
 
@@ -215,10 +215,10 @@ L&#39;etichetta della route di fallback visualizza **Fallback** in verde.
 ### Configurare una route di fallback nell’esperienza classica
 
 1. Fai clic sulla scheda **[!UICONTROL Scenari]** nel pannello a sinistra.
-1. Selezionare lo scenario in cui si desidera aggiungere una route di fallback.
+1. Select lo scenario in cui si desidera aggiungere una route di fallback.
 1. Fai clic in un punto qualsiasi dello scenario per accedere all’editor scenario.
 1. Fare clic sull&#39;icona chiave inglese ![Chiave inglese](assets/wrench-icon.png) nel percorso in cui si desidera impostare un filtro. Percorso tra il modulo router e il primo modulo della route.
-1. Seleziona **Configura un filtro.**
+1. Select **Configura un filtro.**
 1. Nel campo etichetta del pannello visualizzato, aggiungi un’etichetta. Questa etichetta viene visualizzata nello scenario.
 1. Abilitare la casella di controllo della route di fallback.
 
@@ -247,7 +247,7 @@ Il router piegato mostra il numero di route e moduli nascosti, inclusa la gravit
 
 Piegando un router non si rimuove o si disattiva nulla. La cronologia di ricerca, convalida, Live Trail ed esecuzione espande automaticamente un router piegato quando deve mostrare un modulo al suo interno.
 
-Lo stato piegato viene salvato con lo scenario e funziona con Annulla e Ripristina. Quando rivedi l’esecuzione di uno scenario, viene sempre visualizzato lo scenario completo.
+Lo stato piegato viene salvato solo per te, pertanto non modifica lo scenario per altri utenti. Per ulteriori informazioni, vedere [Layout personale di uno scenario](/help/workfront-fusion/get-started-with-fusion/navigate-fusion/scenario-editor.md#your-own-layout-of-a-scenario).<!-- BECKY CHECK ME: The previous text said the folded state is saved with the scenario and works with undo and redo. The new handoff says folding is now saved only for the user and undo/redo do not apply to layout changes. Confirm the undo/redo part for folding. --> Quando rivedi l’esecuzione di uno scenario, viene sempre visualizzato lo scenario completo.
 
 ## Esempio: `if/else` caso d&#39;uso
 
