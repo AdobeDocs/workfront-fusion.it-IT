@@ -25,10 +25,10 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: d3bb4ef202fd92ab7663ad5c2816c70e8bab6685
+source-git-commit: 7252a103ae60c7f21453caa069fd3fdb6013f8c1
 workflow-type: tm+mt
-source-wordcount: '7773'
-ht-degree: 89%
+source-wordcount: '7943'
+ht-degree: 87%
 ---
 # Moduli Adobe Workfront
 
@@ -82,15 +82,16 @@ Per ulteriori dettagli sulle informazioni contenute in questa tabella, consulta 
 
 +++
 
-## Connettere Workfront a Workfront Fusion
+## Creare e gestire le connessioni Workfront {#connect-workfront-to-workfront-fusion}
 
-Puoi creare una connessione al tuo account Workfront direttamente dall’interno di un modulo Workfront Fusion.
+Puoi creare una connessione al tuo account Workfront direttamente dall’interno di un modulo Workfront Fusion. Puoi modificare la connessione dopo averla creata.
 
 Accedi con il tuo account Adobe (accesso di Adobe IMS o Experience Cloud) alle nuove connessioni e alle connessioni nuovamente autorizzate. Non utilizzano un’applicazione Workfront OAuth2.
 
 * [Connettiti a Workfront con il tuo account Adobe](#connect-to-workfront-using-your-adobe-account)
 * [Riautorizzare una connessione esistente](#reauthorize-an-existing-connection)
 * [Connettersi a Workfront utilizzando una connessione da server a server](#connect-to-workfront-using-a-server-to-server-connection)
+* [Modificare una connessione Workfront](#edit-a-workfront-connection)
 
 ### Connettiti a Workfront con il tuo account Adobe
 
@@ -211,6 +212,20 @@ Per autorizzare nuovamente una connessione, vedere [Gestire le connessioni](/hel
 >
 >* Le connessioni OAuth 2.0 all’API Workfront non sono più basate sulle chiavi API.
 >* Per creare una connessione a un ambiente sandbox di Workfront, è necessario creare un’applicazione OAuth2 in tale ambiente e quindi utilizzare l’ID client e il Segreto client generati da tale applicazione nella connessione.
+
+### Modificare una connessione Workfront
+
+È possibile modificare le impostazioni di una connessione Workfront esistente senza creare una nuova connessione. Gli scenari continuano a utilizzare la stessa connessione.
+
+| Tipo di connessione | Campi modificabili | Modalità di controllo dei nuovi valori |
+| --- | --- | --- |
+| Autenticazione Adobe Workfront | Nome istanza, corsia istanza. Avanzate: ID client, Segreto client, Ambiti, Prefisso host, Corsia IMS | Apre una finestra di accesso, in cui è possibile accedere ad Adobe con le nuove impostazioni. |
+| Adobe Workfront Server-to-Server | Nome dell’istanza, corsia dell’istanza, ID client, segreto client, ambiti. Avanzate: prefisso host, corsia IMS | Richiede un nuovo token da Adobe IMS con i nuovi valori. Non viene visualizzata alcuna finestra di accesso. |
+| Autenticazione token di promessa (oauth) | ID client, Segreto client | Scambia un nuovo token con i nuovi valori. Non viene visualizzata alcuna finestra di accesso. |
+
+La modifica di una connessione Adobe Workfront si applica anche a ogni scenario di Workfront Planning che la utilizza.
+
+Per i passaggi per modificare una connessione, vedere [Modificare una connessione](/help/workfront-fusion/create-scenarios/connect-to-apps/manage-connections.md#edit-a-connection) nell&#39;articolo Gestire le connessioni.
 
 ## Moduli Workfront e relativi campi
 
