@@ -16,10 +16,10 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: 7252a103ae60c7f21453caa069fd3fdb6013f8c1
 workflow-type: tm+mt
-source-wordcount: '6779'
-ht-degree: 33%
+source-wordcount: '6923'
+ht-degree: 32%
 ---
 
 # Moduli Adobe Workfront - Pianificazione
@@ -82,14 +82,15 @@ Il connettore Adobe Workfront Planning utilizza quanto segue:
  </tbody> 
  </table>
 
-## Connessione di Workfront Planning a Workfront Fusion
+## Creazione e gestione di connessioni Workfront Planning {#connect-workfront-planning-to-workfront-fusion}
 
 Il connettore Workfront Planning utilizza OAuth 2.0 per connettersi a Workfront Planning.
 
-È possibile creare una connessione all&#39;account Workfront Planning direttamente da un modulo Workfront Planning Fusion.
+È possibile creare una connessione all&#39;account Workfront Planning direttamente da un modulo Workfront Planning Fusion. Puoi modificare la connessione dopo averla creata.
 
 * [Connessione a Workfront Planning tramite ID client e segreto client](#connect-to-workfront-planning-using-client-id-and-client-secret)
 * [Connettersi a Workfront Planning utilizzando una connessione server-to-server](#connect-to-workfront--planning-using-a-server-to-server-connection)
+* [Modificare una connessione Workfront Planning](#edit-a-workfront-planning-connection)
 
 ### Connessione a Workfront Planning tramite ID client e segreto client
 
@@ -105,7 +106,7 @@ Il connettore Workfront Planning utilizza OAuth 2.0 per connettersi a Workfront 
       <tr>
         <td role="rowheader">[!UICONTROL Connection type] (Tipo di connessione)</td>
         <td>
-          <p>Seleziona la connessione <b>Adobe Workfront auth</b>.</p>
+          <p>Connessione Select <b>Adobe Workfront auth</b>.</p>
         </td>
       </tr>
       <tr>
@@ -205,6 +206,19 @@ Il connettore Workfront Planning utilizza OAuth 2.0 per connettersi a Workfront 
 >* Le connessioni OAuth 2.0 all’API Workfront non sono più basate sulle chiavi API.
 >* Per creare una connessione a un ambiente sandbox di Workfront, è necessario creare un’applicazione OAuth2 in tale ambiente e quindi utilizzare l’ID client e il Segreto client generati da tale applicazione nella connessione.
 
+### Modificare una connessione Workfront Planning
+
+Workfront Planning utilizza le connessioni Adobe Workfront, pertanto la modifica di una connessione Adobe Workfront si applica anche a ogni scenario di Workfront Planning che la utilizza. Gli scenari continuano a utilizzare la stessa connessione.
+
+<!-- BECKY CHECK ME: The wiki says Workfront Planning uses the Adobe Workfront connections (Adobe Workfront auth and Server-to-Server), and does not list the Planning 'Client ID and Client secret' connection type. Confirm that Planning connections can be edited and which types. -->
+
+| Tipo di connessione | Campi modificabili | Modalità di controllo dei nuovi valori |
+| --- | --- | --- |
+| Autenticazione Adobe Workfront | Nome istanza, corsia istanza. Avanzate: ID client, Segreto client, Ambiti, Prefisso host, Corsia IMS | Apre una finestra di accesso, in cui è possibile accedere ad Adobe con le nuove impostazioni. |
+| Adobe Workfront Server-to-Server | Nome dell’istanza, corsia dell’istanza, ID client, segreto client, ambiti. Avanzate: prefisso host, corsia IMS | Richiede un nuovo token da Adobe IMS con i nuovi valori. Non viene visualizzata alcuna finestra di accesso. |
+
+Per i passaggi per modificare una connessione, vedere [Modificare una connessione](/help/workfront-fusion/create-scenarios/connect-to-apps/manage-connections.md#edit-a-connection) nell&#39;articolo Gestire le connessioni.
+
 ## Moduli di [!DNL Adobe Workfront Planning] versione 2 e relativi campi
 
 >[!IMPORTANT]
@@ -260,7 +274,7 @@ Questo modulo di azione crea una nuova area di lavoro in Planning.
       <td role="rowheader">
         <p>Colore</p>
       </td>
-      <td>Selezionare il colore da utilizzare per rappresentare il nuovo tipo di record</td> 
+      <td>Select il colore che si desidera utilizzare per rappresentare il nuovo tipo di record</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -356,7 +370,7 @@ Questo modulo di azione aggiorna una nuova area di lavoro in Planning.
       <td role="rowheader">
         <p>[!UICONTROL Area di lavoro]</p>
       </td>
-      <td>Seleziona l’area di lavoro da aggiornare.</td> 
+      <td>Select l’area di lavoro da aggiornare.</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -374,7 +388,7 @@ Questo modulo di azione aggiorna una nuova area di lavoro in Planning.
       <td role="rowheader">
         <p>Colore</p>
       </td>
-      <td>Selezionare il colore da utilizzare per rappresentare il nuovo tipo di record</td> 
+      <td>Select il colore che si desidera utilizzare per rappresentare il nuovo tipo di record</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -398,7 +412,7 @@ Questo modulo di azione aggiorna una nuova area di lavoro in Planning.
       <td role="rowheader">
         <p>Sezioni tipo di record &gt; Sovrascrivi</p>
       </td>
-      <td>Seleziona se sostituire le sezioni esistenti con quelle del modulo. In caso contrario, le sezioni del modulo vengono aggiunte all’elenco di sezioni esistente.</td> 
+      <td>Select se sostituire le sezioni esistenti con quelle del modulo. In caso contrario, le sezioni del modulo vengono aggiunte all’elenco di sezioni esistente.</td> 
     </tr>
   </tbody>
 </table>
@@ -430,7 +444,7 @@ Questo modulo di azione crea un nuovo tipo di record nell&#39;area di lavoro sel
       <td role="rowheader">
         <p>[!UICONTROL Area di lavoro]</p>
       </td>
-      <td>Selezionare l'area di lavoro in cui creare un tipo di record.</td> 
+      <td>Select il workspace in cui si desidera creare un tipo di record.</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -454,7 +468,7 @@ Questo modulo di azione crea un nuovo tipo di record nell&#39;area di lavoro sel
       <td role="rowheader">
         <p>Colore</p>
       </td>
-      <td>Selezionare il colore da utilizzare per rappresentare il nuovo tipo di record</td> 
+      <td>Select il colore che si desidera utilizzare per rappresentare il nuovo tipo di record</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -502,7 +516,7 @@ Questo modulo recupera un elenco di tipi di record in un account Adobe Workfront
       <td role="rowheader">
         <p>[!UICONTROL Area di lavoro]</p>
       </td>
-      <td>Seleziona un’area di lavoro. Il modulo restituirà i tipi di record globali disponibili per l'aggiunta a questa area di lavoro.</td> 
+      <td>Select come area di lavoro. Il modulo restituirà i tipi di record globali disponibili per l'aggiunta a questa area di lavoro.</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -550,7 +564,7 @@ Questo modulo recupera un elenco di tipi di record disponibili in una determinat
       <td role="rowheader">
         <p>[!UICONTROL Area di lavoro]</p>
       </td>
-      <td>Selezionare l'area di lavoro per la quale si desidera recuperare i tipi di record.</td> 
+      <td>Select l'area di lavoro per la quale si desidera recuperare i tipi di record.</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -598,13 +612,13 @@ Questo modulo aggiorna un tipo di record.
       <td role="rowheader">
         <p>[!UICONTROL Area di lavoro]</p>
       </td>
-      <td>Selezionare l'area di lavoro in cui si desidera aggiornare un tipo di record.</td> 
+      <td>Select l'area di lavoro in cui si desidera aggiornare un tipo di record.</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL Tipo di record]</p>
       </td>
-      <td>Selezionare l'area di lavoro in cui si desidera aggiornare un tipo di record.</td> 
+      <td>Select l'area di lavoro in cui si desidera aggiornare un tipo di record.</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -634,7 +648,7 @@ Questo modulo aggiorna un tipo di record.
       <td role="rowheader">
         <p>Colore</p>
       </td>
-      <td>Selezionare il colore da utilizzare per rappresentare il nuovo tipo di record</td> 
+      <td>Select il colore che si desidera utilizzare per rappresentare il nuovo tipo di record</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -646,7 +660,7 @@ Questo modulo aggiorna un tipo di record.
       <td role="rowheader">
         <p>Collegabile con Workspace ID &gt; Sovrascrivi</p>
       </td>
-      <td>Seleziona se sostituire le aree di lavoro esistenti con quelle del modulo. In caso contrario, le aree di lavoro del modulo vengono aggiunte all’elenco esistente delle aree di lavoro.</td> 
+      <td>Select se sostituire le aree di lavoro esistenti con quelle del modulo. In caso contrario, le aree di lavoro del modulo vengono aggiunte all’elenco esistente delle aree di lavoro.</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -658,7 +672,7 @@ Questo modulo aggiorna un tipo di record.
       <td role="rowheader">
         <p>Autorizzato a creare il tipo di record dinamico &gt; Sovrascrivi</p>
       </td>
-      <td>Seleziona se sostituire gli oggetti esistenti con quelli del modulo. In caso negativo, i soggetti del modulo vengono aggiunti all’elenco esistente dei soggetti.</td> 
+      <td>Select se sostituire i soggetti esistenti con quelli del modulo. In caso negativo, i soggetti del modulo vengono aggiunti all’elenco esistente dei soggetti.</td> 
     </tr>
   </tbody>
 </table>
@@ -694,7 +708,7 @@ Questa azione consente di creare un singolo record in Workfront Planning. Questa
       <td role="rowheader">
         <p>[!UICONTROL Area di lavoro]</p>
       </td>
-      <td>Selezionare l'area di lavoro in cui si desidera creare un record.</td> 
+      <td>Select l'area di lavoro in cui si desidera creare un record.</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -704,9 +718,9 @@ Questa azione consente di creare un singolo record in Workfront Planning. Questa
     </tr>
     <tr>
       <td role="rowheader">
-        <p>Seleziona i campi da mappare</p>
+        <p>Campi Select da mappare</p>
       </td>
-      <td>Seleziona i campi per i quali vuoi fornire valori durante la creazione del modulo.</td> 
+      <td>Select i campi per i quali desideri fornire valori durante la creazione del modulo.</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -735,7 +749,7 @@ Questa azione consente di creare un singolo record in Workfront Planning.
       <td role="rowheader">
         <p>[!UICONTROL Area di lavoro]</p>
       </td>
-      <td>Selezionare l'area di lavoro in cui si desidera creare un record.</td> 
+      <td>Select l'area di lavoro in cui si desidera creare un record.</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -810,13 +824,13 @@ Questo modulo recupera un elenco di tutti i record del tipo di record specificat
       <td role="rowheader">
         <p>[!UICONTROL Area di lavoro]</p>
       </td>
-      <td>Selezionare l'area di lavoro contenente i record da recuperare.</td> 
+      <td>Select l'area di lavoro contenente i record che si desidera recuperare.</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL Tipo di record]</p>
       </td>
-      <td>Selezionare il tipo di record che si desidera restituire.</td> 
+      <td>Select il tipo di record che si desidera restituire.</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -843,25 +857,25 @@ Questo modulo riordina uno o più record all&#39;interno di un tipo di record sp
       <td role="rowheader">
         <p>[!UICONTROL Area di lavoro]</p>
       </td>
-      <td>Selezionare l'area di lavoro contenente i record che si desidera spostare.</td> 
+      <td>Select l'area di lavoro contenente i record che si desidera spostare.</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL Tipo di record]</p>
       </td>
-      <td>Selezionare il tipo di record che si desidera spostare.</td> 
+      <td>Select il tipo di record da spostare.</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL Area di lavoro]</p>
       </td>
-      <td>Selezionare l'area di lavoro contenente i record che si desidera spostare.</td> 
+      <td>Select l'area di lavoro contenente i record che si desidera spostare.</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL Area di lavoro]</p>
       </td>
-      <td>Selezionare l'area di lavoro contenente i record che si desidera spostare.</td> 
+      <td>Select l'area di lavoro contenente i record che si desidera spostare.</td> 
     </tr>
   </tbody>
 </table>
@@ -882,19 +896,19 @@ Restituire i record in base ai criteri specificati.Questa versione del modulo co
       <td role="rowheader">
         <p>[!UICONTROL Area di lavoro]</p>
       </td>
-      <td>Selezionare l'area di lavoro contenente i record da recuperare.</td> 
+      <td>Select l'area di lavoro contenente i record che si desidera recuperare.</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL Tipo di record]</p>
       </td>
-      <td>Selezionare il tipo di record contenente i record che si desidera recuperare.</td> 
+      <td>Select il tipo di record contenente i record che si desidera recuperare.</td> 
     </tr>
     <tr>
       <td role="rowheader">
-        <p>Seleziona i campi da mappare</p>
+        <p>Campi Select da mappare</p>
       </td>
-      <td>Selezionare i campi in cui si desidera aggiornare i valori.</td> 
+      <td>Select i campi in cui desideri aggiornare i valori.</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -923,13 +937,13 @@ Restituire i record in base ai criteri specificati
       <td role="rowheader">
         <p>[!UICONTROL Area di lavoro]</p>
       </td>
-      <td>Selezionare l'area di lavoro contenente i record da recuperare.</td> 
+      <td>Select l'area di lavoro contenente i record che si desidera recuperare.</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL Tipo di record]</p>
       </td>
-      <td>Selezionare il tipo di record contenente i record che si desidera recuperare.</td> 
+      <td>Select il tipo di record contenente i record che si desidera recuperare.</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -957,13 +971,13 @@ Questo modulo aggiorna il record specificato. Questa versione del modulo consent
       <td role="rowheader">
         <p>[!UICONTROL Area di lavoro]</p>
       </td>
-      <td>Selezionare l'area di lavoro contenente il record che si desidera aggiornare.</td> 
+      <td>Select l'area di lavoro contenente il record che si desidera aggiornare.</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL ID tipo di record]</p>
       </td>
-      <td>Selezionare il tipo di record da aggiornare.</td> 
+      <td>Select il tipo di record da aggiornare.</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -973,9 +987,9 @@ Questo modulo aggiorna il record specificato. Questa versione del modulo consent
     </tr>
     <tr>
       <td role="rowheader">
-        <p>Seleziona i campi da mappare</p>
+        <p>Campi Select da mappare</p>
       </td>
-      <td>Selezionare i campi in cui si desidera aggiornare i valori.</td> 
+      <td>Select i campi in cui desideri aggiornare i valori.</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1006,13 +1020,13 @@ Questo modulo aggiorna il record specificato.
       <td role="rowheader">
         <p>[!UICONTROL Area di lavoro]</p>
       </td>
-      <td>Selezionare l'area di lavoro contenente il record che si desidera aggiornare.</td> 
+      <td>Select l'area di lavoro contenente il record che si desidera aggiornare.</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL ID tipo di record]</p>
       </td>
-      <td>Selezionare il tipo di record da aggiornare.</td> 
+      <td>Select il tipo di record da aggiornare.</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1053,13 +1067,13 @@ Questo modulo di azione crea un nuovo campo sul tipo di record specificato.
       <td role="rowheader">
         <p>[!UICONTROL Area di lavoro]</p>
       </td>
-      <td>Seleziona l’area di lavoro in cui desideri creare un campo.</td> 
+      <td>Select l’area di lavoro in cui desideri creare un campo.</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL Tipo di record]</p>
       </td>
-      <td>Selezionare il tipo di record per il quale si desidera creare un campo.</td> 
+      <td>Select il tipo di record per il quale si desidera creare un campo.</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1077,7 +1091,7 @@ Questo modulo di azione crea un nuovo campo sul tipo di record specificato.
       <td role="rowheader">
         <p>Tipo di campo</p>
       </td>
-      <td>Selezionare il tipo di dati per il campo.</td> 
+      <td>Select il tipo di dati per il campo.</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1146,13 +1160,13 @@ Questo modulo recupera un elenco di campi per un tipo di record specifico.
       <td role="rowheader">
         <p>[!UICONTROL Area di lavoro]</p>
       </td>
-      <td>Seleziona l’area di lavoro contenente i campi che desideri restituire.</td> 
+      <td>Select l’area di lavoro contenente i campi che desideri restituire.</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL Tipo di record]</p>
       </td>
-      <td>Selezionare il tipo di record per il quale si desidera restituire i campi.</td> 
+      <td>Select il tipo di record per il quale si desidera restituire i campi.</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1179,13 +1193,13 @@ Questo modulo aggiorna parzialmente un campo in base al relativo ID.
       <td role="rowheader">
         <p>[!UICONTROL Tipo di risorsa]</p>
       </td>
-      <td>Seleziona il tipo di risorsa contenente il campo da aggiornare.</td> 
+      <td>Select il tipo di risorsa contenente il campo da aggiornare.</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL ID campo]</p>
       </td>
-      <td>Seleziona il campo da aggiornare.</td> 
+      <td>Select il campo da aggiornare.</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1233,13 +1247,13 @@ Questo modulo di azione crea una nuova visualizzazione per il tipo di record sel
       <td role="rowheader">
         <p>[!UICONTROL Area di lavoro]</p>
       </td>
-      <td>Selezionare l'area di lavoro in cui si desidera creare una visualizzazione.</td> 
+      <td>Select l'area di lavoro in cui si desidera creare una visualizzazione.</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL Tipo di record]</p>
       </td>
-      <td>Selezionare il tipo di record per il quale si desidera creare una visualizzazione.</td> 
+      <td>Select il tipo di record per il quale si desidera creare una visualizzazione.</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1251,7 +1265,7 @@ Questo modulo di azione crea una nuova visualizzazione per il tipo di record sel
       <td role="rowheader">
         <p>Tipo vista</p>
       </td>
-      <td>Seleziona se la nuova vista è una vista tabella, timeline o calendario.</td> 
+      <td>Select indica se la nuova vista è una vista tabella, timeline o calendario.</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1326,13 +1340,13 @@ Questo modulo recupera un elenco di visualizzazioni per il tipo di record specif
       <td role="rowheader">
         <p>[!UICONTROL Area di lavoro]</p>
       </td>
-      <td>Selezionate l'area di lavoro contenente le viste da recuperare.</td> 
+      <td>Select l'area di lavoro contenente le visualizzazioni che si desidera recuperare.</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL Tipo di record]</p>
       </td>
-      <td>Selezionare il tipo di record contenente le visualizzazioni da recuperare.</td> 
+      <td>Select il tipo di record contenente le visualizzazioni che si desidera recuperare.</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1359,19 +1373,19 @@ Questo modulo di azione aggiorna la vista specificata.
       <td role="rowheader">
         <p>[!UICONTROL Area di lavoro]</p>
       </td>
-      <td>Selezionare l'area di lavoro in cui si desidera aggiornare una visualizzazione.</td> 
+      <td>Select l'area di lavoro in cui si desidera aggiornare una visualizzazione.</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL Tipo di record]</p>
       </td>
-      <td>Selezionare il tipo di record per il quale si desidera aggiornare una visualizzazione.</td> 
+      <td>Select il tipo di record per il quale si desidera aggiornare una visualizzazione.</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>ID Vista</p>
       </td>
-      <td>Selezionare la visualizzazione da aggiornare.</td> 
+      <td>Select la visualizzazione da aggiornare.</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1441,7 +1455,7 @@ Questo modulo elenca tutti gli utenti, i gruppi e i team che hanno una relazione
       <td role="rowheader">
         <p>[!UICONTROL Tipo di risorsa]</p>
       </td>
-      <td>Selezionare il tipo di risorsa per cui si desidera recuperare le informazioni.</td> 
+      <td>Select il tipo di risorsa per cui desideri recuperare le informazioni.</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1468,7 +1482,7 @@ Questo modulo restituisce le autorizzazioni di visualizzazione, modifica, elimin
       <td role="rowheader">
         <p>[!UICONTROL Tipo di risorsa]</p>
       </td>
-      <td>Seleziona il tipo di risorsa per il quale desideri recuperare le autorizzazioni.</td> 
+      <td>Select il tipo di risorsa per cui desideri recuperare le autorizzazioni.</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1495,7 +1509,7 @@ Questo modulo restituisce tutte le richieste di accesso in sospeso per la risors
       <td role="rowheader">
         <p>[!UICONTROL Tipo di risorsa]</p>
       </td>
-      <td>Selezionare il tipo di risorsa per cui si desidera recuperare le informazioni.</td> 
+      <td>Select il tipo di risorsa per cui desideri recuperare le informazioni.</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1522,7 +1536,7 @@ Questo modulo crea o aggiorna una richiesta di accesso per l’utente corrente s
       <td role="rowheader">
         <p>[!UICONTROL Tipo di risorsa]</p>
       </td>
-      <td>Seleziona il tipo di risorsa per cui desideri creare o aggiornare una richiesta di accesso.</td> 
+      <td>Select il tipo di risorsa per cui desideri creare o aggiornare una richiesta di accesso.</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1631,7 +1645,7 @@ Questo modulo di attivazione avvia uno scenario quando un record, un tipo di rec
   <tbody>
     <tr>
       <td role="rowheader">[!UICONTROL Webhook]</td>
-      <td>Selezionare il webhook che si desidera utilizzare o fare clic su Aggiungi per crearne uno nuovo.</td>
+      <td>Select il webhook che si desidera utilizzare oppure fare clic su Aggiungi per crearne uno nuovo.</td>
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL Connessione]</td>
@@ -1639,15 +1653,15 @@ Questo modulo di attivazione avvia uno scenario quando un record, un tipo di rec
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL Tipo di oggetto]</td>
-      <td>Specificare se si desidera controllare record, tipi di record o aree di lavoro.</td>
+      <td>Select consente di controllare i record, i tipi di record o le aree di lavoro.</td>
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL Oggetti da controllare]</td>
-      <td>Specificare se si desidera controllare i nuovi record, i record aggiornati, i record nuovi e aggiornati o i record eliminati.</td>
+      <td>Select indica se si desidera controllare nuovi record, record aggiornati, record nuovi e aggiornati oppure record eliminati.</td>
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL Tipo di configurazione]</td>
-      <td>Seleziona se desideri una configurazione semplice o avanzata. <p>Per ulteriori informazioni sulla configurazione avanzata, vedere <a href="#example-of-advanced-logic-in-the-watch-events-module" class="MCXref xref" >Esempio di logica avanzata nel modulo Watch Events</a> in questo articolo.</td>
+      <td>Select, sia che si desideri una configurazione semplice che avanzata. <p>Per ulteriori informazioni sulla configurazione avanzata, vedere <a href="#example-of-advanced-logic-in-the-watch-events-module" class="MCXref xref" >Esempio di logica avanzata nel modulo Watch Events</a> in questo articolo.</td>
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL Stato]</td>
@@ -1667,7 +1681,7 @@ Questo modulo di attivazione avvia uno scenario quando un record, un tipo di rec
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL Oggetti da controllare]</td>
-      <td>Seleziona se desideri controllare le nuove. record aggiornati, nuovi e aggiornati o eliminati.</td>
+      <td>Select se desideri guardare le nuove. record aggiornati, nuovi e aggiornati o eliminati.</td>
     </tr>
     <tr>
       <td role="rowheader">
@@ -1740,7 +1754,7 @@ Questo modulo di attivazione avvia uno scenario quando un record, un tipo di rec
   <tbody>
     <tr>
       <td role="rowheader">[!UICONTROL Webhook]</td>
-      <td>Selezionare il webhook che si desidera utilizzare o fare clic su Aggiungi per crearne uno nuovo.</td>
+      <td>Select il webhook che si desidera utilizzare oppure fare clic su Aggiungi per crearne uno nuovo.</td>
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL Connessione]</td>
@@ -1748,7 +1762,7 @@ Questo modulo di attivazione avvia uno scenario quando un record, un tipo di rec
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL Tipo di oggetto]</td>
-      <td>Specificare se si desidera controllare record, tipi di record o aree di lavoro.</td>
+      <td>Select consente di controllare i record, i tipi di record o le aree di lavoro.</td>
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL Stato]</td>
@@ -1768,7 +1782,7 @@ Questo modulo di attivazione avvia uno scenario quando un record, un tipo di rec
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL Oggetti da controllare]</td>
-      <td>Seleziona se desideri controllare le nuove. record aggiornati, nuovi e aggiornati o eliminati.</td>
+      <td>Select se desideri guardare le nuove. record aggiornati, nuovi e aggiornati o eliminati.</td>
     </tr>
     <tr>
       <td role="rowheader">
@@ -1885,7 +1899,7 @@ Questo modulo di azione recupera un elenco di record in base ai criteri specific
       <td role="rowheader">
         <p>[!UICONTROL Tipo di record]</p>
       </td>
-      <td>Selezionare il tipo di record che si desidera cercare.</td> 
+      <td>Select il tipo di record che si desidera cercare.</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1897,7 +1911,7 @@ Questo modulo di azione recupera un elenco di record in base ai criteri specific
       <td role="rowheader">
         <p>Condizione [!UICONTROL per filtri]</p>
       </td>
-      <td>Seleziona la condizione per i filtri:<ul><li><b>E</b><p>Il modulo restituisce record che soddisfano <b>tutti</b> i valori di campo selezionati.</p></li><li><b>O</b><p>Il modulo restituisce record che soddisfano <b>qualsiasi</b> dei valori di campo selezionati.</p></li></ul></td> 
+      <td>Select la condizione per i filtri:<ul><li><b>E</b><p>Il modulo restituisce record che soddisfano <b>tutti</b> i valori di campo selezionati.</p></li><li><b>O</b><p>Il modulo restituisce record che soddisfano <b>qualsiasi</b> dei valori di campo selezionati.</p></li></ul></td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1994,11 +2008,11 @@ Questo modulo di azione recupera tutti i record del tipo specificato.
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL Area di lavoro]</td>
-      <td>Selezionare o mappare l'area di lavoro contenente i record da recuperare.</td>
+      <td>Select o mappare l'area di lavoro contenente i record che si desidera recuperare.</td>
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL Tipo di record]</td>
-      <td>Selezionare il tipo di record da recuperare.</td>
+      <td>Select il tipo di record da recuperare.</td>
     </tr>
     <!--
     <tr>
@@ -2025,7 +2039,7 @@ Questo modulo di azione recupera un elenco di tipi di record in un account [!DNL
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL Area di lavoro]</td>
-      <td>Selezionare o mappare l'area di lavoro contenente i tipi di record che si desidera recuperare.</td>
+      <td>Select o mappare l'area di lavoro contenente i tipi di record che si desidera recuperare.</td>
     </tr>
   </tbody>
 </table>
