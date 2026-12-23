@@ -1,9 +1,9 @@
 ---
 name: fusion-doc-request
 description: Gestire una richiesta di documentazione di Fusion da #fusion-documentation Slack template - update the relevant Fusion docs article(s) in this repo, then create a matching task in the Product Documentation Workfront project with the feature description and a formatted release note filled in on the custom form. Use when the user shares a Slack documentation-request thread/message for a Fusion feature, or says something like "please update and create a task" for one.
-source-git-commit: e1f947788b59c7bc668bb5f751b8726ed2fd3177
+source-git-commit: fbb9fcd2a18859005b6fa6740f28da95647e2dc8
 workflow-type: tm+mt
-source-wordcount: '1927'
+source-wordcount: '1992'
 ht-degree: 0%
 ---
 
@@ -61,6 +61,7 @@ Trova gli articoli esistenti rilevanti in questo archivio (grep per i nomi dei m
     Seleziona esplicitamente e conferma che la nuova voce si trovi nello stesso elenco, allo stesso livello di nidificazione, in quanto gli articoli di pari livello più vicini in ciascun file - non presumere di aggiungerla a una copre l’altra.
 * Lascia non confermate le modifiche della documentazione nel ramo. Non eseguire mai `git commit` o `git add`, anche se viene richiesto all&#39;attività intermedia di &quot;completare&quot; l&#39;operazione. L&#39;utente esegue il commit dopo aver esaminato le modifiche.
 * Gli articoli esistenti in questo archivio utilizzano le terminazioni di riga CRLF. Durante la modifica di un elemento, conservate CRLF. Lo strumento `Edit` non può corrispondere al testo su più righe nei file CRLF, quindi apporta la modifica con uno script (ad esempio Python, lettura e scrittura di byte e conversione di `\n` in `\r\n`) e successivamente conferma con `git diff --ignore-cr-at-eol --stat` che cambiano solo le righe previste.
+* Scrivere ogni riga di tabella e descrizione di campo in modo che sia indipendente. I lettori potrebbero non leggere il resto dell&#39;articolo, quindi non utilizzare riferimenti come &quot;quella credenziale&quot;, &quot;la precedente&quot; o &quot;come descritto in precedenza&quot;. Ripetere l&#39;operazione, ad esempio &quot;le credenziali server-to-server di Adobe Developer Console&quot;, oppure puntarla con un collegamento, ad esempio &quot;Come descritto in [Nome sezione](link)&quot;.
 * Se l&#39;utente condivide una schermata dell&#39;interfaccia utente, ad esempio una finestra di dialogo di connessione, utilizzarla per confermare etichette e campi esatti e per risolvere i flag `BECKY CHECK ME` aperti. È solo materiale di riferimento e non va nell&#39;articolo.
 
 ## Passaggio 4: creare l&#39;attività Workfront
