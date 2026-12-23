@@ -11,10 +11,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: f9cdbcf936fc6b022f6513f47b9b377424731419
+source-git-commit: b0a524e2094c407d6696011564ca1cba77f871ad
 workflow-type: tm+mt
-source-wordcount: '323'
-ht-degree: 33%
+source-wordcount: '315'
+ht-degree: 34%
 ---
 # Visualizzare e gestire i team
 
@@ -72,8 +72,8 @@ Per ulteriori dettagli sulle informazioni contenute in questa tabella, consulta 
 
 ## Visualizzare e gestire i team dall’area Team
 
-1. Nel menu di navigazione a sinistra, fai clic su **Panoramica organizzazione** nell&#39;angolo superiore sinistro della schermata.
-1. Seleziona la scheda **Team**.
+1. Nel menu di navigazione a sinistra, fai clic su **Panoramica organizzazione**.
+1. Select la scheda **Team**.
 
    Viene visualizzato l’elenco Team.
 
