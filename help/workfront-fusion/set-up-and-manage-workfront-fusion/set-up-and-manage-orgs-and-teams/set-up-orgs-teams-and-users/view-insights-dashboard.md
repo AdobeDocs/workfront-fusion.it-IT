@@ -11,14 +11,18 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 1ad20e8fdb8f3c368426f57edb5bce7562e2ae8f
+source-git-commit: b0a524e2094c407d6696011564ca1cba77f871ad
 workflow-type: tm+mt
-source-wordcount: '1977'
+source-wordcount: '2127'
 ht-degree: 2%
 ---
 # Visualizzare la dashboard Approfondimenti per un’organizzazione
 
 Il dashboard Fusion Insights consente di vedere rapidamente quali scenari sono più in esecuzione, dove si verificano ritardi e con quale efficacia funzionano i pool di lavoro. Questo fornisce visibilità in tempo reale sui volumi di esecuzione, sulla profondità della coda, sull’utilizzo del pool e sulle prestazioni a livello di scenario.
+
+Insights è la pagina di destinazione predefinita per Workfront Fusion. Quando apri Workfront Fusion, accedi a Insights. Puoi comunque raggiungere ogni altra area dalla navigazione a sinistra.
+
+<!-- BECKY CHECK ME: The request says Insights is the landing page for all Fusion users. The Access requirements table below says you must be a Workfront Fusion administrator for your organization. Confirm what access requirements should say now, and confirm that the widgets and the Performance widget access rules in this article are unchanged for users who are not administrators. -->
 
 ## Requisiti di accesso
 
@@ -150,7 +154,7 @@ Puoi aprire il dashboard di Fusion Insights dal menu di navigazione a sinistra p
 
 1. In Fusion, fai clic su **Approfondimenti** nell&#39;area di navigazione a sinistra.
 
-   Viene visualizzata la dashboard.
+   Viene visualizzata la dashboard. Insights si apre automaticamente anche quando si apre Workfront Fusion.
 
 1. Per visualizzare i dati relativi a un determinato point in time, posizionare il cursore del mouse su un dashboard e posizionare il cursore sul point in time desiderato.
 
@@ -198,9 +202,21 @@ Puoi scegliere quali widget visualizzare nel dashboard Approfondimenti e in qual
 
    Un segnaposto tratteggiato e una barra a discesa indicano dove verrà posizionata la scheda.
 
-Le scelte vengono salvate per browser. I widget aggiunti nelle versioni successive vengono visualizzati automaticamente nel pannello.
+I widget aggiunti nelle versioni successive vengono visualizzati automaticamente nel pannello.
 
 Se rimuovi tutti i widget, nella pagina viene visualizzato il messaggio &quot;Nessun widget in questa pagina&quot;.
+
+### Modificare lo sfondo
+
+La parte superiore della dashboard Approfondimenti, che mostra &quot;Benvenuti in Adobe Workfront Fusion&quot; seguito dal tuo nome, può utilizzare uno degli otto sfondi sfumati.
+
+1. Nel menu di navigazione a sinistra, fai clic su **Informazioni** ![Icona Approfondimenti](assets/insights-icon.png).
+1. Fai clic su **[!UICONTROL Personalizza]** nell&#39;angolo superiore destro dello schermo.
+1. Nella sezione **[!UICONTROL Sfondo]** selezionare il riquadro dello sfondo desiderato.
+
+   Lo sfondo cambia immediatamente.
+
+Lo sfondo viene salvato nel tuo profilo, in modo che ti segua tra sessioni e dispositivi. Ogni utente imposta il proprio sfondo e la scelta non modifica lo sfondo visualizzato dagli altri utenti.
 
 ## Aggiorna la dashboard Approfondimenti
 
@@ -213,9 +229,9 @@ Per ricaricare i dati di ogni widget, fai clic sull&#39;icona **[!UICONTROL Aggi
 
 ## Presentazione di Insights
 
-La prima volta che apri la dashboard Approfondimenti, una finestra di dialogo di benvenuto ti consente di avviare una presentazione o di saltarla.
+La prima volta che apri la dashboard Approfondimenti, una finestra di dialogo di benvenuto ti consente di avviare una presentazione o di saltarla. Poiché Insights è ora la prima pagina che si apre in Workfront Fusion, in genere si tratta della prima pagina visualizzata.
 
-La presentazione evidenzia ogni widget, nell&#39;ordine salvato, nonché il pulsante e il pannello **[!UICONTROL Personalizza]**, il pulsante **[!UICONTROL Aggiorna]** e il pulsante **[!UICONTROL Riproduci presentazione]** nella barra del titolo.
+La presentazione evidenzia ogni widget, nell&#39;ordine salvato, nonché il pulsante e il pannello **[!UICONTROL Personalizza]**, incluse le sezioni di sfondo, il pulsante **[!UICONTROL Aggiorna]** e il pulsante **[!UICONTROL Riproduci presentazione]** nella barra del titolo.
 
 Per riavviare la presentazione in qualsiasi momento, fare clic sull&#39;icona delle informazioni sulla presentazione ![icona informazioni](assets/insights-tour-information.png) nella barra del titolo.
 

@@ -11,10 +11,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: b0a524e2094c407d6696011564ca1cba77f871ad
 workflow-type: tm+mt
-source-wordcount: '895'
-ht-degree: 82%
+source-wordcount: '914'
+ht-degree: 79%
 ---
 # Navigare in Adobe Workfront Fusion
 
@@ -24,8 +24,8 @@ Questo articolo presenta le aree e fornisce collegamenti a ulteriori informazion
 
 | Area | Descrizione | Per ulteriori informazioni, consulta |
 | --- | --- | --- |
-| Panoramica dell’organizzazione <br> ![Icona dell’organizzazione](assets/org-icon.png) | Qui trovi informazioni sulla tua organizzazione Fusion. Puoi visualizzare il numero di operazioni eseguite dagli scenari in questa organizzazione e un elenco degli scenari attivi. Puoi anche visualizzare elenchi dei team, degli utenti e degli ambienti di questa organizzazione.<br>L’organizzazione attualmente selezionata è riportata sopra questa icona. | [Organizzazioni e team](/help/workfront-fusion/set-up-and-manage-workfront-fusion/set-up-and-manage-orgs-and-teams/set-up-orgs-teams-and-users/org-and-team-overview.md) |
-| Approfondimenti <br> ![Icona approfondimenti](assets/insights-icon.png) | Qui puoi vedere un dashboard delle metriche di esecuzione per l’organizzazione, ad esempio quali scenari sono più in esecuzione, dove si verificano ritardi e quanto efficacemente funzionano i pool di lavoro. | [Visualizza il dashboard Approfondimenti per un&#39;organizzazione](/help/workfront-fusion/set-up-and-manage-workfront-fusion/set-up-and-manage-orgs-and-teams/set-up-orgs-teams-and-users/view-insights-dashboard.md) |
+| Approfondimenti <br> ![Icona approfondimenti](assets/insights-icon.png) | Insights è la pagina che viene visualizzata all’apertura di Workfront Fusion. Qui puoi vedere un dashboard delle metriche di esecuzione per l’organizzazione, ad esempio quali scenari sono più in esecuzione, dove si verificano ritardi e quanto efficacemente funzionano i pool di lavoro. | [Visualizza il dashboard Approfondimenti per un&#39;organizzazione](/help/workfront-fusion/set-up-and-manage-workfront-fusion/set-up-and-manage-orgs-and-teams/set-up-orgs-teams-and-users/view-insights-dashboard.md) |
+| Panoramica dell’organizzazione <br> ![Icona dell’organizzazione](assets/org-icon.png) | Qui trovi informazioni sulla tua organizzazione Fusion. Puoi visualizzare il numero di operazioni eseguite dagli scenari in questa organizzazione e un elenco degli scenari attivi. Puoi anche visualizzare elenchi dei team, degli utenti e degli ambienti di questa organizzazione.<br>L&#39;organizzazione attualmente selezionata viene visualizzata nella parte superiore della navigazione a sinistra, sopra l&#39;icona Approfondimenti. | [Organizzazioni e team](/help/workfront-fusion/set-up-and-manage-workfront-fusion/set-up-and-manage-orgs-and-teams/set-up-orgs-teams-and-users/org-and-team-overview.md) |
 | Panoramica dei team  <br> ![Icona team](assets/team-icon.png) | Qui trovi informazioni sui team di Fusion, ad esempio quante operazioni sono state eseguite dagli scenari in un team e un elenco degli scenari attivi. Puoi anche visualizzare e gestire gli utenti di un team. Quando visualizzi un team, puoi selezionare un team diverso da un elenco a discesa nella parte superiore della pagina.<br>Il team attualmente selezionato viene visualizzato sopra questa icona.<br>Prima di visualizzare la panoramica dei team o una delle sezioni elencate in questo articolo, potresti dover creare un team. | [Organizzazioni e team](/help/workfront-fusion/set-up-and-manage-workfront-fusion/set-up-and-manage-orgs-and-teams/set-up-orgs-teams-and-users/org-and-team-overview.md) |
 | Scenari  <br> ![Icona scenari](assets/scenarios-icon.png) | In Fusion uno scenario è un flusso di lavoro automatizzato. Ad esempio uno scenario può controllare le richieste Workfront in arrivo e convertirle in progetti; un altro scenario può generare immagini, caricarle in un provider di documenti e aggiungere attività di approvazione a Workfront. La maggior parte del lavoro che svolgi in Fusion consiste nel configurare e gestire gli scenari. Nell’area Scenari puoi visualizzare e organizzare un elenco degli scenari del tuo team, selezionare singoli scenari da visualizzare o modificare, oppure iniziare a creare un nuovo scenario. | [Panoramica degli scenari](/help/workfront-fusion/get-started-with-fusion/understand-fusion/scenario-overview.md) |
 | Modelli  <br> ![Icona modelli](assets/templates-icon.png) | I modelli sono scenari predefiniti che puoi configurare per casi d’uso specifici. Qui puoi visualizzare gli scenari pubblici forniti da Workfront Fusion, nonché i modelli creati dal tuo team. | [Creare e gestire modelli: indice degli articoli](/help/workfront-fusion/create-and-manage-templates/create-manage-templates-toc.md) |
